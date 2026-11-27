@@ -1,0 +1,29 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter caches
+.ipynb_checkpoints/
+
+# Local dataset cache (large HuggingFace / GitHub downloads)
+.data_cache/
+
+# Intermediate per-variant benchmark checkpoints (keeps repo clean while long runs execute)
+results/*/checkpoints/
+
+# Virtual environments & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
