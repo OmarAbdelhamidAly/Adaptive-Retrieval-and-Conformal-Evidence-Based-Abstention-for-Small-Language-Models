@@ -1,7 +1,8 @@
 # 🧠 Adaptive RAG with Evidence-Based Abstention: Comprehensive Survey, Taxonomy & Research Repository
 > **Master Research Repository & Academic Survey Paper Hub &bull; Faculty of Computers and Artificial Intelligence (FCAI)**  
 > **Topic:** The Convergence of Query-Complexity-Aware Retrieval and Calibrated Evidence-Grounded Refusal in Large Language Models  
-> **Unified Compiled Report:** [`Adaptive_RAG_Evidence_Abstention_Comprehensive_Survey.pdf`](./Adaptive_RAG_Evidence_Abstention_Comprehensive_Survey.pdf) (21 Pages, A4 Academic Standard)
+> **Published Survey & Synthesis Manuscript:** [`paper/SURVEY_PAPER.md`](./paper/SURVEY_PAPER.md) · [`paper/main.tex`](./paper/main.tex) · [`paper/references.bib`](./paper/references.bib)  
+> **Level-C Reproducible Benchmarks ($N=1,140$ Evaluation Queries + $260$ Calibration Queries):** [`results/popqa_benchmark/`](./results/popqa_benchmark/summaries.csv) · [`results/rgb_benchmark/`](./results/rgb_benchmark/summaries.csv) · [`results/grab_benchmark/`](./results/grab_benchmark/summaries.csv) · [`results/grab_ablation/`](./results/grab_ablation/summaries.csv)
 
 ---
 

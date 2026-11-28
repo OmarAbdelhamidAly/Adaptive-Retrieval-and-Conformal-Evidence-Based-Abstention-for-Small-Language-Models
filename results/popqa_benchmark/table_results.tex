@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{System} & \textbf{Ans F1} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo(\%)$\downarrow$} & \textbf{OverAbs(\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50(ms)$\downarrow$} & \textbf{Toks$\downarrow$} \\
+\midrule
+direct-llm & 44.1 & 0.0 & 0.0 & 0.0 & 0.0 & 0.486 & 485 & 64 \\
+naive-rag & 76.4 & 0.0 & 0.0 & 0.0 & 0.0 & 0.010 & 561 & 163 \\
+prompt-abstain & 62.9 & 0.0 & 0.0 & 0.0 & 1.0 & 0.029 & 1796 & 189 \\
+adaptive-rag & 73.4 & 0.0 & 0.0 & 0.0 & 0.0 & 0.012 & 2974 & 278 \\
+targ & 72.1 & 0.0 & 0.0 & 0.0 & 0.0 & 0.069 & 2674 & 163 \\
+flare-lite & 75.9 & 0.0 & 0.0 & 0.0 & 0.0 & 0.072 & 1063 & 176 \\
+crag-lite & 74.4 & 0.0 & 0.0 & 0.0 & 1.7 & 0.016 & 1007 & 146 \\
+saber-lite & 85.1 & 0.0 & 0.0 & 0.0 & 58.3 & 0.000 & 1518 & 215 \\
+care-rag & 72.3 & 0.0 & 0.0 & 0.0 & 9.3 & 0.035 & 2160 & 290 \\
+\bottomrule
+\end{tabular}
+\caption{Trilemma evaluation on popqa benchmark.}
+\label{tab:popqa_benchmark}
+\end{table*}

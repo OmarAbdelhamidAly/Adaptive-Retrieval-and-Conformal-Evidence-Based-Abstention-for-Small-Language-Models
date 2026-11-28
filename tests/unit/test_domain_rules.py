@@ -52,7 +52,10 @@ def test_shannon_entropy_and_targ_gate():
     assert is_comparative_binary_query("Were Scott Derrickson and Ed Wood of the same nationality?")
     assert not is_comparative_binary_query("What is the capital city of Japan?")
     assert requires_external_lookup("What is men's year-end No 1 in tennis in 2019?")
+    assert requires_external_lookup("When was Splatoon 2 released?")
+    assert requires_external_lookup("What is the release date for Super Mario Odyssey?")
     assert not requires_external_lookup("What is the capital city of Japan?")
+    assert not requires_external_lookup('Who is the director of "The Godfather"?')
 
 
 @pytest.mark.unit

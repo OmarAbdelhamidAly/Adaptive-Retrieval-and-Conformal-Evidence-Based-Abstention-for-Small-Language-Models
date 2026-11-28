@@ -82,6 +82,7 @@ VARIANT_POLICIES: Dict[SystemVariant, VariantPolicy] = {
         use_pk_ck_conflict=True,
         use_anti_collapse=True,
         use_conformal=True,
+        top_k=5,
     ),
     SystemVariant.ABL_NO_ENTROPY_GATE: VariantPolicy(
         use_routing=True,
@@ -92,6 +93,7 @@ VARIANT_POLICIES: Dict[SystemVariant, VariantPolicy] = {
         use_pk_ck_conflict=True,
         use_anti_collapse=True,
         use_conformal=True,
+        top_k=5,
     ),
     SystemVariant.ABL_NO_MULTI_HOP: VariantPolicy(
         use_routing=True,
@@ -102,6 +104,7 @@ VARIANT_POLICIES: Dict[SystemVariant, VariantPolicy] = {
         use_pk_ck_conflict=True,
         use_anti_collapse=False,
         use_conformal=True,
+        top_k=5,
     ),
     SystemVariant.ABL_NO_ANTI_COLLAPSE: VariantPolicy(
         use_routing=True,
@@ -112,6 +115,7 @@ VARIANT_POLICIES: Dict[SystemVariant, VariantPolicy] = {
         use_pk_ck_conflict=True,
         use_anti_collapse=False,
         use_conformal=True,
+        top_k=5,
     ),
     SystemVariant.ABL_NO_NLI_CONFLICT: VariantPolicy(
         use_routing=True,
@@ -120,6 +124,7 @@ VARIANT_POLICIES: Dict[SystemVariant, VariantPolicy] = {
         filter_passages=True,
         use_nli_gate=False,
         prompt_abstain=True,
+        top_k=5,
     ),
     SystemVariant.ABL_NO_CONFORMAL: VariantPolicy(
         use_routing=True,
@@ -130,6 +135,7 @@ VARIANT_POLICIES: Dict[SystemVariant, VariantPolicy] = {
         use_pk_ck_conflict=True,
         use_anti_collapse=True,
         use_conformal=False,
+        top_k=5,
     ),
 }
 

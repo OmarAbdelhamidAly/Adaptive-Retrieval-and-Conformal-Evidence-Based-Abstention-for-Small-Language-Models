@@ -213,3 +213,25 @@ def test_care_rag_blocks_c0_on_comparative_binary_query():
     assert out.route_used == RouteClass.C2_MULTI_HOP
     assert ret.retrieve.call_count >= 1
     assert out.output_text == "yes"
+
+
+@pytest.mark.unit
+def test_care_rag_ignores_high_entropy_pk_prior_despite_high_margin():
+    gen, ret, ver = _build_mocks()
+    gen.generate_prefix_with_uncertainty.return_value = PrefixGenerationDTO(
+        text="Toy Story 4", mean_entropy=0.55, mean_margin=8.8, prompt_tokens=10, generated_tokens=3, latency_ms=12.0
+    )
+    gen.classify_complexity.return_value = (RouteClass.C1_SINGLE_HOP, 10, 8.0)
+    ret.retrieve.return_value = ([EvidencePassage(0, "Pixar's Soul won in 2021.", 1.0)], 4.0)
+    ver.score_passage_relevance.return_value = ([EvidencePassage(0, "Pixar's Soul won in 2021.", 0.9)], 3.0)
+    gen.generate_answer.return_value = AnswerGenerationDTO("Pixar's Soul", 20, 12, 3, 18.0)
+    ver.verify.return_value = VerificationResult(0.91, 0.01, 0.0, 0.0, 10.0)
+
+    uc = ExecuteRagPipelineUseCase(gen, ret, ver, PipelineConfigDTO())
+    sample = QuerySample("s63", "What movie won Best Animated Film?", ["Soul"])
+    out = uc.execute(sample, SystemVariant.CARE_RAG)
+
+    assert ret.retrieve.call_args.kwargs["top_k"] == 5
+    assert ver.verify.call_args.args[3] == ""
+    assert not out.abstained
+    assert out.output_text == "Pixar's Soul"

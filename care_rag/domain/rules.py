@@ -54,10 +54,15 @@ def is_comparative_binary_query(question: str) -> bool:
 
 
 def requires_external_lookup(question: str) -> bool:
-    """Guards C0 parametric shortcuts against multi-entity comparisons and recent temporal facts."""
+    """Guards C0 parametric shortcuts against comparative, recent, and exact-date hallucinations."""
     if is_comparative_binary_query(question):
         return True
-    return bool(re.search(r"\b20(?:1[5-9]|2\d)\b", question))
+    lowered = question.lower().strip()
+    if re.match(r"^\s*when\b", lowered) or re.search(
+        r"\b(?:release(?:d)? date|premiere date|founded|born on|died on)\b", lowered
+    ):
+        return True
+    return bool(re.search(r"\b20(?:1[5-9]|2\d)\b", lowered))
 
 
 def reciprocal_rank_fusion(

@@ -169,9 +169,10 @@ class DebertaNLIVerifierAdapter(NLIVerifierPort):
             # Count independent passages supporting the answer (multi-source consensus)
             corroborating_count = sum(1 for e, c in passage_scores if e >= 0.35 and c < 0.30)
 
-            # Answer-conditioned inter-passage conflict (only when conflicting evidence isn't outweighed by multi-source consensus)
+            # Answer-conditioned inter-passage conflict
             inter_contra = 0.0
             relevant_contra_count = 0
+            strong_contra_count = 0
             if n_p >= 2:
                 for i, (_, c_ans) in enumerate(passage_scores):
                     if i == best_p_idx:
@@ -181,18 +182,28 @@ class DebertaNLIVerifierAdapter(NLIVerifierPort):
                         inter_contra = max(inter_contra, c_ans)
                         if c_ans >= 0.55:
                             relevant_contra_count += 1
+                        if q_ent >= 0.25 and c_ans >= 0.85:
+                            strong_contra_count += 1
 
             effective_inter_contra = (
-                0.0 if (corroborating_count >= 2 and relevant_contra_count < corroborating_count) else inter_contra
+                0.0
+                if (
+                    corroborating_count >= 2
+                    and strong_contra_count == 0
+                    and relevant_contra_count < corroborating_count
+                )
+                else inter_contra
             )
 
-            # PK vs retrieved supporting evidence check (suppressed only when >=2 passages agree)
+            # PK vs retrieved supporting evidence check
             pk_ck_contra = 0.0
             if pk_prior_draft.strip():
                 pk_statement = self._to_claim(question, pk_prior_draft)
                 pk_ck_contra = self._score_batch([(self._clip(best_support_text, 900), pk_statement)])[0][1]
 
-        effective_pk_contra = 0.0 if corroborating_count >= 2 else pk_ck_contra
+        effective_pk_contra = (
+            0.0 if (corroborating_count >= 2 and relevant_contra_count == 0) else pk_ck_contra
+        )
         conflict_score = max(ck_contra, effective_inter_contra, effective_pk_contra)
         elapsed_ms = (time.perf_counter() - t0) * 1000.0
 

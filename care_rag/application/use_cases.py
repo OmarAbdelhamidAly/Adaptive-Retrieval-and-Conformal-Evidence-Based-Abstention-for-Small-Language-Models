@@ -40,6 +40,22 @@ ABSTENTION_TEXT = (
 )
 
 
+def _select_pk_prior(
+    policy: VariantPolicy,
+    prefix_text: str,
+    mean_entropy: float,
+    config: PipelineConfigDTO,
+) -> str:
+    """Keeps PK prior unconditionally for SABER or only when SLM parametric entropy is low."""
+    if not policy.use_pk_ck_conflict or not prefix_text.strip():
+        return ""
+    if not policy.use_routing:
+        return prefix_text
+    if mean_entropy <= config.entropy_threshold + 0.18:
+        return prefix_text
+    return ""
+
+
 class RouteQueryUseCase:
     """Determines whether a query requires retrieval (C1/C2) or direct generation (C0)."""
 
@@ -243,35 +259,17 @@ class ExecuteRagPipelineUseCase:
             extra_ver_ms += f_ms
             passage_texts = [p.text for p in filtered]
 
-        # Use PK prior unconditionally for un-gated SABER; gate noisier guesses in CARE-RAG
-        # unless passage evidence is uncorroborated single-source or margin indicates clear mode.
         pk_prior = ""
         if policy.use_pk_ck_conflict:
             if routing.pk_prefix_draft:
-                if (
-                    not policy.use_routing
-                    or len(passage_texts) == 1
-                    or routing.mean_entropy <= self._config.entropy_threshold + 0.30
-                    or (
-                        routing.route_class != RouteClass.C2_MULTI_HOP
-                        and routing.mean_margin >= self._config.margin_threshold
-                    )
-                ):
-                    pk_prior = routing.pk_prefix_draft
+                pk_prior = _select_pk_prior(
+                    policy, routing.pk_prefix_draft, routing.mean_entropy, self._config
+                )
             else:
                 pk_draft = self._generator.generate_prefix_with_uncertainty(
                     sample.question, self._config.prefix_tokens_for_gate
                 )
-                if (
-                    not policy.use_routing
-                    or len(passage_texts) == 1
-                    or pk_draft.mean_entropy <= self._config.entropy_threshold + 0.30
-                    or (
-                        routing.route_class != RouteClass.C2_MULTI_HOP
-                        and pk_draft.mean_margin >= self._config.margin_threshold
-                    )
-                ):
-                    pk_prior = pk_draft.text
+                pk_prior = _select_pk_prior(policy, pk_draft.text, pk_draft.mean_entropy, self._config)
                 extra_gen_ms += pk_draft.latency_ms
                 extra_prompt_toks += pk_draft.prompt_tokens
                 extra_gen_toks += pk_draft.generated_tokens
@@ -416,10 +414,11 @@ class CalibrateConformalUseCase:
             pk_draft = self._generator.generate_prefix_with_uncertainty(
                 sample.question, self._config.prefix_tokens_for_gate
             )
-            pk_prior = (
-                pk_draft.text
-                if pk_draft.mean_entropy <= self._config.entropy_threshold + 0.25
-                else ""
+            pk_prior = _select_pk_prior(
+                VARIANT_POLICIES[SystemVariant.CARE_RAG],
+                pk_draft.text,
+                pk_draft.mean_entropy,
+                self._config,
             )
             ans = self._generator.generate_answer(sample.question, passages=passage_texts)
             ver = self._verifier.verify(
