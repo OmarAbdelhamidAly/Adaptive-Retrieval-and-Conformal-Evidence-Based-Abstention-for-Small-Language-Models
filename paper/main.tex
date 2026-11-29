@@ -87,13 +87,15 @@ Rather than summarize papers one by one, we slice the 26 primary works across th
 
 Along the \textbf{routing axis}, early analysis proved that retrieval need tracks entity popularity rather than staying fixed across questions \citep{mallen2023when}. Three distinct triggers emerged next. Learned routers and reflection-tuned decoders, represented by Adaptive-RAG \citep{jeong2024adaptiverag} and Self-RAG \citep{asai2024selfrag}, predict hop complexity or emit special control tokens mid-generation, but both rely on dedicated training. Active token monitors like FLARE \citep{jiang2023flare} drop classifier training by pausing whenever token probabilities dip and issuing lookahead searches mid-sentence. TARG \citep{wang2025targ} pushes zero-training efficiency further: it reads mean Shannon entropy and top-1/top-2 logit margins over a brief draft without context, skipping retrieval cleanly on confident queries. None of these routers alone check whether the passages later retrieved carry true or forged evidence. That blind spot motivates combining routing with verification.
 
-Along the \textbf{verification axis}, relevance filters such as CRAG \citep{yan2024crag} inspect retrieved chunks prior to decoding and fall back to broader search if documents drift off-topic. Closer grounding checks use NLI cross-encoders—shown in TRUE \citep{honovich2022true} and ALCE \citep{gao2023alce} to align closely with human judgments—or atomic claim editors like RARR \citep{gao2023rarr}, FActScore \citep{min2023factscore}, and RAGAS \citep{es2024ragas}. Single-source entailment still fails when every retrieved passage repeats the same planted falsehood. To close that loophole, SABER \citep{zhu2026saber} arbitrates four ways between internal parametric knowledge (PK) and contextual passages (CK). Running PK--CK checks unconditionally, however, rests on a brittle assumption: that the model's parametric draft still holds signal on obscure entities where it is only guessing.
+Along the \textbf{verification axis}, relevance filters such as CRAG \citep{yan2024crag} inspect retrieved chunks prior to decoding and fall back to broader search if documents drift off-topic. Closer grounding checks use NLI cross-encoders---shown in TRUE \citep{honovich2022true} and ALCE \citep{gao2023alce} to align closely with human judgments---or atomic claim editors like RARR \citep{gao2023rarr}, FActScore \citep{min2023factscore}, and RAGAS \citep{es2024ragas}. Single-source entailment still fails when every retrieved passage repeats the same planted falsehood. To close that loophole, SABER \citep{zhu2026saber} arbitrates four ways between internal parametric knowledge (PK) and contextual passages (CK). Running PK--CK checks unconditionally, however, rests on a brittle assumption: that the model's parametric draft still holds signal on obscure entities where it is only guessing.
 
 Along the \textbf{abstention and robustness axis}, empirical audits uncover wide instability in frozen open models \citep{yin2023selfaware,thakur2024nomiracl}. Suites such as RefusalBench \citep{muhamed2025refusalbench} and AbstentionBench \citep{kirichenko2025abstentionbench} expose sharp swings between ungrounded answering and excessive refusal. Under targeted stress suites, RGB \citep{chen2024rgb} and NoMIRACL \citep{thakur2024nomiracl} reveal that models accept unanswerable prompts whenever superficially related text appears. Controlled paired tests in GRAB-RAG \citep{setiawan2026grab} explain why prompt refusal collapses under counterfactual snippets: instruction checks judge surface plausibility rather than factual consistency. Multi-hop pipelines add another risk. DeclineCraft \citep{thakur2026declinecraft} shows that extra search rounds erode refusal accuracy by pulling in topically adjacent noise. Formal C-RAG bounds \citep{kang2024crag_conformal} certify generation risk on single static lookups, leaving adaptive routing and multi-hop loops outside their guarantees. Table~\ref{tab:taxonomy_matrix} compares these families across all three axes.
 
 \begin{table*}[t]
 \centering
 \small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
 \begin{tabular}{lccccc}
 \toprule
 \textbf{Architecture} & \textbf{Venue / Year} & \textbf{Routing} & \textbf{Multi-Hop} & \textbf{Verification Signal} & \textbf{Abstention Engine} \\
@@ -109,7 +111,8 @@ C-RAG \citep{kang2024crag_conformal} & ICML 2024 & Static & Single-Step & Confor
 SABER \citep{zhu2026saber} & arXiv 2026 & Static ($\mathcal{C}_1$) & Single-Step & Unconstrained PK--CK & 4-Cell NLI Gate \\
 \textbf{CARE-RAG (Unified)} & \textbf{This Work} & \textbf{Entropy + Guarded $\mathcal{C}_2$} & \textbf{Anti-Collapse} & \textbf{Entropy-Gated 3-Way NLI} & \textbf{Split-Conformal $\perp$} \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \caption{Comparison of baseline, surveyed, and unified RAG architectures across the three taxonomy axes.}
 \label{tab:taxonomy_matrix}
 \end{table*}
@@ -164,6 +167,8 @@ Unconstrained PK--CK checking fails badly on long-tail facts. Because \texttt{sa
 \begin{table*}[t]
 \centering
 \small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
 \begin{tabular}{lccccccc}
 \toprule
 \textbf{System} & \textbf{EM (\%) [95\% CI]} & \textbf{Ans F1 (\%)} & \textbf{Cov (\%)} & \textbf{OverAbs (\%) $\downarrow$} & \textbf{AURC $\downarrow$} & \textbf{P50 (ms)} & \textbf{Tokens} \\
@@ -178,7 +183,8 @@ Unconstrained PK--CK checking fails badly on long-tail facts. Because \texttt{sa
 \texttt{saber\_lite} & $41.7$ $[36.2, 47.3]$ & $85.1$ & $41.7$ & $58.3$ & $0.000$ & $1518$ & $215$ \\
 \textbf{\texttt{care\_rag}} & $\mathbf{85.3}$ $[80.9, 88.9]$ & $72.3$ & $90.7$ & $9.3$ & $0.035$ & $2160$ & $290$ \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \caption{PopQA ($N=300$, 150 Head / 150 Tail) utility and over-abstention using disjoint RGB~Cal ($N=60$) thresholds.}
 \label{tab:popqa300}
 \end{table*}
@@ -200,6 +206,8 @@ Across NLI verifiers, \textbf{CARE-RAG} beats every non-NLI system in Joint Util
 \begin{table*}[t]
 \centering
 \small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
 \begin{tabular}{lcccccccccc}
 \toprule
 \textbf{System} & \textbf{Joint (\%)} & \textbf{EM (\%)} & \textbf{F1} & \textbf{Cov} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo$\downarrow$} & \textbf{OverAbs$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50} \\
@@ -214,7 +222,8 @@ Across NLI verifiers, \textbf{CARE-RAG} beats every non-NLI system in Joint Util
 \texttt{saber\_lite} & $67.9$ & $37.5$ & $80.7$ & $24.6$ & $83.8$ & $82.5$ & $13.8$ & $60.0$ & $0.298$ & $1900$ \\
 \textbf{\texttt{care\_rag}} & $\mathbf{62.5}$ & $45.0$ & $75.3$ & $34.6$ & $75.0$ & $67.5$ & $22.5$ & $53.8$ & $0.407$ & $2744$ \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \caption{RGB Negative Rejection ($N=240$: 80 Supportive / 80 Missing / 80 Misleading) under disjoint calibration ($\hat{\tau}_e=0.6345, \hat{\tau}_c=0.65$).}
 \label{tab:rgb240}
 \end{table*}
@@ -237,6 +246,8 @@ Multi-hop paired trials on HotpotQA-GRAB (Table~\ref{tab:grab400}, Figure~\ref{f
 \begin{table*}[t]
 \centering
 \small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
 \begin{tabular}{lccccccccccc}
 \toprule
 \textbf{System} & \textbf{Joint} & \textbf{EM} & \textbf{F1} & \textbf{Cov} & \textbf{CAR(Deg)} & \textbf{CAR(Mis)} & \textbf{CAR(Misl)} & \textbf{Echo$\downarrow$} & \textbf{OverAbs$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50} \\
@@ -251,7 +262,8 @@ Multi-hop paired trials on HotpotQA-GRAB (Table~\ref{tab:grab400}, Figure~\ref{f
 \texttt{saber\_lite} & $71.0$ & $10.0$ & $61.2$ & $10.8$ & $93.0$ & $98.0$ & $83.0$ & $9.0$ & $83.0$ & $0.252$ & $2481$ \\
 \textbf{\texttt{care\_rag}} & $53.0$ & $27.0$ & $47.9$ & $43.5$ & $66.0$ & $76.0$ & $43.0$ & $21.0$ & $41.0$ & $0.680$ & $6928$ \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \caption{HotpotQA-GRAB ($N=400$: 100 queries $\times$ 4 paired conditions) using disjoint GRAB~Cal ($N=200$) calibration.}
 \label{tab:grab400}
 \end{table*}
@@ -276,6 +288,8 @@ Swapping split-conformal cutoffs $(0.42, 0.65)$ for fixed defaults $(0.50, 0.50)
 \begin{table*}[t]
 \centering
 \small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
 \begin{tabular}{lcccccccccc}
 \toprule
 \textbf{Ablation Variant} & \textbf{Joint} & \textbf{EM} & \textbf{F1} & \textbf{Cov} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo$\downarrow$} & \textbf{OverAbs$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{Toks} \\
@@ -287,7 +301,8 @@ Swapping split-conformal cutoffs $(0.42, 0.65)$ for fixed defaults $(0.50, 0.50)
 \texttt{abl\_no\_nli\_conflict} & $42.5$ & $44.0$ & $49.0$ & $65.5$ & $56.0$ & $14.0$ & $34.0$ & $12.0$ & $0.823$ & $682$ \\
 \texttt{abl\_no\_conformal} & $52.5$ & $20.0$ & $40.8$ & $40.5$ & $73.0$ & $44.0$ & $22.0$ & $48.0$ & $0.673$ & $662$ \\
 \bottomrule
-\end{tabular}
+\end{tabular}%
+}
 \caption{Component ablation study on HotpotQA-GRAB ($N=200$: 50 queries $\times$ 4 conditions). CSV \texttt{CAR(Miss)} averages Missing and Degraded splits; on the pure Missing split, \texttt{care\_rag} scores $78.0\%$ vs.\ $96.0\%$ for \texttt{abl\_no\_entropy\_gate}.}
 \label{tab:grab_ablation}
 \end{table*}
