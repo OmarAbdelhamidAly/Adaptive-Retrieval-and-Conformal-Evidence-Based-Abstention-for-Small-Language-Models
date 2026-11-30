@@ -10,6 +10,7 @@
 \usepackage{graphicx}
 \usepackage{xcolor}
 \usepackage{url}
+\def\UrlBreaks{\do\/\do-\do\_}
 \usepackage[hidelinks]{hyperref}
 \usepackage{natbib}
 \usepackage{enumitem}
@@ -22,9 +23,11 @@
 \title{\textbf{Balancing Retrieval Efficiency, Evidence Grounding, and Calibrated Abstention in Small Language Models: \\ Survey, Unified Architecture, and Multi-Benchmark Evaluation}}
 
 \author{
-  Omar Abdelhamid Aly \\
-  Faculty of Computers and Artificial Intelligence (FCAI) \\
-  \texttt{omar.yaser.o.1322001@gmail.com}
+  Omar Abdelhamid Aly\thanks{Corresponding author.}, \quad
+  Abdelmasih Ashraf, \quad
+  Noha El-Sayed \\[0.5em]
+  \normalsize Faculty of Computers and Artificial Intelligence, Benha University, Benha, Egypt \\
+  \small \texttt{OmarAbdelhamid@fci.bu.edu.eg} \enskip $\cdot$ \enskip \texttt{abdelmasih@fci.bu.edu.eg} \enskip $\cdot$ \enskip \texttt{[Email Pending]}
 }
 
 \date{November 2026}
@@ -35,6 +38,9 @@
 \begin{abstract}
 Running Retrieval-Augmented Generation (RAG) on compact language models forces engineers to balance three competing demands: skipping lookups when parametric memory is reliable, declining to answer when retrieved passages lack proof or introduce falsehoods, and fitting within strict local latency and memory limits. Existing studies mostly isolate retrieval routing from selective abstention, leaving practitioners without direct comparisons on shared hardware. We address this gap by synthesizing 26 primary studies under a three-dimensional taxonomy, followed by an empirical benchmark on a single quantized \texttt{Qwen2.5-3B-Instruct} model across $N=940$ test queries (PopQA, RGB, and a paired four-condition HotpotQA-GRAB suite), $N=200$ ablations, and $N=260$ disjoint calibration records. Across nine evaluated pipelines, sharp failure modes emerge at both ends of the design spectrum. Unverified systems repeat planted falsehoods on up to $72.5\%$ of corrupted prompts, yielding only $0.0\%$--$14.0\%$ Misleading Correct Abstention Rate (CAR). Yet unconstrained parametric-vs.-contextual conflict checking (\textsc{SABER-Lite}) swings too far: it rejects $58.3\%$ of answerable PopQA queries and $83.0\%$ of supportive HotpotQA items. Our unified reference pipeline, \textbf{CARE-RAG}, pairs entropy-gated logit routing with temporal lookup guards, aligned three-way Natural Language Inference (NLI) checks, and disjoint split-conformal thresholds. On PopQA, CARE-RAG cuts over-refusal sixfold below SABER-Lite ($85.3\%$ vs.\ $41.7\%$ EM, $p=0.0005$). On RGB, it raises Misleading CAR over CRAG-Lite ($67.5\%$ vs.\ $56.2\%$, $p=0.0240$) and drops AURC from $0.473$ to $0.407$. On multi-hop GRAB, it sustains $2.7\times$ the supportive EM of SABER-Lite ($27.0\%$ vs.\ $10.0\%$, $p=0.0005$). Diagnostic traces also pinpoint quantized router collapse ($\mathcal{C}_2 \to \mathcal{C}_1$) and dual-model WDDM memory contention as practical bottlenecks for local 8\,GB deployments.
 \end{abstract}
+
+\vspace{0.4em}
+\noindent\textbf{Keywords:} Adaptive Retrieval-Augmented Generation $\cdot$ Selective Prediction $\cdot$ Conformal Risk Control $\cdot$ Evidence-Based Abstention $\cdot$ Natural Language Inference $\cdot$ Small Language Models
 
 % ==============================================================================
 \section{Introduction}
@@ -157,7 +163,7 @@ Across $N=940$ test items, no single baseline meets utility, safety, and efficie
 \label{fig:taxonomy_trilemma}
 \end{figure*}
 
-\subsection{PopQA ($N=300$): Popularity Skew and Over-Abstention Control}
+\subsection{PopQA (\texorpdfstring{$N=300$}{N=300}): Popularity Skew and Over-Abstention Control}
 \label{sec:popqa_results}
 
 On clean PopQA facts (Table~\ref{tab:popqa300}, Figure~\ref{fig:popqa_head_tail}), closed-book decoding reproduces the steep popularity drop \citep{mallen2023when}. The \texttt{direct\_llm} baseline falls from $68.0\%$ Head EM to $29.3\%$ Tail EM ($48.7\%$ overall, 95\% CI $[43.1, 54.3]$). Standard single-pass pipelines (\texttt{naive\_rag}, \texttt{adaptive\_rag}) hit $99.0\%$ EM $[97.1, 99.7]$ given accurate local snippets. Adding a light filter in \texttt{crag\_lite} retains $97.0\%$ EM with minimal false refusals ($1.7\%$).
@@ -196,7 +202,7 @@ Unconstrained PK--CK checking fails badly on long-tail facts. Because \texttt{sa
 \label{fig:popqa_head_tail}
 \end{figure}
 
-\subsection{RGB Negative Rejection ($N=240$): Missing and Counterfactual Robustness}
+\subsection{RGB Negative Rejection (\texorpdfstring{$N=240$}{N=240}): Missing and Counterfactual Robustness}
 \label{sec:rgb_results}
 
 When clean documents give way to absent or forged news snippets on RGB \citep{chen2024rgb} (Table~\ref{tab:rgb240}, Figure~\ref{fig:rgb_curves}), pipelines without cross-encoder verification break down. Always-answering baselines (\texttt{naive\_rag}, \texttt{adaptive\_rag}, \texttt{targ}, \texttt{flare\_lite}) score $0.0\%$ CAR across Missing and Misleading splits. Worse still, they repeat forged answers verbatim on $48.8\%$--$68.8\%$ of spoofed queries. Prompt-based refusal (\texttt{prompt\_abstain}) catches $27.5\%$ $[18.9, 38.1]$ of Missing items, yet drops to $3.8\%$ CAR ($72.5\%$ Echo) under Misleading edits.
@@ -236,7 +242,7 @@ Across NLI verifiers, \textbf{CARE-RAG} beats every non-NLI system in Joint Util
 \label{fig:rgb_curves}
 \end{figure*}
 
-\subsection{HotpotQA-GRAB ($N=400$): Multi-Hop Stress Testing}
+\subsection{HotpotQA-GRAB (\texorpdfstring{$N=400$}{N=400}): Multi-Hop Stress Testing}
 \label{sec:grab_results}
 
 Multi-hop paired trials on HotpotQA-GRAB (Table~\ref{tab:grab400}, Figure~\ref{fig:latency_decomp}) widen these gaps. Confirming \citet{setiawan2026grab} on a frozen 3B generator, \texttt{prompt\_abstain} handles fully Missing contexts well ($77.0\%$) and Degraded contexts fairly ($51.0\%$). Under Misleading edits, however, its refusal collapses to $14.0\%$ $[8.5, 22.1]$ with $32.0\%$ Echo. Unconstrained PK--CK checks (\texttt{saber\_lite}) drive Missing and Misleading CAR to $98.0\%$ and $83.0\%$, yet reject $83.0\%$ $[74.5, 89.1]$ of valid Supportive queries ($10.0\%$ EM, $10.8\%$ Coverage).
@@ -276,7 +282,7 @@ Multi-hop paired trials on HotpotQA-GRAB (Table~\ref{tab:grab400}, Figure~\ref{f
 \label{fig:latency_decomp}
 \end{figure*}
 
-\subsection{Component Ablations on GRAB ($N=200$)}
+\subsection{Component Ablations on GRAB (\texorpdfstring{$N=200$}{N=200})}
 \label{sec:ablations}
 
 Table~\ref{tab:grab_ablation} and Figure~\ref{fig:grab_ablation} isolate the effect of removing each CARE-RAG stage across the first 50 HotpotQA groups ($N=200$).
@@ -344,6 +350,25 @@ Three bounds limit generalization. First, all tests run on one 4-bit \texttt{Qwe
 
 \subsection{Conclusion}
 We unified adaptive retrieval routing, NLI evidence verification, and split-conformal abstention under one formal and empirical lens for Small Language Models. Across PopQA ($N=300$), RGB ($N=240$), and HotpotQA-GRAB ($N=400+200$), instruction refusal fails on adversarial spoofing, whereas uncalibrated PK--CK checks paralyze coverage through Over-Abstention. Combining entropy-gated priors with lookup guards, calibration parity, and 3-way NLI checks moves \textbf{CARE-RAG} cleanly toward the Trilemma frontier while pointing directly to quantized multi-hop routing and lighter NLI models as urgent next steps.
+
+% ==============================================================================
+\section*{Declarations}
+% ==============================================================================
+
+\paragraph{Author Contributions.}
+All listed co-authors contributed to the literature synthesis, experimental protocol, evaluation review, and manuscript preparation. Individual CRediT role statements will be finalized with all co-authors and the faculty advisor prior to journal submission.
+
+\paragraph{Data and Code Availability.}
+The implementation, calibration records, evaluation outcomes, and manuscript source files are available at \url{https://github.com/OmarAbdelhamidAly/Adaptive-Retrieval-and-Conformal-Evidence-Based-Abstention-for-Small-Language-Models}. Third-party datasets (PopQA, RGB, and HotpotQA) remain governed by their respective licenses.
+
+\paragraph{Funding.}
+This research received no specific grant from public, commercial, or not-for-profit funding agencies.
+
+\paragraph{Competing Interests.}
+The authors declare no competing financial or non-financial interests relevant to this study.
+
+\paragraph{Acknowledgments.}
+The authors thank faculty members at the Faculty of Computers and Artificial Intelligence, Benha University, for academic guidance during this work. Supervisor attribution or co-authorship details will be finalized following faculty review.
 
 \bibliographystyle{plainnat}
 \bibliography{references}
