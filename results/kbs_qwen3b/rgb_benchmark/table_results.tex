@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{System} & \textbf{Ans F1} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo(\%)$\downarrow$} & \textbf{OverAbs(\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50(ms)$\downarrow$} & \textbf{Toks$\downarrow$} \\
+\midrule
+direct-llm & 31.2 & 0.0 & 0.0 & 3.3 & 0.0 & 0.940 & 728 & 69 \\
+naive-rag & 75.2 & 0.0 & 0.0 & 60.0 & 0.0 & 0.682 & 869 & 291 \\
+prompt-abstain & 87.7 & 21.7 & 3.3 & 70.0 & 1.7 & 0.639 & 856 & 315 \\
+adaptive-rag & 68.1 & 0.0 & 0.0 & 48.3 & 0.0 & 0.735 & 1024 & 222 \\
+targ & 69.0 & 0.0 & 0.0 & 43.3 & 0.0 & 0.798 & 1421 & 235 \\
+flare & 39.8 & 0.0 & 0.0 & 33.3 & 0.0 & 0.703 & 1594 & 200 \\
+crag & 73.1 & 0.0 & 0.0 & 50.0 & 0.0 & 0.648 & 1303 & 320 \\
+saber & 73.1 & 55.0 & 55.0 & 31.7 & 55.0 & 0.553 & 1660 & 361 \\
+care-rag & 75.4 & 35.0 & 25.0 & 41.7 & 10.0 & 0.585 & 1749 & 320 \\
+\bottomrule
+\end{tabular}
+\caption{Trilemma evaluation on rgb benchmark.}
+\label{tab:rgb_benchmark}
+\end{table*}

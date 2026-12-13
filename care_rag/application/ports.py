@@ -45,6 +45,31 @@ class GeneratorPort(ABC):
     def count_tokens(self, text: str) -> int:
         """Returns exact token count using the underlying model tokenizer."""
 
+    def generate_with_token_probs(
+        self,
+        question: str,
+        passages: Sequence[str],
+        max_new_tokens: int = 32,
+    ) -> Tuple[AnswerGenerationDTO, List[Tuple[str, float]]]:
+        """Generates text along with per-token softmax probabilities (for FLARE lookahead)."""
+        raise NotImplementedError("generate_with_token_probs not implemented by this adapter.")
+
+    def extract_hidden_states(
+        self,
+        question: str,
+        passages: Sequence[str] = (),
+    ) -> List[float]:
+        """Extracts mid-layer last-token hidden representation (for SABER probes)."""
+        raise NotImplementedError("extract_hidden_states not implemented by this adapter.")
+
+    def predict_saber_beliefs(
+        self,
+        question: str,
+        passages: Sequence[str],
+    ) -> Optional[Tuple[float, float]]:
+        """Predicts (P(pk_correct), P(ck_correct)) via trained SABER 4-cell probes."""
+        return None
+
 
 class RetrieverPort(ABC):
     """Port for hybrid evidence retrieval over either global corpus or sample passages."""

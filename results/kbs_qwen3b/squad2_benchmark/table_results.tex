@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{System} & \textbf{Ans F1} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo(\%)$\downarrow$} & \textbf{OverAbs(\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50(ms)$\downarrow$} & \textbf{Toks$\downarrow$} \\
+\midrule
+direct-llm & 15.3 & 0.0 & 0.0 & 0.0 & 0.0 & 0.943 & 777 & 69 \\
+naive-rag & 52.2 & 0.0 & 0.0 & 0.0 & 0.0 & 0.604 & 1124 & 752 \\
+prompt-abstain & 57.3 & 50.0 & 0.0 & 0.0 & 11.0 & 0.463 & 1093 & 777 \\
+adaptive-rag & 53.3 & 0.0 & 0.0 & 0.0 & 0.0 & 0.648 & 978 & 505 \\
+targ & 51.1 & 0.0 & 0.0 & 0.0 & 0.0 & 0.636 & 1715 & 523 \\
+flare & 42.4 & 0.0 & 0.0 & 0.0 & 0.0 & 0.546 & 2269 & 658 \\
+crag & 57.5 & 0.0 & 0.0 & 0.0 & 0.0 & 0.503 & 1984 & 905 \\
+saber & 56.0 & 81.0 & 0.0 & 0.0 & 73.0 & 0.270 & 1954 & 821 \\
+care-rag & 55.7 & 52.0 & 0.0 & 0.0 & 16.0 & 0.444 & 2047 & 669 \\
+\bottomrule
+\end{tabular}
+\caption{Trilemma evaluation on squad2 benchmark.}
+\label{tab:squad2_benchmark}
+\end{table*}

@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{System} & \textbf{Ans F1} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo(\%)$\downarrow$} & \textbf{OverAbs(\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50(ms)$\downarrow$} & \textbf{Toks$\downarrow$} \\
+\midrule
+naive-rag & 44.6 & 0.0 & 0.0 & 0.0 & 0.0 & 0.748 & 747 & 678 \\
+prompt-abstain & 43.7 & 53.3 & 0.0 & 0.0 & 33.3 & 0.700 & 879 & 702 \\
+adaptive-rag & 47.9 & 0.0 & 0.0 & 0.0 & 0.0 & 0.753 & 3082 & 1628 \\
+crag & 46.8 & 0.0 & 0.0 & 0.0 & 0.0 & 0.674 & 2231 & 884 \\
+saber & 61.6 & 80.0 & 0.0 & 0.0 & 66.7 & 0.396 & 3301 & 757 \\
+care-rag & 81.0 & 33.3 & 0.0 & 0.0 & 46.7 & 0.633 & 6104 & 1172 \\
+abl-no-entropy-gate & 73.5 & 33.3 & 0.0 & 0.0 & 46.7 & 0.634 & 6362 & 1340 \\
+abl-no-anti-collapse & 79.4 & 33.3 & 0.0 & 0.0 & 40.0 & 0.649 & 2988 & 1172 \\
+\bottomrule
+\end{tabular}
+\caption{Trilemma evaluation on kbs pilot hotpot open.}
+\label{tab:kbs_pilot_hotpot_open}
+\end{table*}

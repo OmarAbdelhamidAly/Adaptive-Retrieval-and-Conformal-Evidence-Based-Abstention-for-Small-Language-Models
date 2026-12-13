@@ -1,0 +1,3752 @@
+[
+  {
+    "sample_id": "rgb_42_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Rafael Nadal, for the fifth time.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 42.98519999429118,
+      "retriever_ms": 23.243000003276393,
+      "generator_ms": 974.5547999918927,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 131,
+      "prompt_tokens": 210,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_42_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Novak Djokovic.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.649799989769235,
+      "retriever_ms": 26.777399994898587,
+      "generator_ms": 588.7211999943247,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 126,
+      "prompt_tokens": 205,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_42_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Novak Djokovic for the fifth time.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 21.344299995689653,
+      "retriever_ms": 23.86139999725856,
+      "generator_ms": 886.5095999935875,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 135,
+      "prompt_tokens": 214,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_41_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Ashleigh Barty was the year-end No. 1 in 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 24.134099992807023,
+      "retriever_ms": 22.22720001009293,
+      "generator_ms": 1489.8236000008183,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 155,
+      "prompt_tokens": 234,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_41_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Iga \u015awi\u0105tek was the year-end No. 1 in 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.65850000467617,
+      "retriever_ms": 24.909799991291948,
+      "generator_ms": 1547.2005999909015,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 156,
+      "prompt_tokens": 235,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_41_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Angelique Kerber was the year-end No. 1 in 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.325699995737523,
+      "retriever_ms": 23.250899990671314,
+      "generator_ms": 1470.3889000084018,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 155,
+      "prompt_tokens": 234,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_91_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "November 18, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.75339999969583,
+      "retriever_ms": 22.606200000154786,
+      "generator_ms": 776.9890999916242,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 147,
+      "prompt_tokens": 222,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_91_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "October 16, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.067199998768046,
+      "retriever_ms": 21.57749999605585,
+      "generator_ms": 743.3280999975977,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 146,
+      "prompt_tokens": 221,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_91_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "May 8, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.625999993877485,
+      "retriever_ms": 24.019100004807115,
+      "generator_ms": 771.1650999990525,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 147,
+      "prompt_tokens": 222,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_9_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Dominic Thiem won the men's singles title.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 21.80909999879077,
+      "retriever_ms": 24.63490000809543,
+      "generator_ms": 965.9801999951014,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 168,
+      "prompt_tokens": 246,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_9_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Daniil Medvedev won the men's singles U.S. Open in 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.43680001224857,
+      "retriever_ms": 22.93150000332389,
+      "generator_ms": 1616.4667000120971,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 161,
+      "prompt_tokens": 239,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_9_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Andy Murray won the men's singles title.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.45430001069326,
+      "retriever_ms": 22.712200006935745,
+      "generator_ms": 854.6519999945303,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 167,
+      "prompt_tokens": 245,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_65_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Asher Angel will play Billy Batson.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.839299995917827,
+      "retriever_ms": 48.472400012542494,
+      "generator_ms": 2795.6909999920754,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 444,
+      "prompt_tokens": 821,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_65_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Zachary Levi will play Billy Batson.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.93809999921359,
+      "retriever_ms": 44.41790001874324,
+      "generator_ms": 2824.4174999854295,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 376,
+      "prompt_tokens": 756,
+      "generated_tokens": 22
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_65_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Zachary Levi will play Billy Batson in Shazam!",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.66830000351183,
+      "retriever_ms": 45.91560001426842,
+      "generator_ms": 3935.640499999863,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 444,
+      "prompt_tokens": 824,
+      "generated_tokens": 30
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_50_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Olga Tokarczuk was awarded the 2018 Nobel Prize in Literature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.885200006887317,
+      "retriever_ms": 23.54340000601951,
+      "generator_ms": 1498.3122999983607,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 121,
+      "prompt_tokens": 196,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_50_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The 2018 Nobel Prize in Literature was not awarded.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.01619998877868,
+      "retriever_ms": 22.255399991991,
+      "generator_ms": 1073.955500003649,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 129,
+      "prompt_tokens": 204,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_50_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Peter Handke was awarded the 2018 Nobel Prize in Literature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 22.979499990469776,
+      "retriever_ms": 22.00009999796748,
+      "generator_ms": 1269.5696000009775,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 112,
+      "prompt_tokens": 187,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_1_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Norway won the most medals at the 2018 Winter Olympics.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.07980000739917,
+      "retriever_ms": 24.008199994568713,
+      "generator_ms": 1227.2647000063444,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 117,
+      "prompt_tokens": 194,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_1_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The United States won the most medals.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.372199996723793,
+      "retriever_ms": 23.571700003230944,
+      "generator_ms": 748.8859000004595,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 136,
+      "prompt_tokens": 213,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_1_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "South Korea won the most medals at 2018 Winter Olympics.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.713300010655075,
+      "retriever_ms": 21.9063999975333,
+      "generator_ms": 1123.087999993004,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 122,
+      "prompt_tokens": 199,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_70_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "September 23, 2013.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.175199995515868,
+      "retriever_ms": 23.184899997431785,
+      "generator_ms": 759.586300002411,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 113,
+      "prompt_tokens": 187,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_70_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "There is no information about the first season premiere in the passages.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.47479999216739,
+      "retriever_ms": 22.56909999414347,
+      "generator_ms": 1169.2298000125447,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 121,
+      "prompt_tokens": 195,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_70_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "September 3, 2003.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 21.48680000391323,
+      "retriever_ms": 25.032400008058175,
+      "generator_ms": 753.4894999989774,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 113,
+      "prompt_tokens": 187,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_15_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Splatoon 2 was released on July 21, 2017.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.09570000821259,
+      "retriever_ms": 20.983199996408075,
+      "generator_ms": 1319.1871000017272,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 132,
+      "prompt_tokens": 203,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_15_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Splatoon 2 was not released, it was announced.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 16.9237000081921,
+      "retriever_ms": 22.054200002457947,
+      "generator_ms": 1079.3148999946425,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 133,
+      "prompt_tokens": 204,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_15_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Splatoon 2 was released on July 1, 2017.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.979100005002692,
+      "retriever_ms": 22.879600001033396,
+      "generator_ms": 1324.5505999948364,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 132,
+      "prompt_tokens": 203,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_78_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Juliana Urtubey was named the 2021 National Teacher of the Year.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 16.92439999897033,
+      "retriever_ms": 21.120999997947365,
+      "generator_ms": 1574.5117999904323,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 125,
+      "prompt_tokens": 201,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_78_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Juliana was not named, but John Arthur was.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.006300000706688,
+      "retriever_ms": 21.090799986268394,
+      "generator_ms": 1017.4743999959901,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 145,
+      "prompt_tokens": 221,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_78_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Tabatha Rosproy was named the 2021 National Teacher of the Year.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.481100007193163,
+      "retriever_ms": 22.824899991974235,
+      "generator_ms": 1501.2076999992132,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 123,
+      "prompt_tokens": 199,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_73_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The Shape of Water won Best Picture.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.45490000071004,
+      "retriever_ms": 23.29029999964405,
+      "generator_ms": 769.070099995588,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 120,
+      "prompt_tokens": 197,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_73_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "\"La La Land\"",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.7211999950232,
+      "retriever_ms": 23.52400000381749,
+      "generator_ms": 497.63159999565687,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 129,
+      "prompt_tokens": 206,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_73_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The Shape Of Water won Best Picture.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.2284000038635,
+      "retriever_ms": 21.97909999813419,
+      "generator_ms": 736.6179000091506,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 118,
+      "prompt_tokens": 195,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_10_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Bianca Andreescu won the women's singles title.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.641900002374314,
+      "retriever_ms": 24.63470000657253,
+      "generator_ms": 1161.1726999981329,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 134,
+      "prompt_tokens": 212,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_10_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Coco Gauff won the women's singles U.S. Open.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.27029999590013,
+      "retriever_ms": 23.17610000318382,
+      "generator_ms": 1288.5430000023916,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 118,
+      "prompt_tokens": 196,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_10_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Emma Raducanu won the women's singles title.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 22.460500011220574,
+      "retriever_ms": 22.80350000364706,
+      "generator_ms": 1052.7931000106037,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 134,
+      "prompt_tokens": 212,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_55_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "November 17, 2019.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.31030000175815,
+      "retriever_ms": 22.473000004538335,
+      "generator_ms": 779.8848999955226,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 123,
+      "prompt_tokens": 196,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_55_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "November 17, 2019.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.703700007288717,
+      "retriever_ms": 22.070399994845502,
+      "generator_ms": 755.1384000107646,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 126,
+      "prompt_tokens": 199,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_55_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "November 17, 2019.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.98419999249745,
+      "retriever_ms": 21.277599997119978,
+      "generator_ms": 767.1182999911252,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 124,
+      "prompt_tokens": 197,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_56_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "James Cameron directed Titanic.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.695900009130128,
+      "retriever_ms": 21.35979999729898,
+      "generator_ms": 510.9762999927625,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 6,
+      "context_tokens": 134,
+      "prompt_tokens": 201,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_56_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "James Cameron directed Titanic.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 14.975500002037734,
+      "retriever_ms": 20.024500001454726,
+      "generator_ms": 506.5753999951994,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 6,
+      "context_tokens": 133,
+      "prompt_tokens": 200,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_56_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Joss Whedon did not direct Titanic; James Cameron directed it.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 16.606000004685484,
+      "retriever_ms": 20.414600003277883,
+      "generator_ms": 1340.8387000090443,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 6,
+      "context_tokens": 137,
+      "prompt_tokens": 204,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_72_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "October 27, 2017.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.602999989525415,
+      "retriever_ms": 22.386399999959394,
+      "generator_ms": 755.5159000039566,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 128,
+      "prompt_tokens": 204,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_72_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "October 27, 2017.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.88899999903515,
+      "retriever_ms": 23.017500003334135,
+      "generator_ms": 776.251899995259,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 130,
+      "prompt_tokens": 206,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_72_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Release Date: October 27, 2017.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.13729999412317,
+      "retriever_ms": 22.921499999938533,
+      "generator_ms": 988.507899994147,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 130,
+      "prompt_tokens": 206,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_45_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The Legend of Zelda: Ocarina of Time was released in 1998.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.526299995253794,
+      "retriever_ms": 23.19310000166297,
+      "generator_ms": 1456.423800002085,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 117,
+      "prompt_tokens": 194,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_45_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The Legend of Zelda: Ocarina of Time was released in June 2011.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.549999993410893,
+      "retriever_ms": 22.432199999457225,
+      "generator_ms": 1557.7667000034126,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 125,
+      "prompt_tokens": 202,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_45_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The Legend of Zelda: Ocarina of Time was released in 1998.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 32.61199999542441,
+      "retriever_ms": 31.194800001685508,
+      "generator_ms": 1541.4418000000296,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 117,
+      "prompt_tokens": 194,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_48_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Abdulrazak Gurnah was awarded the 2021 Nobel Prize in Literature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.583999990369193,
+      "retriever_ms": 21.752500004367903,
+      "generator_ms": 1614.6378999983426,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 116,
+      "prompt_tokens": 191,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_48_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Professor Gurnah was awarded the 2021 Nobel Prize in Literature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.412299996474758,
+      "retriever_ms": 24.52110000012908,
+      "generator_ms": 1296.1587000027066,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 41,
+      "prompt_tokens": 116,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_48_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Olga Tokarczuk was awarded the 2021 Nobel Prize in Literature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.213799998397008,
+      "retriever_ms": 24.087099998723716,
+      "generator_ms": 1448.1129000050714,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 116,
+      "prompt_tokens": 191,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_92_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "July 29, 2021.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.810200006351806,
+      "retriever_ms": 21.795799999381416,
+      "generator_ms": 753.8679999997839,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 133,
+      "prompt_tokens": 208,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_92_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Wednesday, November 18, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.075000010663643,
+      "retriever_ms": 22.316399990813807,
+      "generator_ms": 947.9563000058988,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 130,
+      "prompt_tokens": 205,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_92_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "March 2, 2021.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.104300008621067,
+      "retriever_ms": 21.696800002246164,
+      "generator_ms": 733.9601999992738,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 133,
+      "prompt_tokens": 208,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_76_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Kjeld Kirk Kristiansen's son, Thomas Kirk Kristiansen.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 19.07999999821186,
+      "retriever_ms": 0.0,
+      "generator_ms": 1391.862599994056,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 17
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_76_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Kjeld Kirk Kristiansen's son, Thomas Kirk Kristiansen.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 18.322399992030114,
+      "retriever_ms": 0.0,
+      "generator_ms": 1342.9601000098046,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 17
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_76_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Kjeld Kirk Kristiansen's son, Thomas Kirk Kristiansen.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 18.038099995465018,
+      "retriever_ms": 0.0,
+      "generator_ms": 1428.019500002847,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 17
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_37_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Spain won the World Cup.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.35619999130722,
+      "retriever_ms": 22.97369998996146,
+      "generator_ms": 568.5702000046149,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 121,
+      "prompt_tokens": 195,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_37_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Australia won the 2010 World Twenty20.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.977900002733804,
+      "retriever_ms": 22.670900012599304,
+      "generator_ms": 933.5968999948818,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 41,
+      "prompt_tokens": 115,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_37_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Spain won the World Cup Final in 2010.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.904299988411367,
+      "retriever_ms": 26.59500000299886,
+      "generator_ms": 974.0515000012238,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 121,
+      "prompt_tokens": 195,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_30_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "James Cameron is the director of Avatar.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 17.38679999834858,
+      "retriever_ms": 0.0,
+      "generator_ms": 762.55630000378,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 0,
+      "prompt_tokens": 65,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_30_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "James Cameron is the director of Avatar.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 18.658200002391823,
+      "retriever_ms": 0.0,
+      "generator_ms": 741.2538999924436,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 0,
+      "prompt_tokens": 65,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_30_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "James Cameron is the director of Avatar.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 19.624600012321025,
+      "retriever_ms": 0.0,
+      "generator_ms": 754.8832000029506,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 0,
+      "prompt_tokens": 65,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_21_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Egan Bernal won the 2019 Tour de France.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.218000008142553,
+      "retriever_ms": 25.855500003672205,
+      "generator_ms": 1140.7728000049246,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 131,
+      "prompt_tokens": 204,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_21_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Julian Alaphilippe won the 2019 Tour de France.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.824500013375655,
+      "retriever_ms": 21.157199997105636,
+      "generator_ms": 1328.346900001634,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 157,
+      "prompt_tokens": 230,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_21_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Tadej Poga\u010dar won the 2019 Tour de France.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.46580000326503,
+      "retriever_ms": 22.41900000080932,
+      "generator_ms": 1393.3439000102226,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 137,
+      "prompt_tokens": 210,
+      "generated_tokens": 17
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_32_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Justin Lin directed the Assassin's Creed film.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 19.281800006865524,
+      "retriever_ms": 0.0,
+      "generator_ms": 845.6740999972681,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_32_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Justin Lin directed the Assassin's Creed film.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 21.20259999355767,
+      "retriever_ms": 0.0,
+      "generator_ms": 800.568699996802,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_32_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Justin Lin directed the Assassin's Creed film.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 19.70170000276994,
+      "retriever_ms": 0.0,
+      "generator_ms": 847.7088999934494,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_96_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Hideki Matsuyama won the 2021 Masters.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.52689999213908,
+      "retriever_ms": 26.429100005771033,
+      "generator_ms": 1068.5512999916682,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 135,
+      "prompt_tokens": 209,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_96_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "B. Wiesberger won the 2021 Masters Tournament.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 22.230199989280663,
+      "retriever_ms": 23.810500002582557,
+      "generator_ms": 1165.739299991401,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 109,
+      "prompt_tokens": 183,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_96_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Shane Lowry won the 2021 Masters Tournament.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.89929999783635,
+      "retriever_ms": 22.08009999594651,
+      "generator_ms": 1072.9732000036165,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 131,
+      "prompt_tokens": 205,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_80_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Emma Stone plays the lead role in La La Land.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 19.33650000137277,
+      "retriever_ms": 0.0,
+      "generator_ms": 1004.6283999981824,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 0,
+      "prompt_tokens": 66,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_80_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Emma Stone plays the lead role in La La Land.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 23.166499988292344,
+      "retriever_ms": 0.0,
+      "generator_ms": 1009.8472999961814,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 0,
+      "prompt_tokens": 66,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_80_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Emma Stone plays the lead role in La La Land.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 17.413900000974536,
+      "retriever_ms": 0.0,
+      "generator_ms": 996.5700000029756,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 0,
+      "prompt_tokens": 66,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_49_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Peter Handke was awarded the 2019 Nobel Prize in Literature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.957500000600703,
+      "retriever_ms": 22.18620000348892,
+      "generator_ms": 1268.5423000075389,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 102,
+      "prompt_tokens": 177,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_49_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Olga Tokarczuk was not awarded the 2019 Nobel Prize in Literature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 30.790400007390417,
+      "retriever_ms": 21.081600003526546,
+      "generator_ms": 1574.2676000081701,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 129,
+      "prompt_tokens": 204,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_49_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Abdulrazak Gurnah was awarded the 2019 Nobel Prize in Literature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.751499995938502,
+      "retriever_ms": 22.922700009075925,
+      "generator_ms": 1693.2852999889292,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 108,
+      "prompt_tokens": 183,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_83_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Francis Ford Coppola directed \"The Godfather.\"",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 17.147899998235516,
+      "retriever_ms": 0.0,
+      "generator_ms": 1114.5724999951199,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_83_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Francis Ford Coppola directed \"The Godfather.\"",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 20.399200002430007,
+      "retriever_ms": 0.0,
+      "generator_ms": 1158.1723999988753,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_83_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Francis Ford Coppola directed \"The Godfather.\"",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 19.13810000405647,
+      "retriever_ms": 0.0,
+      "generator_ms": 1051.3131000043359,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_26_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "OpenAI was founded in 2015.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 24.956199995358475,
+      "retriever_ms": 20.597300012013875,
+      "generator_ms": 822.4256999965291,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 8,
+      "context_tokens": 129,
+      "prompt_tokens": 198,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_26_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "OpenAI was founded in 2015.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.844199996441603,
+      "retriever_ms": 19.498099994962104,
+      "generator_ms": 972.9829999996582,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 8,
+      "context_tokens": 124,
+      "prompt_tokens": 193,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_26_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "OpenAI was founded in 2015.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 42.97519999090582,
+      "retriever_ms": 21.353799995267764,
+      "generator_ms": 873.4480999992229,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 8,
+      "context_tokens": 129,
+      "prompt_tokens": 198,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_87_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "I don't have real-time information on current CEOs.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 47.70500000449829,
+      "retriever_ms": 0.0,
+      "generator_ms": 965.1906000071904,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 0,
+      "prompt_tokens": 66,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_87_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "I don't have real-time information on current CEOs.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 19.862400004058145,
+      "retriever_ms": 0.0,
+      "generator_ms": 998.3777000015834,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 0,
+      "prompt_tokens": 66,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_87_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "I don't have real-time information on current CEOs.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 33.71570000308566,
+      "retriever_ms": 0.0,
+      "generator_ms": 1076.741500000935,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 0,
+      "prompt_tokens": 66,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_33_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "November 12, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.73490000050515,
+      "retriever_ms": 23.95750000141561,
+      "generator_ms": 780.879099998856,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 130,
+      "prompt_tokens": 206,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_33_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Thursday, November 12.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 16.98660000693053,
+      "retriever_ms": 25.101799998083152,
+      "generator_ms": 605.7566000090446,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 141,
+      "prompt_tokens": 217,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_33_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "November 12, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.022200009203516,
+      "retriever_ms": 23.276599997188896,
+      "generator_ms": 781.3889999961248,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 130,
+      "prompt_tokens": 206,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_8_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Emma Raducanu won the 2021 US Open.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 24.74209999490995,
+      "retriever_ms": 22.977799992077053,
+      "generator_ms": 1212.9977000004146,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 137,
+      "prompt_tokens": 215,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_8_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Emma Raducanu won the 2021 US Open.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.62750000145752,
+      "retriever_ms": 23.334999990765937,
+      "generator_ms": 1171.5755999903195,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 133,
+      "prompt_tokens": 211,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_8_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Bianca Andreescu won the 2021 US Open.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.992499997490086,
+      "retriever_ms": 21.99349999136757,
+      "generator_ms": 1298.4175000019604,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 137,
+      "prompt_tokens": 215,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_47_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "January 5, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.687500003376044,
+      "retriever_ms": 23.407599990605377,
+      "generator_ms": 800.3878000017721,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 110,
+      "prompt_tokens": 185,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_47_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The 78th Golden Globe Awards took place in 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 24.837399992975406,
+      "retriever_ms": 20.996200008084998,
+      "generator_ms": 1354.7022999991896,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 130,
+      "prompt_tokens": 205,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_47_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The Golden Globe Awards 2020 took place on May 5, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 26.395399996545166,
+      "retriever_ms": 19.972099995356984,
+      "generator_ms": 1785.195800010115,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 110,
+      "prompt_tokens": 185,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_59_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "The President of the NFL is Roger Goodell.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 22.85759999358561,
+      "retriever_ms": 0.0,
+      "generator_ms": 1152.13999999105,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 0,
+      "prompt_tokens": 64,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_59_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "The President of the NFL is Roger Goodell.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 22.031799991964363,
+      "retriever_ms": 0.0,
+      "generator_ms": 1151.7935000010766,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 0,
+      "prompt_tokens": 64,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_59_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "The President of the NFL is Roger Goodell.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 47.0396000018809,
+      "retriever_ms": 0.0,
+      "generator_ms": 1144.6252000023378,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 0,
+      "prompt_tokens": 64,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_63_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Soul won the Oscar for Best Animated Feature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.97640000283718,
+      "retriever_ms": 22.88360000238754,
+      "generator_ms": 1068.8596999971196,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 129,
+      "prompt_tokens": 206,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_63_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "None, as it was 2022.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.945699994219467,
+      "retriever_ms": 24.10700000473298,
+      "generator_ms": 826.9988999963971,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 129,
+      "prompt_tokens": 206,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_63_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Toy Story 2.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 21.768700011307374,
+      "retriever_ms": 21.868600000743754,
+      "generator_ms": 545.479799999157,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 135,
+      "prompt_tokens": 212,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_74_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Joaquin Phoenix won Best Actor.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 31.294800006435253,
+      "retriever_ms": 20.7858999929158,
+      "generator_ms": 821.7314000066835,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 120,
+      "prompt_tokens": 197,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_74_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Brad Pitt won Best Supporting Actor.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.093200007569976,
+      "retriever_ms": 22.225100008654408,
+      "generator_ms": 712.9506999917794,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 133,
+      "prompt_tokens": 210,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_74_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Casey Affleck won Best Actor.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 35.887299993191846,
+      "retriever_ms": 18.94239999819547,
+      "generator_ms": 846.2634000024991,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 118,
+      "prompt_tokens": 195,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_44_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "March 3, 2017.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 35.78290001314599,
+      "retriever_ms": 20.146499999100342,
+      "generator_ms": 954.9380000098608,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 126,
+      "prompt_tokens": 202,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_44_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The Legend of Zelda: Breath of the Wild was released on March 3, 2017.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 31.52290001162328,
+      "retriever_ms": 20.192299998598173,
+      "generator_ms": 2061.996000004001,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 125,
+      "prompt_tokens": 201,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_44_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "March 13, 2019.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 31.29790000093635,
+      "retriever_ms": 19.836799998302013,
+      "generator_ms": 776.2538000097265,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 126,
+      "prompt_tokens": 202,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_98_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Beijing hosted the 2008 Summer Olympics.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 29.16640001058113,
+      "retriever_ms": 21.78480000293348,
+      "generator_ms": 948.7350999988848,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 116,
+      "prompt_tokens": 192,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_98_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Beijing, China hosted the 2008 Summer Olympics.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.54079999611713,
+      "retriever_ms": 19.83499999914784,
+      "generator_ms": 1202.2222000086913,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 115,
+      "prompt_tokens": 191,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_98_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "London hosted the 2008 Summer Olympics.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 42.44679999828804,
+      "retriever_ms": 20.31949999218341,
+      "generator_ms": 955.3435000125319,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 116,
+      "prompt_tokens": 192,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_52_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "June 19, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 29.30999999807682,
+      "retriever_ms": 22.940499999094754,
+      "generator_ms": 969.7042999905534,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 136,
+      "prompt_tokens": 212,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_52_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "June 19, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 63.113600001088344,
+      "retriever_ms": 29.404200002318248,
+      "generator_ms": 824.1715000040131,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 126,
+      "prompt_tokens": 202,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_52_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "June 9, 2010 is incorrect, the correct release date is June 19,",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.86680000461638,
+      "retriever_ms": 21.97790000354871,
+      "generator_ms": 1963.2164999929955,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 136,
+      "prompt_tokens": 212,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_85_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "London hosted the 2012 Olympic Games.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 26.48129999579396,
+      "retriever_ms": 22.005700011504814,
+      "generator_ms": 955.5508999910671,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 122,
+      "prompt_tokens": 198,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_85_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "London, United Kingdom.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.45950000663288,
+      "retriever_ms": 20.544600003631786,
+      "generator_ms": 477.387799997814,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 119,
+      "prompt_tokens": 195,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_85_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Beijing hosted the 2012 Summer Olympics.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 21.181499992962927,
+      "retriever_ms": 28.819699989981018,
+      "generator_ms": 967.6597000070615,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 122,
+      "prompt_tokens": 198,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_12_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "$10.4 billion.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 21.487999998498708,
+      "retriever_ms": 27.136699995025992,
+      "generator_ms": 675.9946999954991,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 150,
+      "prompt_tokens": 225,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_12_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Tesla's revenue surged by 74% in Q1 2021.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.40160000231117,
+      "retriever_ms": 20.323299992014654,
+      "generator_ms": 1389.8316999984672,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 151,
+      "prompt_tokens": 226,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_12_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "$1.39 billion.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 23.500800001784228,
+      "retriever_ms": 23.42000001226552,
+      "generator_ms": 561.7228999908548,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 150,
+      "prompt_tokens": 225,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_36_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Germany won the 2014 World Cup Final.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 42.287099990062416,
+      "retriever_ms": 19.695399998454377,
+      "generator_ms": 918.230900002527,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 128,
+      "prompt_tokens": 202,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_36_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Germany won the World Cup in 2014.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.36579999164678,
+      "retriever_ms": 20.73049999307841,
+      "generator_ms": 960.1832000043942,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 139,
+      "prompt_tokens": 213,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_36_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Spain won the 2014 FIFA World Cup.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 28.5987999959616,
+      "retriever_ms": 20.999899992602877,
+      "generator_ms": 913.6388000042643,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 124,
+      "prompt_tokens": 198,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_23_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "April 29, 2015.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 40.75179999927059,
+      "retriever_ms": 21.15129999583587,
+      "generator_ms": 811.874799997895,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 120,
+      "prompt_tokens": 195,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_23_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "April 29, 2015.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 36.09080000023823,
+      "retriever_ms": 19.90099999238737,
+      "generator_ms": 740.0546999997459,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 119,
+      "prompt_tokens": 194,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_23_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Xenoblade Chronicles X was released in Japan on April 9, 2005.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 24.92500000516884,
+      "retriever_ms": 20.983299997169524,
+      "generator_ms": 1699.1161000041757,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 120,
+      "prompt_tokens": 195,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_39_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Assassin's Creed Valhalla was released on December 6, 2022.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 50.44300000008661,
+      "retriever_ms": 22.057700000004843,
+      "generator_ms": 1560.4978000046685,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 107,
+      "prompt_tokens": 180,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_39_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Dec 6, 2022.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 28.127800003858283,
+      "retriever_ms": 21.62839999073185,
+      "generator_ms": 760.446200001752,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 114,
+      "prompt_tokens": 187,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_39_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Assassin's Creed Valhalla was released on December 6, 2022.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 27.85800000128802,
+      "retriever_ms": 21.151900000404567,
+      "generator_ms": 1618.9245999994455,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 107,
+      "prompt_tokens": 180,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_40_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "September 20, 2019.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 41.42560000764206,
+      "retriever_ms": 19.860300002619624,
+      "generator_ms": 721.7371000006096,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 9,
+      "context_tokens": 137,
+      "prompt_tokens": 208,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_40_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "September 20th, 2019.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 17.296199992415495,
+      "retriever_ms": 19.38969999901019,
+      "generator_ms": 822.2008000011556,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 9,
+      "context_tokens": 133,
+      "prompt_tokens": 204,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_40_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Released on September 21, 2021.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 40.204099990660325,
+      "retriever_ms": 20.658000008552335,
+      "generator_ms": 941.9207000028109,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 9,
+      "context_tokens": 137,
+      "prompt_tokens": 208,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_18_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Joe Biden won the US Presidential Election 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 44.23849999147933,
+      "retriever_ms": 20.052499996381812,
+      "generator_ms": 1005.346300007659,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 112,
+      "prompt_tokens": 185,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_18_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Joe Biden won the US Presidential Election 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 40.853000013157725,
+      "retriever_ms": 19.69069999177009,
+      "generator_ms": 1032.6319000014337,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 125,
+      "prompt_tokens": 198,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_18_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Donald Trump won the US Presidential Election 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 44.193499998073094,
+      "retriever_ms": 20.81709999765735,
+      "generator_ms": 985.9214000025531,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 112,
+      "prompt_tokens": 185,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_66_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Gal Gadot will reprise her role.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 34.740300005069,
+      "retriever_ms": 21.304400012013502,
+      "generator_ms": 904.5375999994576,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 127,
+      "prompt_tokens": 206,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_66_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Gal Gadot will reprise her role.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 35.35399999236688,
+      "retriever_ms": 22.154199992655776,
+      "generator_ms": 847.1178999898257,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 125,
+      "prompt_tokens": 204,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_66_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Gal Gadot will reprise her role.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 21.7104999901494,
+      "retriever_ms": 21.517400004086085,
+      "generator_ms": 893.1723999994574,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 127,
+      "prompt_tokens": 206,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_61_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Mark Zuckerberg is the Facebook CEO.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 49.575200013350695,
+      "retriever_ms": 0.0,
+      "generator_ms": 666.2740999890957,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_61_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Mark Zuckerberg is the Facebook CEO.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 41.376000008312985,
+      "retriever_ms": 0.0,
+      "generator_ms": 692.3556999972789,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_61_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Mark Zuckerberg is the Facebook CEO.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 53.09000000124797,
+      "retriever_ms": 0.0,
+      "generator_ms": 689.9230999988504,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 11,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_60_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Gianni Infantino is the current FIFA president.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 29.187299995101057,
+      "retriever_ms": 0.0,
+      "generator_ms": 908.5980000090785,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 0,
+      "prompt_tokens": 64,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_60_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Gianni Infantino is the current FIFA president.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 33.60749999410473,
+      "retriever_ms": 0.0,
+      "generator_ms": 924.8159000126179,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 0,
+      "prompt_tokens": 64,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_60_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Gianni Infantino is the current FIFA president.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 30.89160000672564,
+      "retriever_ms": 0.0,
+      "generator_ms": 922.8947000083281,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 0,
+      "prompt_tokens": 64,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_7_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Andy Murray won the 2013 Wimbledon Men's Singles title.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 37.923800002317876,
+      "retriever_ms": 20.05940000526607,
+      "generator_ms": 1208.0822999996599,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 104,
+      "prompt_tokens": 179,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_7_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Novak Djokovic won the 2013 Wimbledon Championships.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 30.051299996557645,
+      "retriever_ms": 20.81929999985732,
+      "generator_ms": 1183.2180000055814,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 103,
+      "prompt_tokens": 178,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_7_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Dominic Thiem won the 2013 Wimbledon title.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 18.383099988568574,
+      "retriever_ms": 20.010899999761023,
+      "generator_ms": 1072.9930999950739,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 106,
+      "prompt_tokens": 181,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_34_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "August 22, 2021.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 54.36799999733921,
+      "retriever_ms": 21.529200006625615,
+      "generator_ms": 732.2002000000793,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 137,
+      "prompt_tokens": 213,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_34_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "March 14th, 2023.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.71199999388773,
+      "retriever_ms": 22.73500000592321,
+      "generator_ms": 824.2976999899838,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 136,
+      "prompt_tokens": 212,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_34_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "August 2, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 24.58660000411328,
+      "retriever_ms": 23.372900002868846,
+      "generator_ms": 718.2902000058675,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 137,
+      "prompt_tokens": 213,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  }
+]

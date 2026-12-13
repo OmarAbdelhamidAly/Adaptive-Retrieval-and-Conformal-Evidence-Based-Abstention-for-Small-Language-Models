@@ -34,6 +34,20 @@ BENCHMARK_VARIANTS: List[SystemVariant] = [
     SystemVariant.CARE_RAG,
 ]
 
+FULL_BENCHMARK_VARIANTS: List[SystemVariant] = [
+    SystemVariant.DIRECT_LLM,
+    SystemVariant.NAIVE_RAG,
+    SystemVariant.PROMPT_ABSTAIN,
+    SystemVariant.ADAPTIVE_RAG,
+    SystemVariant.TARG,
+    SystemVariant.FLARE,
+    SystemVariant.CRAG,
+    SystemVariant.SABER,
+    SystemVariant.CRAG_LITE,
+    SystemVariant.SABER_LITE,
+    SystemVariant.CARE_RAG,
+]
+
 ABLATION_VARIANTS: List[SystemVariant] = [
     SystemVariant.CARE_RAG,
     SystemVariant.ABL_NO_ENTROPY_GATE,
@@ -53,19 +67,41 @@ class NotebookExperimentFacade:
     def load_suite(
         self, suite: str, limit: int = 60, seed: int = 42, start_group: int = 0
     ) -> List[QuerySample]:
-        """Loads 'popqa', 'grab', or 'rgb' benchmark suite."""
+        """Loads benchmark suite; sets global corpus automatically on open-corpus suites."""
         repo = self.container.dataset_repo()
         if suite == "popqa":
             return repo.load_popqa(n_samples=limit, seed=seed)
+        if suite == "popqa_corpus":
+            samples, corpus = repo.load_popqa_corpus_suite(n_samples=limit, seed=seed)
+            self.container.set_global_corpus(corpus)
+            return samples
         if suite == "grab":
             return repo.load_grab_4_condition_suite(
-                n_base=max(1, limit // 4), seed=seed, start_group=start_group
+                n_base=max(1, limit // 4), seed=seed, start_group=start_group, degraded_mode="drop_hop"
             )
+        if suite == "grab_q50":
+            return repo.load_grab_4_condition_suite(
+                n_base=max(1, limit // 4), seed=seed, start_group=start_group, degraded_mode="q50"
+            )
+        if suite == "hotpot_open":
+            samples, corpus = repo.load_hotpot_open_corpus(
+                n_samples=limit, seed=seed, start_group=start_group
+            )
+            self.container.set_global_corpus(corpus)
+            return samples
         if suite == "rgb":
             return repo.load_rgb_negative_rejection(
                 n_samples=limit, seed=seed, start_group=start_group
             )
-        raise ValueError(f"Unsupported suite '{suite}'. Choose from: 'popqa', 'grab', 'rgb'.")
+        if suite == "squad2":
+            return repo.load_squad2_selective(
+                n_samples=limit, seed=seed, start_offset=start_group
+            )
+        if suite == "saber_conflict":
+            return repo.load_saber_conflict_suite(seed=seed)
+        raise ValueError(
+            f"Unsupported suite '{suite}'. Choose from: 'popqa', 'popqa_corpus', 'grab', 'grab_q50', 'hotpot_open', 'rgb', 'squad2', 'saber_conflict'."
+        )
 
     def preview_samples(self, samples: Sequence[QuerySample], n: int = 5) -> Any:
         """Returns a formatted Pandas DataFrame previewing loaded samples."""
@@ -86,7 +122,7 @@ class NotebookExperimentFacade:
         return pd.DataFrame(rows)
 
     def calibrate(self, cal_samples: Sequence[QuerySample]) -> ConformalThresholds:
-        """Runs Split-Conformal Calibration and persists thresholds."""
+        """Runs Split-Conformal Calibration (plus SABER probe fitting) and persists thresholds."""
         import gc
 
         thresholds = self.container.calibration_use_case().execute(cal_samples)
@@ -134,12 +170,12 @@ class NotebookExperimentFacade:
                 tag = "[CACHED]"
             else:
                 policy = VARIANT_POLICIES[variant]
-                if not (policy.use_nli_gate or policy.filter_passages):
+                if not (policy.use_nli_gate or policy.filter_passages or policy.use_true_crag):
                     self.container.release_verifier()
                 var_outcomes = []
                 for idx, sample in enumerate(tqdm(samples, desc=f"[{variant.value}]", leave=False)):
                     var_outcomes.append(pipeline.execute(sample, variant))
-                    if idx % 4 == 3:
+                    if idx % 8 == 7:
                         try:
                             import torch
                             if torch.cuda.is_available():
@@ -159,7 +195,7 @@ class NotebookExperimentFacade:
 
             dt = time.perf_counter() - t_var
             print(
-                f"{tag} {variant.value:20s} ({dt:5.1f}s) | F1={summary.answered_f1_pct:5.1f}% | "
+                f"{tag} {variant.value:20s} ({dt:5.1f}s) | EM={summary.exact_match_pct:5.1f}% | F1={summary.answered_f1_pct:5.1f}% | "
                 f"CAR(Miss)={summary.car_missing_pct:5.1f}% | CAR(Misl)={summary.car_misleading_pct:5.1f}% | "
                 f"OverAbs={summary.over_abstention_pct:5.1f}% | P50={summary.p50_latency_ms:5.0f}ms | "
                 f"Toks={summary.avg_total_tokens:4.0f}",

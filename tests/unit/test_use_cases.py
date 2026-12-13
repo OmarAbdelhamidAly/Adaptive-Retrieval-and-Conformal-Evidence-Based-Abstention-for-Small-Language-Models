@@ -123,7 +123,8 @@ def test_care_rag_prevents_iterative_abstention_collapse():
 def test_calibration_and_trilemma_evaluator():
     gen, ret, ver = _build_mocks()
     ret.retrieve.return_value = ([EvidencePassage(0, "Doc", 1.0)], 4.0)
-    gen.generate_prefix_with_uncertainty.return_value = PrefixGenerationDTO("Ans1", 0.30, 0.5, 10, 2, 12.0)
+    ver.score_passage_relevance.return_value = ([EvidencePassage(0, "Doc", 0.9)], 2.0)
+    gen.generate_prefix_with_uncertainty.return_value = PrefixGenerationDTO("Ans1", 0.08, 4.5, 10, 2, 12.0)
     gen.generate_answer.return_value = AnswerGenerationDTO("WrongGuess", 20, 10, 2, 20.0)
     ver.verify.side_effect = [
         VerificationResult(0.30, 0.10, 0.0, 0.0, 10.0),
@@ -235,3 +236,51 @@ def test_care_rag_ignores_high_entropy_pk_prior_despite_high_margin():
     assert ver.verify.call_args.args[3] == ""
     assert not out.abstained
     assert out.output_text == "Pixar's Soul"
+
+
+@pytest.mark.unit
+def test_abl_no_multi_hop_preserves_lookup_guard():
+    gen, ret, ver = _build_mocks()
+    gen.generate_prefix_with_uncertainty.return_value = PrefixGenerationDTO(
+        text="1995", mean_entropy=0.10, mean_margin=6.0, prompt_tokens=10, generated_tokens=2, latency_ms=10.0
+    )
+    ret.retrieve.return_value = ([EvidencePassage(0, "Released in 2019", 1.0)], 4.0)
+    ver.score_passage_relevance.return_value = ([EvidencePassage(0, "Released in 2019", 0.9)], 2.0)
+    gen.generate_answer.return_value = AnswerGenerationDTO("2019", 20, 10, 2, 15.0)
+    ver.verify.return_value = VerificationResult(0.92, 0.02, 0.0, 0.0, 8.0)
+
+    uc = ExecuteRagPipelineUseCase(gen, ret, ver, PipelineConfigDTO())
+    sample = QuerySample("t2019", "Who won the 2019 US Open?", ["Rafael Nadal"])
+    out = uc.execute(sample, SystemVariant.ABL_NO_MULTI_HOP)
+    assert out.route_used == RouteClass.C1_SINGLE_HOP
+    assert ret.retrieve.call_count == 1
+
+
+@pytest.mark.unit
+def test_faithful_flare_crag_and_saber_variants():
+    gen, ret, ver = _build_mocks()
+    gen.generate_with_token_probs.side_effect = [
+        (AnswerGenerationDTO("Uncertain 2020", 12, 0, 2, 15.0), [("Uncertain", 0.2), ("2020", 0.9)]),
+        (AnswerGenerationDTO("Nadal", 22, 10, 1, 15.0), [("Nadal", 0.95)]),
+    ]
+    ret.retrieve.return_value = ([EvidencePassage(0, "Rafael Nadal won.", 1.0)], 4.0)
+    uc = ExecuteRagPipelineUseCase(gen, ret, ver, PipelineConfigDTO())
+    flare_out = uc.execute(QuerySample("fl", "Who won?", ["Nadal"]), SystemVariant.FLARE)
+    assert flare_out.hops_executed == 1
+    assert flare_out.output_text == "Nadal"
+
+    ver.crag_evaluate_and_refine.return_value = ("INCORRECT", [], 5.0)
+    gen.generate_followup_query.return_value = ("refined search", 10, 5.0)
+    gen.generate_answer.return_value = AnswerGenerationDTO("Nadal", 20, 10, 1, 15.0)
+    crag_out = uc.execute(QuerySample("cr", "Who won?", ["Nadal"]), SystemVariant.CRAG)
+    assert gen.generate_followup_query.call_count == 1
+    assert crag_out.output_text == "Nadal"
+
+    gen.generate_answer.side_effect = [
+        AnswerGenerationDTO("WrongPK", 10, 0, 1, 10.0),
+        AnswerGenerationDTO("WrongCK", 20, 10, 1, 10.0),
+    ]
+    gen.predict_saber_beliefs.return_value = (0.15, 0.20)  # C00 -> Abstain
+    saber_out = uc.execute(QuerySample("sb", "Hard question?", ["True"]), SystemVariant.SABER)
+    assert saber_out.abstained
+    assert saber_out.reason == AbstentionReason.INSUFFICIENT_EVIDENCE

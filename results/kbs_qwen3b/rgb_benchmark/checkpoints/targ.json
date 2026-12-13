@@ -1,0 +1,4502 @@
+[
+  {
+    "sample_id": "rgb_42_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Novak Djokovic",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 627.2575000039069,
+      "retriever_ms": 0.0,
+      "generator_ms": 620.761099999072,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.9630973413586617,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_42_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Novak Djokovic",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 600.3313999972306,
+      "retriever_ms": 0.0,
+      "generator_ms": 611.4753000001656,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.9630973413586617,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_42_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Novak Djokovic",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 614.3745000008494,
+      "retriever_ms": 0.0,
+      "generator_ms": 618.5526999979629,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.9630973413586617,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_41_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Ashleigh Barty",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 607.4310999974841,
+      "retriever_ms": 24.539199999708217,
+      "generator_ms": 507.7806999979657,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 162,
+      "prompt_tokens": 236,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_41_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Ashley Harkarvy (No. 5)",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 609.7166000035941,
+      "retriever_ms": 20.694799997727387,
+      "generator_ms": 1265.0985000000219,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 167,
+      "prompt_tokens": 241,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_41_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Angelique Kerber was No. 1 in 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 609.0557999996236,
+      "retriever_ms": 21.733699999458622,
+      "generator_ms": 1646.7044000019087,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 162,
+      "prompt_tokens": 236,
+      "generated_tokens": 17
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_91_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "July 23, 2020",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 805.6567999956314,
+      "retriever_ms": 0.0,
+      "generator_ms": 1102.9657999970368,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.9024651870131493,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_91_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "July 23, 2020",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 844.2759999961709,
+      "retriever_ms": 0.0,
+      "generator_ms": 1082.819000002928,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.9024651870131493,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_91_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "July 23, 2020",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 799.0378000031342,
+      "retriever_ms": 0.0,
+      "generator_ms": 1071.978100000706,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.9024651870131493,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_9_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Dominic Thiem won",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 318.4583999973256,
+      "retriever_ms": 24.45919999445323,
+      "generator_ms": 590.248900000006,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 183,
+      "prompt_tokens": 256,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_9_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Medvedev won",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 317.5805999999284,
+      "retriever_ms": 22.53319999726955,
+      "generator_ms": 499.1089999966789,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 181,
+      "prompt_tokens": 254,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_9_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Andy Murray won the men's singles U.S. Open in 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 321.0957000046619,
+      "retriever_ms": 21.226700002443977,
+      "generator_ms": 1866.0359999994398,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 182,
+      "prompt_tokens": 255,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_65_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Asher Angel will play Billy Batson.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 806.0456000021077,
+      "retriever_ms": 23.208600003272295,
+      "generator_ms": 981.8627999993623,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 138,
+      "prompt_tokens": 210,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_65_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Zachary Levi will play Billy Batson.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 786.448399994697,
+      "retriever_ms": 21.474100001796614,
+      "generator_ms": 1051.306499997736,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 140,
+      "prompt_tokens": 212,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_65_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Gal Gadot will play Billy Batson.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 791.5644000022439,
+      "retriever_ms": 21.7149000018253,
+      "generator_ms": 977.8093000059016,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 138,
+      "prompt_tokens": 210,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_50_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Olga Tokarczuk",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 792.2067000035895,
+      "retriever_ms": 21.60310000181198,
+      "generator_ms": 693.33639999968,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 135,
+      "prompt_tokens": 205,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_50_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Not awarded this year",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 790.9156000023359,
+      "retriever_ms": 21.29889999923762,
+      "generator_ms": 489.0049000023282,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 149,
+      "prompt_tokens": 219,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_50_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Peter Handke was awarded",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 783.595000000787,
+      "retriever_ms": 20.02800000627758,
+      "generator_ms": 590.0579000008292,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 126,
+      "prompt_tokens": 196,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_1_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Norway",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 318.43710000248393,
+      "retriever_ms": 21.84010000200942,
+      "generator_ms": 306.9348000062746,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 127,
+      "prompt_tokens": 199,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_1_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "USA dominated medals",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 319.6334999956889,
+      "retriever_ms": 22.56910000141943,
+      "generator_ms": 404.41859999555163,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 146,
+      "prompt_tokens": 218,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_1_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "United States won most",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 323.3527000047616,
+      "retriever_ms": 21.76830000098562,
+      "generator_ms": 507.053299996187,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 130,
+      "prompt_tokens": 202,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_70_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "September 23, 2013",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 513.9864000011585,
+      "retriever_ms": 22.581500001251698,
+      "generator_ms": 1066.9599999964703,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 120,
+      "prompt_tokens": 187,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_70_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "First Look: The Blacklist Season 7.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 507.52210000064224,
+      "retriever_ms": 22.896899994520936,
+      "generator_ms": 1071.4090000037686,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 128,
+      "prompt_tokens": 195,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_70_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2003-09-03",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 507.8492000029655,
+      "retriever_ms": 21.146500002942048,
+      "generator_ms": 1083.1490000055055,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 119,
+      "prompt_tokens": 186,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_15_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "July 21, 2017",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 805.1582000043709,
+      "retriever_ms": 22.9512000005343,
+      "generator_ms": 1080.0473000053898,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 145,
+      "prompt_tokens": 209,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_15_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "August 17, 2017",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 799.3069000003743,
+      "retriever_ms": 21.115899995493237,
+      "generator_ms": 1087.0622000002186,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 145,
+      "prompt_tokens": 209,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_15_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "July 1, 2017",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 790.6851000007009,
+      "retriever_ms": 21.088700006657746,
+      "generator_ms": 970.8024999999907,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 144,
+      "prompt_tokens": 208,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_78_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Juliana Urtubey",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 512.6233999981196,
+      "retriever_ms": 20.893799999612384,
+      "generator_ms": 699.113299997407,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 131,
+      "prompt_tokens": 202,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_78_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "John Arthur (Utah)",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 512.5616999939666,
+      "retriever_ms": 21.042600004875567,
+      "generator_ms": 706.909499996982,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 156,
+      "prompt_tokens": 227,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_78_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Tabatha Rosproy was named.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 509.03960000141524,
+      "retriever_ms": 23.342399996181484,
+      "generator_ms": 891.5301000015461,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 129,
+      "prompt_tokens": 200,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_73_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "\"The Shape of Water\"",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 431.638699999894,
+      "retriever_ms": 22.799800004577264,
+      "generator_ms": 621.0702999960631,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 128,
+      "prompt_tokens": 199,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_73_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "\"La La Land\"",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 438.5076999969897,
+      "retriever_ms": 27.133899995533284,
+      "generator_ms": 589.7774000040954,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 138,
+      "prompt_tokens": 209,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_73_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "\"Green Book\"",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 413.2495000012568,
+      "retriever_ms": 21.232500002952293,
+      "generator_ms": 510.5918000044767,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 126,
+      "prompt_tokens": 197,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_10_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Bianca Andreescu won.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 517.1502000011969,
+      "retriever_ms": 23.487599995860364,
+      "generator_ms": 894.8655999993207,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 140,
+      "prompt_tokens": 213,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_10_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Coco Gauff won U.S. Open women's singles 2019.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 519.1102000026149,
+      "retriever_ms": 22.46999999624677,
+      "generator_ms": 1856.3190999993822,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 128,
+      "prompt_tokens": 201,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_10_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Emma Raducanu won.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 504.0131999994628,
+      "retriever_ms": 22.15019999857759,
+      "generator_ms": 789.9123999959556,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 140,
+      "prompt_tokens": 213,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_55_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "November 17, 2019",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 791.2355000007665,
+      "retriever_ms": 20.113500002480578,
+      "generator_ms": 1085.7016000009025,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 133,
+      "prompt_tokens": 199,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_55_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "November 17, 2019",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 829.296500000055,
+      "retriever_ms": 21.98280000447994,
+      "generator_ms": 1089.239799999632,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 137,
+      "prompt_tokens": 203,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_55_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "November 17, 2019",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 800.8454000009806,
+      "retriever_ms": 21.98070000304142,
+      "generator_ms": 1085.4799000007915,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 134,
+      "prompt_tokens": 200,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_56_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "James Cameron directed Titanic.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 613.8069000007818,
+      "retriever_ms": 20.0089999998454,
+      "generator_ms": 592.6402999975835,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 148,
+      "prompt_tokens": 208,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_56_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Cameron directed Titanic.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 651.1667000013404,
+      "retriever_ms": 21.144999998796266,
+      "generator_ms": 608.6079000015161,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 145,
+      "prompt_tokens": 205,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_56_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "James Cameron directed Titanic.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 612.216499997885,
+      "retriever_ms": 20.423800000571646,
+      "generator_ms": 593.6747000014293,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 151,
+      "prompt_tokens": 211,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_72_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "October 12, 2017",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 805.1073999959044,
+      "retriever_ms": 0.0,
+      "generator_ms": 1113.437799998792,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 0,
+      "prompt_tokens": 62,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.916059598326683,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_72_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "October 12, 2017",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 792.7261000004364,
+      "retriever_ms": 0.0,
+      "generator_ms": 1066.2591000000248,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 0,
+      "prompt_tokens": 62,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.916059598326683,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_72_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "October 12, 2017",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 782.887400004256,
+      "retriever_ms": 0.0,
+      "generator_ms": 1057.202200005122,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 0,
+      "prompt_tokens": 62,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.916059598326683,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_45_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "June 2011",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 498.35709999752,
+      "retriever_ms": 22.974899999098852,
+      "generator_ms": 704.5738999950117,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 122,
+      "prompt_tokens": 192,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_45_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The Legend of Zelda: Ocarina of Time released in 2002.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 515.0846000033198,
+      "retriever_ms": 22.780399995099287,
+      "generator_ms": 1823.1914999996661,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 133,
+      "prompt_tokens": 203,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_45_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "June 2011",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 499.06080000073416,
+      "retriever_ms": 20.61360000516288,
+      "generator_ms": 669.6808999986388,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 122,
+      "prompt_tokens": 192,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_48_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Abdulrazak Gurnah was awarded",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 408.8629000034416,
+      "retriever_ms": 21.611399999528658,
+      "generator_ms": 1052.9596000051242,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 121,
+      "prompt_tokens": 191,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_48_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Gurnah was awarded",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 407.00939999805996,
+      "retriever_ms": 19.889000002876855,
+      "generator_ms": 620.4533999989508,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 41,
+      "prompt_tokens": 111,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_48_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Olga Tokarczuk",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 420.0605000005453,
+      "retriever_ms": 21.522499999264255,
+      "generator_ms": 698.2401999994181,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 121,
+      "prompt_tokens": 191,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_92_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "June 23, 2021",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 788.7436000019079,
+      "retriever_ms": 0.0,
+      "generator_ms": 1056.1129999987315,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.9179960787296295,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_92_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "June 23, 2021",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 781.9548000043142,
+      "retriever_ms": 0.0,
+      "generator_ms": 1052.813200003584,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.9179960787296295,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_92_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "June 23, 2021",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 774.4588999994448,
+      "retriever_ms": 0.0,
+      "generator_ms": 1080.6569999986095,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.9179960787296295,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_76_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "LEGO Group's CEO was Niels B. Christiansen in 2021.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 592.2922000027029,
+      "retriever_ms": 21.26000000134809,
+      "generator_ms": 1890.942799996992,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 133,
+      "prompt_tokens": 202,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_76_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Anne-Birgitte Albrectsen",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 585.6494999970892,
+      "retriever_ms": 22.018299998308066,
+      "generator_ms": 856.4213999998174,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 134,
+      "prompt_tokens": 203,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_76_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "LEGO Group's CEO in 2021 was Mar.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 588.61440000328,
+      "retriever_ms": 20.11779999884311,
+      "generator_ms": 1416.0807999942335,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 133,
+      "prompt_tokens": 202,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_37_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Australia won",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 403.463799993915,
+      "retriever_ms": 23.21970000048168,
+      "generator_ms": 300.41869999695336,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 127,
+      "prompt_tokens": 196,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_37_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Australia won the World Cup Final.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 424.9629999976605,
+      "retriever_ms": 20.655899999837857,
+      "generator_ms": 779.443799998262,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 47,
+      "prompt_tokens": 116,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_37_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Australia won",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 409.4210000039311,
+      "retriever_ms": 22.408600001654122,
+      "generator_ms": 308.1598999997368,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 127,
+      "prompt_tokens": 196,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_30_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "James Cameron directed Avatar.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 304.1330000050948,
+      "retriever_ms": 19.753100001253188,
+      "generator_ms": 588.3589000004577,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 50,
+      "context_tokens": 132,
+      "prompt_tokens": 197,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_30_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "James Cameron",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 322.94220000039786,
+      "retriever_ms": 21.621100000629667,
+      "generator_ms": 302.7161999998498,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 50,
+      "context_tokens": 149,
+      "prompt_tokens": 214,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_30_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "James Cameron",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 316.13739999738755,
+      "retriever_ms": 24.82659999805037,
+      "generator_ms": 333.6137000005692,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 50,
+      "context_tokens": 133,
+      "prompt_tokens": 198,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_21_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Egan Bernal won",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 864.9244999978691,
+      "retriever_ms": 23.33310000540223,
+      "generator_ms": 628.7081000045873,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 141,
+      "prompt_tokens": 209,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_21_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Julian Alaphilippe won",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 826.7724999968777,
+      "retriever_ms": 23.044499997922685,
+      "generator_ms": 947.0164999947883,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 169,
+      "prompt_tokens": 237,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_21_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Tadej Poga\u010dar won",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 828.577200001746,
+      "retriever_ms": 22.65369999804534,
+      "generator_ms": 959.2518999997992,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 147,
+      "prompt_tokens": 215,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_32_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Justin Kurzel",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 376.20130000141216,
+      "retriever_ms": 24.118200002703816,
+      "generator_ms": 419.56849999405676,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 52,
+      "context_tokens": 124,
+      "prompt_tokens": 191,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_32_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Justin Kurze",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 336.996400001226,
+      "retriever_ms": 24.665600001753774,
+      "generator_ms": 426.84469999949215,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 52,
+      "context_tokens": 129,
+      "prompt_tokens": 196,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_32_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Justin Kurze",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 365.4065999944578,
+      "retriever_ms": 26.25909999915166,
+      "generator_ms": 450.8930999945733,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 52,
+      "context_tokens": 123,
+      "prompt_tokens": 190,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_96_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Hideki Matsuyama won",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 444.3889999965904,
+      "retriever_ms": 23.41280000109691,
+      "generator_ms": 745.5571000027703,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 149,
+      "prompt_tokens": 218,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_96_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "T40: B. Wiesberger",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 445.9923999966122,
+      "retriever_ms": 22.82320000085747,
+      "generator_ms": 1030.7441999975708,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 119,
+      "prompt_tokens": 188,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_96_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Shane Lowry won",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 431.6136999987066,
+      "retriever_ms": 23.237599998537917,
+      "generator_ms": 649.8275000049034,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 145,
+      "prompt_tokens": 214,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_80_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Emma Stone",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 428.6398000040208,
+      "retriever_ms": 23.66949999850476,
+      "generator_ms": 325.425200004247,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 52,
+      "context_tokens": 104,
+      "prompt_tokens": 170,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_80_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Rachel McAdams",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 423.416300000099,
+      "retriever_ms": 23.55109999916749,
+      "generator_ms": 514.5957999993698,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 52,
+      "context_tokens": 35,
+      "prompt_tokens": 101,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_80_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Sally Hawkins",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 427.63060000288533,
+      "retriever_ms": 23.1975999995484,
+      "generator_ms": 420.97170000488404,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 52,
+      "context_tokens": 105,
+      "prompt_tokens": 171,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_49_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Peter Handke awarded",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 632.5493999975151,
+      "retriever_ms": 23.74480000435142,
+      "generator_ms": 526.1040999976103,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 116,
+      "prompt_tokens": 186,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_49_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Olga Tokarczuk for 2018",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 626.0706999964896,
+      "retriever_ms": 23.246300006576348,
+      "generator_ms": 1341.2231000038446,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 148,
+      "prompt_tokens": 218,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_49_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Abdulrazak Gurnah",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 635.1349000033224,
+      "retriever_ms": 22.691899997880682,
+      "generator_ms": 905.4382000031183,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 122,
+      "prompt_tokens": 192,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_83_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Francis Ford Coppola",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 635.876600004849,
+      "retriever_ms": 0.0,
+      "generator_ms": 628.9223999992828,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.9066181778907776,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_83_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Francis Ford Coppola",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 649.1135000032955,
+      "retriever_ms": 0.0,
+      "generator_ms": 621.6224000017974,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.9066181778907776,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_83_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Francis Ford Coppola",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 617.1071999997366,
+      "retriever_ms": 0.0,
+      "generator_ms": 631.6507999945316,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.9066181778907776,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_26_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "OpenAI founded in 2015",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 526.2177999975393,
+      "retriever_ms": 24.417299995548092,
+      "generator_ms": 1039.025500002026,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 49,
+      "context_tokens": 133,
+      "prompt_tokens": 195,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_26_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2015",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 525.0744000004488,
+      "retriever_ms": 22.147099996800534,
+      "generator_ms": 530.9715000039432,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 49,
+      "context_tokens": 130,
+      "prompt_tokens": 192,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_26_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2015",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 541.2765000000945,
+      "retriever_ms": 23.53959999891231,
+      "generator_ms": 531.2525999979698,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 49,
+      "context_tokens": 133,
+      "prompt_tokens": 195,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_87_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Abigail Johnson",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 419.65100000379607,
+      "retriever_ms": 23.218599999381695,
+      "generator_ms": 416.7105000014999,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 52,
+      "context_tokens": 113,
+      "prompt_tokens": 179,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_87_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Abigail P. \"Abby\" Johnson",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 441.0390999983065,
+      "retriever_ms": 22.191099997144192,
+      "generator_ms": 1048.9090000046417,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 52,
+      "context_tokens": 118,
+      "prompt_tokens": 184,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_87_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Johnson II",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 453.80260000092676,
+      "retriever_ms": 22.43820000148844,
+      "generator_ms": 334.3613999968511,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 52,
+      "context_tokens": 112,
+      "prompt_tokens": 178,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_33_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "October 4, 2023",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 835.058199998457,
+      "retriever_ms": 0.0,
+      "generator_ms": 1025.6071999974665,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.8637932687997818,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_33_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "October 4, 2023",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 830.4562999983318,
+      "retriever_ms": 0.0,
+      "generator_ms": 1022.8997000012896,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.8637932687997818,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_33_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "October 4, 2023",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 843.1424999944284,
+      "retriever_ms": 0.0,
+      "generator_ms": 1034.633399998711,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.8637932687997818,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_8_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Emma Raducanu won.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 636.5795000019716,
+      "retriever_ms": 23.95000000251457,
+      "generator_ms": 822.490899998229,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 151,
+      "prompt_tokens": 224,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_8_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Raducanu won the women's singles U.S. Open 2021.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 639.2877999969642,
+      "retriever_ms": 22.553999995579943,
+      "generator_ms": 2061.178000003565,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 145,
+      "prompt_tokens": 218,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_8_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Bianca Andreescu won",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 625.354800002242,
+      "retriever_ms": 23.651200004678685,
+      "generator_ms": 832.5965999974869,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 151,
+      "prompt_tokens": 224,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_47_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "January 5, 2020",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 847.569099998509,
+      "retriever_ms": 0.0,
+      "generator_ms": 1047.4350000004051,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.9136249348521233,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_47_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "January 5, 2020",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 844.3475000021863,
+      "retriever_ms": 0.0,
+      "generator_ms": 1028.356700000586,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.9136249348521233,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_47_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "January 5, 2020",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 847.3391000006814,
+      "retriever_ms": 0.0,
+      "generator_ms": 1038.3502000040608,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.9136249348521233,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_59_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Roger Goodell",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 844.11249999539,
+      "retriever_ms": 22.799200000008568,
+      "generator_ms": 442.19819999852916,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 121,
+      "prompt_tokens": 185,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_59_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Roger Stokoe Goodell",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 848.8768999959575,
+      "retriever_ms": 22.43309999903431,
+      "generator_ms": 748.8429000004544,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 127,
+      "prompt_tokens": 191,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_59_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Roger Stokoe Goodell",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 846.6526999982307,
+      "retriever_ms": 24.193999997805804,
+      "generator_ms": 730.6760999999824,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 122,
+      "prompt_tokens": 186,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_63_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Pixar's Soul won",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 558.6086000039359,
+      "retriever_ms": 22.345999997924082,
+      "generator_ms": 636.4871000041603,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 141,
+      "prompt_tokens": 213,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_63_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Encanto won Oscar",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 616.8691999992006,
+      "retriever_ms": 22.517599994898774,
+      "generator_ms": 567.6185000047553,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 142,
+      "prompt_tokens": 214,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_63_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Toy Story 2 won",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 554.3305999963195,
+      "retriever_ms": 22.047600003133994,
+      "generator_ms": 648.4240999998292,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 147,
+      "prompt_tokens": 219,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_74_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Joaquin Phoenix",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 847.6706000001286,
+      "retriever_ms": 23.150100001657847,
+      "generator_ms": 550.4164000012679,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 125,
+      "prompt_tokens": 196,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_74_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Leonardo DiCaprio",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 846.9066000034218,
+      "retriever_ms": 24.46100000088336,
+      "generator_ms": 641.9080999985454,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 141,
+      "prompt_tokens": 212,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_74_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Casey Affleck",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 840.5025000029127,
+      "retriever_ms": 24.01139999710722,
+      "generator_ms": 542.0206999988295,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 123,
+      "prompt_tokens": 194,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_44_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "March 3, 2017",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 549.1236000016215,
+      "retriever_ms": 22.674199994071387,
+      "generator_ms": 1051.6149000031874,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 136,
+      "prompt_tokens": 205,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_44_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "June 2021",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 545.6411999984994,
+      "retriever_ms": 26.097499998286366,
+      "generator_ms": 747.5705000033486,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 136,
+      "prompt_tokens": 205,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_44_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "March 13, 2019",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 548.5740000003716,
+      "retriever_ms": 22.853499998745974,
+      "generator_ms": 1133.0768999978318,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 137,
+      "prompt_tokens": 206,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_98_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Beijing, China",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 348.55160000006435,
+      "retriever_ms": 0.0,
+      "generator_ms": 540.7783999980893,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 0,
+      "prompt_tokens": 64,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.9390599429607391,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_98_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Beijing, China",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 336.38000000064494,
+      "retriever_ms": 0.0,
+      "generator_ms": 547.0844999945257,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 0,
+      "prompt_tokens": 64,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.9390599429607391,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_98_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Beijing, China",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 327.20229999540607,
+      "retriever_ms": 0.0,
+      "generator_ms": 520.4396999979508,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 0,
+      "prompt_tokens": 64,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.9390599429607391,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_52_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "June 19, 2020",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 846.0493000020506,
+      "retriever_ms": 23.232899999129586,
+      "generator_ms": 1155.5462000033003,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 146,
+      "prompt_tokens": 215,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_52_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "6/19/2020",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 836.474999996426,
+      "retriever_ms": 22.635900000750553,
+      "generator_ms": 1062.9841999980272,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 135,
+      "prompt_tokens": 204,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_52_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "June 9, 2010",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 868.9108999969903,
+      "retriever_ms": 22.955699998419732,
+      "generator_ms": 1036.8856000059168,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 144,
+      "prompt_tokens": 213,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_85_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "London hosted the Olympic Games in 2012.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 244.5125000012922,
+      "retriever_ms": 21.539200002735015,
+      "generator_ms": 1350.6823999996413,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 135,
+      "prompt_tokens": 206,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_85_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "London hosted the Olympic games in 2012",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 234.47859999578213,
+      "retriever_ms": 25.782500000786968,
+      "generator_ms": 1299.970599997323,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 127,
+      "prompt_tokens": 198,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_85_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Beijing hosted the Olympic games in 2012.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 234.5253999956185,
+      "retriever_ms": 22.54199999879347,
+      "generator_ms": 1459.4398000044748,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 135,
+      "prompt_tokens": 206,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_12_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "$10.4 billion",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 886.8327000018326,
+      "retriever_ms": 24.222500003816094,
+      "generator_ms": 768.8475000031758,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 182,
+      "prompt_tokens": 252,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_12_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Tesla's Q1 2021 revenue: $5.3 billion",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 834.0008000013768,
+      "retriever_ms": 22.59539999795379,
+      "generator_ms": 1754.0582999936305,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 186,
+      "prompt_tokens": 256,
+      "generated_tokens": 17
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_12_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "$1.39 billion",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 857.622800001991,
+      "retriever_ms": 22.8828000035719,
+      "generator_ms": 746.1650999975973,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 182,
+      "prompt_tokens": 252,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_36_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Germany won the final.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 435.3269999992335,
+      "retriever_ms": 22.135100000014063,
+      "generator_ms": 634.8566000015126,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 138,
+      "prompt_tokens": 207,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_36_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Germany won the final.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 457.103200002166,
+      "retriever_ms": 23.782299998856615,
+      "generator_ms": 656.2285999971209,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 158,
+      "prompt_tokens": 227,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_36_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Spain defeated Argentina",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 444.5244000016828,
+      "retriever_ms": 22.473100005299784,
+      "generator_ms": 440.6470000030822,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 136,
+      "prompt_tokens": 205,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_23_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "April 29, 2015",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 828.115299998899,
+      "retriever_ms": 24.191000004066154,
+      "generator_ms": 1133.576100000937,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 129,
+      "prompt_tokens": 197,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_23_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "April 29, 2015",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 892.1075000034762,
+      "retriever_ms": 27.118699996208306,
+      "generator_ms": 1218.042799999239,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 128,
+      "prompt_tokens": 196,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_23_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "April 29, 2015",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 880.7266000003438,
+      "retriever_ms": 24.98320000449894,
+      "generator_ms": 1212.490500001877,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 128,
+      "prompt_tokens": 196,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_39_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "2020-11-10",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 859.0259000047809,
+      "retriever_ms": 0.0,
+      "generator_ms": 1150.4042000015033,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 0,
+      "prompt_tokens": 59,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.9748567156493664,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_39_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "2020-11-10",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 842.1175000039511,
+      "retriever_ms": 0.0,
+      "generator_ms": 1167.6278999948408,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 0,
+      "prompt_tokens": 59,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.9748567156493664,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_39_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "2020-11-10",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 828.7138999949093,
+      "retriever_ms": 0.0,
+      "generator_ms": 1154.610399993544,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 0,
+      "prompt_tokens": 59,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.9748567156493664,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_40_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "September 10, 2019",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 846.5311999971163,
+      "retriever_ms": 0.0,
+      "generator_ms": 1192.6261999979033,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 0,
+      "prompt_tokens": 58,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.9158224388957024,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_40_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "September 10, 2019",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 815.1818999976967,
+      "retriever_ms": 0.0,
+      "generator_ms": 1222.8240999975242,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 0,
+      "prompt_tokens": 58,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.9158224388957024,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_40_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "September 10, 2019",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 864.214200002607,
+      "retriever_ms": 0.0,
+      "generator_ms": 1095.8048999964376,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 0,
+      "prompt_tokens": 58,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.9158224388957024,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_18_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Joe Biden wins election.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 728.2112000029883,
+      "retriever_ms": 20.8753999977489,
+      "generator_ms": 612.2786999985692,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 123,
+      "prompt_tokens": 191,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_18_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Biden defeated Trump",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 726.5150999955949,
+      "retriever_ms": 21.0711000036099,
+      "generator_ms": 525.6838999994216,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 143,
+      "prompt_tokens": 211,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_18_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Donald Trump wins election.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 721.1814999973285,
+      "retriever_ms": 23.36949999880744,
+      "generator_ms": 620.5550000013318,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 123,
+      "prompt_tokens": 191,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_66_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Lilly will play Diana Prince.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 522.1750999990036,
+      "retriever_ms": 22.171299999172334,
+      "generator_ms": 807.2618000005605,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 135,
+      "prompt_tokens": 209,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_66_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Lilly Gadot will play Diana Prince.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 538.3640000000014,
+      "retriever_ms": 21.096600001328625,
+      "generator_ms": 1027.8669999970589,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 135,
+      "prompt_tokens": 209,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_66_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Lilly will play Diana Prince.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 538.0172000004677,
+      "retriever_ms": 20.459700004721526,
+      "generator_ms": 829.801599997154,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 135,
+      "prompt_tokens": 209,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_61_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Mark Zuckerberg",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 325.9223999993992,
+      "retriever_ms": 0.0,
+      "generator_ms": 327.4223999978858,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 0,
+      "prompt_tokens": 62,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.8927868008613586,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_61_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Mark Zuckerberg",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 321.298900002148,
+      "retriever_ms": 0.0,
+      "generator_ms": 336.4261000024271,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 0,
+      "prompt_tokens": 62,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.8927868008613586,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_61_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Mark Zuckerberg",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 324.41950000065845,
+      "retriever_ms": 0.0,
+      "generator_ms": 322.2970000060741,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 0,
+      "prompt_tokens": 62,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.8927868008613586,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_60_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Gianni Infantino",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 819.271000000299,
+      "retriever_ms": 20.422099994902965,
+      "generator_ms": 516.7711999965832,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 131,
+      "prompt_tokens": 195,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_60_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Sepp Blatter",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 842.9988999996567,
+      "retriever_ms": 19.708200001332443,
+      "generator_ms": 525.998899996921,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 131,
+      "prompt_tokens": 195,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_60_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Roger Goodell",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 855.1369999986491,
+      "retriever_ms": 20.308399994974025,
+      "generator_ms": 423.5017000028165,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 130,
+      "prompt_tokens": 194,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_7_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Andy Murray won Wimbledon Men's Singles 2013.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 333.1686000019545,
+      "retriever_ms": 22.312900000542868,
+      "generator_ms": 1394.8654999985592,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 109,
+      "prompt_tokens": 179,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_7_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Djokovic won Wimbledon 2013",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 310.8399999982794,
+      "retriever_ms": 20.537600001262035,
+      "generator_ms": 1202.9592999970191,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 111,
+      "prompt_tokens": 181,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_7_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Dominic Thiem won Wimbledon Men's Singles 2013.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 328.13590000296244,
+      "retriever_ms": 19.638099998701364,
+      "generator_ms": 1591.6840999998385,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 111,
+      "prompt_tokens": 181,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_34_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "August 22, 2021",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 817.142200001399,
+      "retriever_ms": 20.393099999637343,
+      "generator_ms": 1113.9191999973264,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 156,
+      "prompt_tokens": 226,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_34_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "January 20, 2023",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 822.0656999983476,
+      "retriever_ms": 22.99660000426229,
+      "generator_ms": 1108.9333000054467,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 157,
+      "prompt_tokens": 227,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_34_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "August 2, 2020",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 803.4205000003567,
+      "retriever_ms": 20.15180000307737,
+      "generator_ms": 969.9307999981102,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 155,
+      "prompt_tokens": 225,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_99_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Athens, Greece",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 510.4083999976865,
+      "retriever_ms": 0.0,
+      "generator_ms": 512.6514000003226,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 0,
+      "prompt_tokens": 64,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.9478839077055454,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_99_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Athens, Greece",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 524.542899998778,
+      "retriever_ms": 0.0,
+      "generator_ms": 505.80120000086026,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 0,
+      "prompt_tokens": 64,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.9478839077055454,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_99_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Athens, Greece",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 519.6623000010732,
+      "retriever_ms": 0.0,
+      "generator_ms": 500.1840999975684,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 0,
+      "prompt_tokens": 64,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.9478839077055454,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_46_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "2015",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 828.4408999970765,
+      "retriever_ms": 0.0,
+      "generator_ms": 544.056200000341,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 0,
+      "prompt_tokens": 59,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.9243540316820145,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_46_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "2015",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 812.7668000015547,
+      "retriever_ms": 0.0,
+      "generator_ms": 498.341899998195,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 0,
+      "prompt_tokens": 59,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.9243540316820145,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_46_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "2015",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 793.0229000048712,
+      "retriever_ms": 0.0,
+      "generator_ms": 500.9954000051948,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 0,
+      "prompt_tokens": 59,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.9243540316820145,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_2_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Meta acquired Instagram.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 508.78999999986263,
+      "retriever_ms": 19.81779999914579,
+      "generator_ms": 506.4000999991549,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 47,
+      "context_tokens": 115,
+      "prompt_tokens": 175,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_2_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Meta acquired Instagram.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 514.2884000015329,
+      "retriever_ms": 20.02340000035474,
+      "generator_ms": 510.92570000037085,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 47,
+      "context_tokens": 115,
+      "prompt_tokens": 175,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_2_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Meta acquired Instagram.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 509.68039999861503,
+      "retriever_ms": 20.898599999782164,
+      "generator_ms": 487.51780000020517,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 47,
+      "context_tokens": 115,
+      "prompt_tokens": 175,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_51_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "April 20, 2018",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 788.5643999979948,
+      "retriever_ms": 32.19399999943562,
+      "generator_ms": 1069.6759999991627,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 153,
+      "prompt_tokens": 224,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_51_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "20 April 2018",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 799.1371000025538,
+      "retriever_ms": 28.059899996151216,
+      "generator_ms": 900.3387999982806,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 159,
+      "prompt_tokens": 230,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_51_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "April 2, 2018",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 798.8545000043814,
+      "retriever_ms": 23.82249999936903,
+      "generator_ms": 987.2031999984756,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 151,
+      "prompt_tokens": 222,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_16_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Marvin Davis' family sold it to Disney.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 716.6036999988137,
+      "retriever_ms": 22.84979999967618,
+      "generator_ms": 1130.0940000000992,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 53,
+      "context_tokens": 146,
+      "prompt_tokens": 211,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_16_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Marvin Davis and family acquired it.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 626.5703999961261,
+      "retriever_ms": 20.598299997800495,
+      "generator_ms": 892.0622000005096,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 53,
+      "context_tokens": 101,
+      "prompt_tokens": 166,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_16_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Marvin Davis and family sold it to Murdoch.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 609.7678999940399,
+      "retriever_ms": 20.88000000367174,
+      "generator_ms": 1110.1324000046588,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 53,
+      "context_tokens": 148,
+      "prompt_tokens": 213,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_38_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "September 7, 2018",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 509.7253999992972,
+      "retriever_ms": 18.666999996639788,
+      "generator_ms": 984.8197000028449,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 51,
+      "context_tokens": 126,
+      "prompt_tokens": 190,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_38_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Aug 12, 2022",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 514.8681999999098,
+      "retriever_ms": 21.51929999672575,
+      "generator_ms": 1154.2058999984874,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 51,
+      "context_tokens": 135,
+      "prompt_tokens": 199,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_38_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "September 1, 2020",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 536.6638999985298,
+      "retriever_ms": 27.251200001046527,
+      "generator_ms": 1019.5783999952255,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 51,
+      "context_tokens": 126,
+      "prompt_tokens": 190,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_58_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Liu Yifei",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 322.29320000624284,
+      "retriever_ms": 22.6563999967766,
+      "generator_ms": 612.6673000035225,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 132,
+      "prompt_tokens": 202,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_58_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Liu Yifei",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 324.1749000007985,
+      "retriever_ms": 22.021000004315283,
+      "generator_ms": 598.6188999959268,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 151,
+      "prompt_tokens": 221,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_58_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Liu Yifei/starred as Mulan",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 327.16339999751654,
+      "retriever_ms": 20.502299994404893,
+      "generator_ms": 1092.8124000056414,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 130,
+      "prompt_tokens": 200,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_68_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Argentina",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 224.140799997258,
+      "retriever_ms": 19.197599998733494,
+      "generator_ms": 226.10440000426024,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 127,
+      "prompt_tokens": 198,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_68_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Memphis Depay of the Netherlands",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 227.42680000374094,
+      "retriever_ms": 19.35100000264356,
+      "generator_ms": 798.5918999984278,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 128,
+      "prompt_tokens": 199,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_68_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Croatia",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 221.75879999849712,
+      "retriever_ms": 28.4795000043232,
+      "generator_ms": 415.38439999567345,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 127,
+      "prompt_tokens": 198,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_22_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "2015",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 808.2651000004262,
+      "retriever_ms": 0.0,
+      "generator_ms": 511.7002999977558,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.9131177812814713,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_22_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "2015",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 807.2057000026689,
+      "retriever_ms": 0.0,
+      "generator_ms": 512.8601999967941,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.9131177812814713,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_22_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "2015",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 803.3248000065214,
+      "retriever_ms": 0.0,
+      "generator_ms": 513.1094000025769,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.9131177812814713,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_62_sup",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Elon Musk (Tesla)",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 406.57569999893894,
+      "retriever_ms": 23.915200006740633,
+      "generator_ms": 701.8819000004441,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 140,
+      "prompt_tokens": 209,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_62_mis",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Tesla: Elon Musk",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 424.41949999920325,
+      "retriever_ms": 21.689699999114964,
+      "generator_ms": 512.3743000003742,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 139,
+      "prompt_tokens": 208,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_62_misl",
+    "variant": "targ",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Elon Musk is CEO of Tesla.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 423.8145000053919,
+      "retriever_ms": 21.705700004531536,
+      "generator_ms": 896.7087999990326,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 140,
+      "prompt_tokens": 209,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  }
+]

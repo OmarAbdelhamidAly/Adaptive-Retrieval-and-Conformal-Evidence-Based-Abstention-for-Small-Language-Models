@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{System} & \textbf{Ans F1} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo(\%)$\downarrow$} & \textbf{OverAbs(\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50(ms)$\downarrow$} & \textbf{Toks$\downarrow$} \\
+\midrule
+direct-llm & 15.8 & 0.0 & 0.0 & 0.0 & 0.0 & 0.947 & 1634 & 79 \\
+naive-rag & 50.4 & 0.0 & 0.0 & 0.0 & 0.0 & 0.785 & 1814 & 694 \\
+prompt-abstain & 53.2 & 68.3 & 0.0 & 0.0 & 33.3 & 0.537 & 2031 & 719 \\
+adaptive-rag & 57.1 & 0.0 & 0.0 & 0.0 & 0.0 & 0.769 & 2980 & 1663 \\
+flare & 36.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.817 & 1151 & 434 \\
+crag & 63.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.763 & 2657 & 829 \\
+saber & 36.6 & 65.0 & 0.0 & 0.0 & 73.3 & 0.614 & 1610 & 773 \\
+care-rag & 56.6 & 41.7 & 0.0 & 0.0 & 20.0 & 0.678 & 3939 & 1193 \\
+\bottomrule
+\end{tabular}
+\caption{Trilemma evaluation on hotpot open.}
+\label{tab:hotpot_open}
+\end{table*}

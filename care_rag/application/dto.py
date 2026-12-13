@@ -33,12 +33,15 @@ class AnswerGenerationDTO:
 class PipelineConfigDTO:
     """Runtime hyperparameters for routing, retrieval, and conformal verification."""
 
-    prefix_tokens_for_gate: int = 10
-    entropy_threshold: float = 0.22
-    margin_threshold: float = 4.50
+    prefix_tokens_for_gate: int = 8
+    entropy_threshold: float = 0.15
+    margin_threshold: float = 5.00
     top_k_single: int = 5
     top_k_multi: int = 5
     max_hops: int = 2
+    flare_prob_threshold: float = 0.45
+    crag_upper_threshold: float = 0.20
+    crag_lower_threshold: float = -0.35
     thresholds: ConformalThresholds = field(default_factory=ConformalThresholds)
 
 
@@ -48,12 +51,16 @@ class VariantPolicy:
 
     use_routing: bool = False
     use_entropy_gate: bool = False
+    use_lookup_guard: bool = False
     use_active_flare: bool = False
+    use_true_flare: bool = False
     always_retrieve: bool = False
     use_multi_hop: bool = False
     filter_passages: bool = False
+    use_true_crag: bool = False
     use_nli_gate: bool = False
     use_pk_ck_conflict: bool = False
+    use_saber_probe: bool = False
     use_anti_collapse: bool = False
     use_conformal: bool = False
     prompt_abstain: bool = False
@@ -67,15 +74,23 @@ VARIANT_POLICIES: Dict[SystemVariant, VariantPolicy] = {
     SystemVariant.ADAPTIVE_RAG: VariantPolicy(use_routing=True, use_multi_hop=True),
     SystemVariant.TARG: VariantPolicy(use_routing=True, use_entropy_gate=True),
     SystemVariant.FLARE_LITE: VariantPolicy(use_active_flare=True, top_k=5),
+    SystemVariant.FLARE: VariantPolicy(use_true_flare=True, top_k=5),
     SystemVariant.CRAG_LITE: VariantPolicy(
         always_retrieve=True, filter_passages=True, use_nli_gate=True, top_k=5
+    ),
+    SystemVariant.CRAG: VariantPolicy(
+        always_retrieve=True, use_true_crag=True, filter_passages=True, top_k=5
     ),
     SystemVariant.SABER_LITE: VariantPolicy(
         always_retrieve=True, use_nli_gate=True, use_pk_ck_conflict=True, top_k=5
     ),
+    SystemVariant.SABER: VariantPolicy(
+        always_retrieve=True, use_saber_probe=True, top_k=5
+    ),
     SystemVariant.CARE_RAG: VariantPolicy(
         use_routing=True,
         use_entropy_gate=True,
+        use_lookup_guard=True,
         use_multi_hop=True,
         filter_passages=True,
         use_nli_gate=True,
@@ -87,6 +102,7 @@ VARIANT_POLICIES: Dict[SystemVariant, VariantPolicy] = {
     SystemVariant.ABL_NO_ENTROPY_GATE: VariantPolicy(
         use_routing=True,
         use_entropy_gate=False,
+        use_lookup_guard=False,
         use_multi_hop=True,
         filter_passages=True,
         use_nli_gate=True,
@@ -98,6 +114,7 @@ VARIANT_POLICIES: Dict[SystemVariant, VariantPolicy] = {
     SystemVariant.ABL_NO_MULTI_HOP: VariantPolicy(
         use_routing=True,
         use_entropy_gate=True,
+        use_lookup_guard=True,
         use_multi_hop=False,
         filter_passages=True,
         use_nli_gate=True,
@@ -109,6 +126,7 @@ VARIANT_POLICIES: Dict[SystemVariant, VariantPolicy] = {
     SystemVariant.ABL_NO_ANTI_COLLAPSE: VariantPolicy(
         use_routing=True,
         use_entropy_gate=True,
+        use_lookup_guard=True,
         use_multi_hop=True,
         filter_passages=True,
         use_nli_gate=True,
@@ -120,6 +138,7 @@ VARIANT_POLICIES: Dict[SystemVariant, VariantPolicy] = {
     SystemVariant.ABL_NO_NLI_CONFLICT: VariantPolicy(
         use_routing=True,
         use_entropy_gate=True,
+        use_lookup_guard=True,
         use_multi_hop=True,
         filter_passages=True,
         use_nli_gate=False,
@@ -129,6 +148,7 @@ VARIANT_POLICIES: Dict[SystemVariant, VariantPolicy] = {
     SystemVariant.ABL_NO_CONFORMAL: VariantPolicy(
         use_routing=True,
         use_entropy_gate=True,
+        use_lookup_guard=True,
         use_multi_hop=True,
         filter_passages=True,
         use_nli_gate=True,

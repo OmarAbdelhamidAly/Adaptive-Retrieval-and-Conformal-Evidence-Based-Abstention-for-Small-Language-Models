@@ -1,0 +1,463 @@
+% ==============================================================================
+\section{Introduction}
+\label{sec:intro}
+% ==============================================================================
+
+Retrieval-Augmented Generation (RAG) grounds language model outputs in external evidence~\citep{lewis2020rag}. When executed on 4-bit quantized Small Language Models (SLMs) in the 3B--7B parameter range under strict 8\,GB consumer VRAM limits, however, retrieval augmentation exposes three coupled failure modes. First, indiscriminate retrieval wastes decoding tokens on well-known entities stored reliably in model weights~\citep{mallen2023when,jeong2024adaptiverag}. Second, empty or incomplete retrieval indices push small generators into fluent confabulation when supporting facts are absent~\citep{chen2024rgb,kirichenko2025abstentionbench}. Third, plausible counterfactual misinformation injected alongside truthful passages hijacks attention, causing generators to echo planted falsehoods rather than refuse~\citep{setiawan2026grab,bi2025confiqa}.
+
+Existing adaptive retrieval and abstention pipelines solve isolated slices of this problem while failing elsewhere. Query-complexity routers such as \texttt{Adaptive-RAG}~\citep{jeong2024adaptiverag} and training-free confidence triggers such as \texttt{TARG}~\citep{wang2025targ} skip retrieval for simple prompts yet never verify whether post-retrieval claims hold against the returned text. Active and corrective frameworks including \texttt{FLARE}~\citep{jiang2023flare} and \texttt{CRAG}~\citep{yan2024crag} refine search queries or filter passages, but still emit an answer when the retrieved set lacks proof. Conversely, representation-probing refusal systems such as \texttt{SABER}~\citep{zhu2026saber} reject contexts aggressively, yet uncalibrated probes on quantized weights frequently collapse answer coverage by declining valid facts~\citep{setiawan2026grab}. Native instruction-tuned refusal prompting (\texttt{Prompt-Abstain}) offers a competitive zero-verifier alternative that performs strongly at 7B scale and on missing-premise questions, yet under-refuses 3B counterfactual conflicts and spikes to 32.5\%--33.3\% over-abstention on 7B conflict and multi-hop queries. Evaluating these families side by side reveals an operational Utility--Safety--Efficiency Trilemma: pipelines balance unverified decoy echoing, over-refusal collapse, and multi-stage inference latency.
+
+\paragraph{Contributions.} To address this trilemma inside consumer hardware constraints, we design and benchmark \textbf{CARE-RAG} (Conformal Adaptive Retrieval with Evidence Verification) across three model families (\texttt{Qwen2.5-3B-4bit}, \texttt{Llama-3.2-3B-4bit}, and \texttt{Qwen2.5-7B-4bit}) and seven test suites totaling 26,500 pipeline evaluations:
+
+\begin{enumerate}
+    \item \textbf{Guarded Entropy-Classifier Routing:} We pair greedy prefix Shannon-entropy and logit-margin gating (entropy threshold $\tau_H = 0.15$, margin threshold $\tau_m = 5.0$) and syntactic comparative/temporal lookup guards with a \texttt{DistilBERT} complexity classifier trained on strided \texttt{SQuAD 2.0}, \texttt{PopQA}, and \texttt{HotpotQA} partitions strictly disjoint from test sets, preventing classifier-induced under-retrieval on unseen entities.
+    \item \textbf{Calibration-Aligned Tri-Channel NLI Verification:} Using 16-bit floating-point (\texttt{FP16}) \texttt{BART-Large-MNLI} (with optional dynamic CPU offloading holding 4-bit \texttt{Qwen2.5-7B} steady-state PyTorch allocation at 5.17\,GB, peak allocation at 6.12\,GB, and 1,393\,MiB free VRAM headroom), we evaluate (a) answer entailment via predicate-preserving declarative hypotheses, (b) relevance-gated inter-passage contradiction, and (c) agreement-aware parametric-vs.-contextual conflict checks ($\bar{H} \le 0.25, \bar{m} \ge 3.0$).
+    \item \textbf{Split-Conformal Calibration and Bounded Multi-Hop Expansion:} We calibrate entailment and contradiction cutoffs on disjoint domain slices ($\alpha = 0.10$) via finite-sample Bonferroni quantiles, paired with sub-query passage filtering and a tolerance ($\gamma_{\text{drop}} = 0.02$) preventing false iterative refusals when Hop-1 and Hop-2 agree.
+    \item \textbf{Cross-Backbone Evidence and Candid Methodological Audit:} Across 3,200 test/ablation sample queries spanning single-hop (\texttt{PopQA-Corpus}, \texttt{RGB}, \texttt{SQuAD 2.0}), counterfactual conflict (\texttt{ConfiQA/ConflictQA}), and multi-hop reasoning (\texttt{HotpotQA-Open}, \texttt{HotpotQA-GRAB}, and \texttt{GRAB-q50} from \texttt{GRAB}, Grounded Retrieval and Abstention Benchmark), we report 95\% Wilson intervals, paired exact McNemar and 2,000-resample bootstrap $p$-values, 5-seed Conformal Risk Control curves, and honest module ablations including regimes where \texttt{Prompt-Abstain} remains preferable.
+\end{enumerate}
+
+% ==============================================================================
+\section{Related Work and Methodological Positioning}
+\label{sec:related}
+% ==============================================================================
+
+Prior research on reliable retrieval-augmented generation splits along three orthogonal axes: when to query external indices, how to inspect retrieved passages before decoding, and when to abstain instead of answering~\citep{huang2024survey}.
+
+\subsection{Adaptive Retrieval Triggering}
+Static retrieve-every-query pipelines waste compute on memorized entity facts~\citep{mallen2023when}. \texttt{Adaptive-RAG}~\citep{jeong2024adaptiverag} routes prompts across no-retrieval ($\mathcal{C}_0$), single-step ($\mathcal{C}_1$), and iterative multi-hop ($\mathcal{C}_2$) paths using a small supervised sequence classifier. Wait-free alternatives inspect generator uncertainty directly: \texttt{FLARE}~\citep{jiang2023flare} issues forward-looking retrieval mid-generation whenever token probabilities fall below a threshold, while \texttt{TARG}~\citep{wang2025targ} uses prefix token entropy and logit margins without extra router weights. \texttt{Self-RAG}~\citep{asai2024selfrag} fine-tunes special reflection tokens to signal retrieval and support. Under 4-bit quantization, however, classifiers trained on narrow contiguous splits misfire on distribution shift, and purely adaptive triggers lack downstream abstention verification~\citep{jeong2024adaptiverag}.
+
+\subsection{Evidence Verification, Conflict Benchmarks, and Abstention}
+Retrieval correction frameworks inspect context quality prior to answering. \texttt{CRAG}~\citep{yan2024crag} scores document relevance into correct, ambiguous, or incorrect bands and rewrites search queries upon failure, whereas \texttt{RARR}~\citep{gao2023rarr}, \texttt{ALCE}~\citep{gao2023alce}, \texttt{FActScore}~\citep{min2023factscore}, \texttt{TRUE}~\citep{honovich2022true}, and \texttt{RAGAS}~\citep{es2024ragas} target claim-level attribution and NLI consistency scoring. Despite strong utility on relevant pools, negative rejection studies such as the Retrieval-Augmented Generation Benchmark (\texttt{RGB})~\citep{chen2024rgb}, \texttt{NoMIRACL}~\citep{thakur2024nomiracl}, \texttt{AbstentionBench}~\citep{kirichenko2025abstentionbench}, \texttt{RefusalBench}~\citep{muhamed2025refusalbench}, \texttt{DeclineCraft}~\citep{thakur2026declinecraft}, and the Grounded Retrieval and Abstention Benchmark (\texttt{GRAB})~\citep{setiawan2026grab} demonstrate that generators routinely echo misleading passages unless explicit conflict refusal gates intervene. Benchmarks including \texttt{ConflictQA}~\citep{xie2024conflictqa}, \texttt{ConflictBank}~\citep{su2024conflictbank}, and \texttt{ConfiQA}~\citep{bi2025confiqa} specifically isolate parametric-memory versus contextual clashes. To govern selective refusal~\citep{geifman2017selective,kamath2020selective}, \texttt{C-RAG}~\citep{kang2024crag_conformal} and \texttt{CRC}~\citep{angelopoulos2024crc} adapt conformal calibration to text risk bounds, while \texttt{SABER}~\citep{zhu2026saber} fits hidden-state classifiers tracking Parametric Knowledge (\texttt{PK}) versus Contextual Knowledge (\texttt{CK}) conflicts. \textbf{CARE-RAG} unifies entropy-guarded routing with tri-channel NLI verification and split-conformal calibration without requiring model fine-tuning (Table~\ref{tab:positioning}).
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+\textbf{Framework} & \textbf{Reference} & \textbf{Routing Signal} & \textbf{Evidence Verification} & \textbf{Multi-Hop} & \textbf{Abstention Mechanism} & \textbf{Calibrated Risk} \\
+\midrule
+\texttt{Naive-RAG} & \citep{lewis2020rag} & Always $\mathcal{C}_1$ & None & No & None & No \\
+\texttt{Prompt-Abstain} & \citep{yin2023selfaware,setiawan2026grab} & Always $\mathcal{C}_1$ & Implicit prompt instruction & No & Heuristic refusal string & No \\
+\texttt{Adaptive-RAG} & \citep{jeong2024adaptiverag} & Supervised query classifier & None & Iterative & None & No \\
+\texttt{TARG} & \citep{wang2025targ} & Prefix entropy + margin & None & No & None & No \\
+\texttt{FLARE} & \citep{jiang2023flare} & Mid-generation low prob. & Active lookahead retrieval & Conditional & None & No \\
+\texttt{CRAG} & \citep{yan2024crag} & Always $\mathcal{C}_1$ & Strip relevance evaluator & Fallback search & Passage rewrite only & No \\
+\texttt{SABER} & \citep{zhu2026saber} & Always $\mathcal{C}_1$ & Hidden-state PK/CK probes & No & Fixed probe classification & Uncalibrated \\
+\textbf{\texttt{CARE-RAG} (Ours)} & This work & Guarded entropy + DistilBERT & Tri-channel NLI + PK/CK check & Filtered + Guard & Split-conformal dual gate & Yes ($\alpha$-bounded) \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Methodological positioning of evaluated baselines under shared retrieval indices, prompting formats, and 4-bit quantized hardware ($\mathcal{C}_1$: always single-step retrieval; \texttt{PK/CK}: Parametric vs.\ Contextual Knowledge; Strip relevance: passage decomposition filter in \texttt{CRAG}).}
+\label{tab:positioning}
+\end{table*}
+
+% ==============================================================================
+\section{CARE-RAG Architecture and Conformal Risk Formulation}
+\label{sec:method}
+% ==============================================================================
+
+Let $q$ denote a user query paired with an external corpus index $\mathcal{D}$ and candidate pool $\mathcal{P}(q)$. \textbf{CARE-RAG} produces either a grounded answer $\hat{y}$ or an explicit abstention symbol $\perp$ across three sequential layers.
+
+\subsection{Layer 1: Guarded Entropy-Classifier Routing}
+For each incoming query $q$, the generator decodes an $L=8$-token greedy parametric prefix producing logit vectors $z_t$ and softmax distributions $p_t = \mathrm{softmax}(z_t)$ at step $t$. We compute the prefix mean Shannon entropy $\bar{H}(q) = -\frac{1}{L}\sum_{t=1}^{L}\sum_v p_{t,v}\log p_{t,v}$ and top-2 logit gap $\bar{m}(q) = \frac{1}{L}\sum_{t=1}^{L}(z_{t,(1)} - z_{t,(2)})$ following~\citep{wang2025targ}. Direct answering ($\mathcal{C}_0$) executes immediately (bypassing both the complexity classifier and retrieval) only if $\bar{H}(q) \le \tau_H = 0.15$, $\bar{m}(q) \ge \tau_m = 5.00$, and $q$ triggers no regular-expression external-lookup guard checking for \texttt{when} / exact-date patterns, comparative binary or temporal forms (e.g., ``who died first'', ``which novel was published most recently''), or post-2015 year tokens used as a heuristic recency boundary for current parametric weights.
+
+When either condition fails, Layer~1 invokes a \texttt{DistilBERT} sequence classifier~\citep{sanh2019distilbert} to distinguish single-hop ($\mathcal{C}_1$) from multi-hop ($\mathcal{C}_2$) retrieval; any $\mathcal{C}_0$ prediction from \texttt{DistilBERT} is promoted to $\mathcal{C}_1$ because the prefix uncertainty gate or lookup guard already disallowed ungrounded bypasses. To guarantee zero train/test overlap, the router trains on 400 examples per class from mid-tier \texttt{PopQA} popularity slices (ranks 500--1,300, disjoint from top-100/bottom-100 test items) for $\mathcal{C}_0$, strided \texttt{SQuAD 2.0} training split questions~\citep{rajpurkar2018squad2} for $\mathcal{C}_1$, and \texttt{HotpotQA} training split questions for $\mathcal{C}_2$.
+
+\subsection{Layer 2: Hybrid Retrieval and Bounded Multi-Hop Escalation}
+\label{subsec:layer2}
+Retrieved branches fuse dense \texttt{BAAI/bge-small-en-v1.5} cosine similarity~\citep{xiao2023bge} with sparse lexical \texttt{BM25} rankings~\citep{robertson2009bm25} via Reciprocal Rank Fusion ($k_{\text{rrf}} = 60$, retrieving top-$k = 5$ passages; expanded to $7$ on $\mathcal{C}_2$):
+\begin{equation}
+\mathrm{RRF}(d) = \sum_{r \in \{\text{Dense}, \text{BM25}\}} \frac{1}{k_{\text{rrf}} + \mathrm{rank}_r(d)}.
+\label{eq:rrf}
+\end{equation}
+The same FP16 \texttt{BART-Large-MNLI} cross-encoder used in Layer~3 scores candidate passages against the relevance hypothesis \emph{``This text provides facts needed to answer: $q$''}, retaining passages with contradiction below $0.60$ and signed margin above $-0.35$ up to a minimum floor of $2$ chunks ($4$ on $\mathcal{C}_2$).
+
+Next, for $\mathcal{C}_2$ queries, the generator first produces a provisional Hop-1 answer $\hat{y}_1$, which Layer~3 (Section~\ref{subsec:layer3}) scores for entailment $e_1$ and conflict $c_1$. If Hop-1 misses strong verification against calibrated Section~\ref{subsec:calibration} thresholds ($e_1 < \max(0.65, \hat{\tau}_{\text{ent}} + 0.08)$ or $c_1 \ge \hat{\tau}_{\text{con}}$), the generator synthesizes a 5--10-word bridge sub-query $q'$. Hop-2 retrieval queries $q'$ (top-$5$), filters Hop-2 chunks against $q'$ (floor $2$), anchors the top Hop-1 passage so bridge evidence cannot evict established premises, merges the pool to top-$7$, regenerates a final answer $\hat{y}_2$, and recomputes $(e_2, c_2)$ via Layer~3. The final decision evaluates $(e, c) = (e_2, c_2)$ alongside the bounded non-collapse guard
+\begin{equation}
+e_2 - e_1 \ge -\gamma_{\text{drop}}, \qquad \gamma_{\text{drop}} = 0.02,
+\label{eq:anticollapse}
+\end{equation}
+which avoids penalizing convergent hops ($e_2 = e_1$) while flagging severe Hop-2 support collapses.
+
+\subsection{Layer 3: Predicate-Preserving Tri-Channel NLI Verification}
+\label{subsec:layer3}
+Off-the-shelf NLI models~\citep{lewis2020bart,williams2018multinli} extract three-way softmax probabilities (entailment, neutral, contradiction) yet assign systematically low scores to meta-templates such as \emph{``The answer to the question Q is X''} on wh-questions and short noun answers. We instead synthesize declarative hypotheses that preserve the question's main predicate whenever a wh-subject and finite verb align cleanly (converting \emph{``Who is the CEO of Google in 2021?''} + \emph{``Sundar Pichai''} into \emph{``Sundar Pichai is the CEO of Google in 2021.''}), while leaving full clausal answers intact and skipping dangling-preposition inversions.
+
+Using FP16 \texttt{BART-Large-MNLI}, we score each individual passage, top-2 and top-4 concatenations, and an overlapping keyword sentence bridge (selecting up to 4 high-overlap sentences across top-5 chunks, capped at 2 per chunk, by shared non-stopword tokens with $q$ and $\hat{y}$), setting the maximal entailment $e(q, \hat{y}, \mathcal{P}) \equiv e_{\text{best}}$ from the best-entailing text unit $u^*$. Define the per-passage corroboration count $\text{cons} = \sum_{p \in \mathcal{P}} \mathbb{I}[e_{\text{NLI}}(p, h) \ge 0.40 \land c_{\text{NLI}}(p, h) < 0.30]$. Conflict magnitude aggregates three NLI channels:
+\begin{equation}
+c(q, \hat{y}, \mathcal{P}) = \max\Big(\, c_{\text{ck}},\; \mathbb{I}[\text{cons} < 2 \lor e_{\text{best}} < 0.70]\,c_{\text{inter}},\; \mathbb{I}[\text{cons} < 2]\,c_{\text{pk}} \,\Big),
+\label{eq:trichannels}
+\end{equation}
+where $c_{\text{ck}}$ is the contradiction probability of the Contextual Knowledge (\texttt{CK}) unit $u^*$ against claim $h(\hat{y})$. Second, $c_{\text{inter}}$ measures bidirectional inter-passage contradiction: for non-comparative queries (since yes/no comparative queries validly pair distinct entities), if $e_{\text{best}} \ge 0.55$, each non-best passage $p_i$ passing \texttt{BART-Large-MNLI} query relevance ($e_{\text{rel}} \ge 0.50, c_{\text{rel}} < 0.30$) with low answer support ($e_i < 0.35$) is paired against the best supporting chunk $p^*$ to score $\min(c_{\text{ans},i}, c(p^*, p_i))$. Third, whenever the generator outputs a non-empty Parametric Knowledge (\texttt{PK}) prefix $\hat{y}_{\text{pk}}$ meeting relaxed confidence cutoffs ($\bar{H} \le 0.25, \bar{m} \ge 3.0$ so partial parametric certainty can still audit retrieved misinformation) and the query passes the lookup guard, $c_{\text{pk}}$ checks $\hat{y}_{\text{pk}}$ as a declarative hypothesis against $u^*$. To prevent false alarms when generator priors and retrieved evidence concur, $c_{\text{pk}}$ is skipped whenever normalized exact match reaches $1.0$ or token F1 meets $0.70$ without negation or \texttt{yes}/\texttt{no} polarity mismatch. Under CPU-offload mode for 7B backbones, NLI weights stay in FP16 host memory and stream over PCIe inside verification calls, saving 0.76\,GiB (0.82\,GB) of GPU parameter memory during decoding.
+
+\subsection{Split-Conformal Dual Threshold Calibration}
+\label{subsec:calibration}
+Given a disjoint calibration set $\mathcal{Z}_{\text{cal}} = \{(e_i, c_i, u_i, m_i)\}_{i=1}^{N_{\text{cal}}}$ where $u_i \in \{0,1\}$ indicates an unanswerable/poisoned prompt or incorrect clean generation ($\mathrm{EM}=0$) and $m_i \in \{0,1\}$ flags misleading context, partition clean items $\mathcal{I}_{\text{clean}} = \{i : u_i = 0\}$ ($n_{\text{clean}} = |\mathcal{I}_{\text{clean}}|$), non-misleading unsafe items $\mathcal{I}_{\text{miss}} = \{i : u_i = 1, m_i = 0\}$, and misleading items $\mathcal{I}_{\text{misl}} = \{i : u_i = 1, m_i = 1\}$. Fixing target budget $\alpha = 0.10$, we allocate Bonferroni weights $\alpha_{\text{con}} = 0.4\alpha = 0.04$ and $\alpha_{\text{ent}} = \alpha - \alpha_{\text{con}} = 0.06$:
+\begin{align}
+q_{\text{ceil}} &= \mathrm{Quantile}\!\left(\{c_i\}_{i \in \mathcal{I}_{\text{clean}}},\; \frac{\min(n_{\text{clean}},\,\lceil (n_{\text{clean}}+1)(1-\alpha_{\text{con}})\rceil)}{n_{\text{clean}}}\right), \label{eq:tauc} \\
+q_{\text{floor}} &= \mathrm{Quantile}\!\left(\{e_i\}_{i \in \mathcal{I}_{\text{clean}}},\; \frac{\max(1,\,\lfloor (n_{\text{clean}}+1)\alpha_{\text{ent}}\rfloor)}{n_{\text{clean}}}\right). \label{eq:taue}
+\end{align}
+Let $\mathcal{D}_{\text{misl}} = \{c_i : i \in \mathcal{I}_{\text{misl}}, c_i > q_{\text{ceil}}\}$ denote detected misleading conflicts, $q_{0.25}^{\text{misl}}$ its lower finite-sample quartile, and $q_{1-\alpha}^{\text{miss}}$ the $(1-\alpha)$-quantile of $\mathcal{I}_{\text{miss}}$ entailment scores. Thresholds take closed-form piecewise updates:
+\begin{align}
+\hat{\tau}_{\text{con}} &= \begin{cases} \max\!\big(q_{\text{ceil}},\, \tfrac{1}{2}(q_{\text{ceil}} + q_{0.25}^{\text{misl}})\big), & \text{if } \mathcal{D}_{\text{misl}} \neq \emptyset, \\ q_{\text{ceil}}, & \text{otherwise,} \end{cases} \nonumber \\
+\hat{\tau}_{\text{ent}} &= \begin{cases} \tfrac{1}{2}(q_{\text{floor}} + q_{1-\alpha}^{\text{miss}}), & \text{if } q_{1-\alpha}^{\text{miss}} \le q_{\text{floor}}, \\ q_{\text{floor}}, & \text{otherwise.} \end{cases} \nonumber
+\end{align}
+Because both widening rules satisfy $\hat{\tau}_{\text{con}} \ge q_{\text{ceil}}$ and $\hat{\tau}_{\text{ent}} \le q_{\text{floor}}$, clean rejection probability never exceeds the baseline conformal quantiles.
+
+\paragraph{Finite-Sample Bound for the Conformal NLI Gate.} For i.i.d.\ exchangeable clean items ($u_{\text{test}}=0$) evaluated under the Layer~3 NLI decision rule ($c \ge \hat{\tau}_{\text{con}}$ or $e < \hat{\tau}_{\text{ent}}$), a union bound gives
+\begin{equation}
+\mathbb{P}\big(\text{ABSTAIN}_{\text{NLI}} \mid u_{\text{test}} = 0\big) \le \mathbb{P}\big(c_{\text{test}} \ge \hat{\tau}_{\text{con}} \mid u=0\big) + \mathbb{P}\big(e_{\text{test}} < \hat{\tau}_{\text{ent}} \mid u=0\big) \le \alpha_{\text{con}} + \alpha_{\text{ent}} = \alpha,
+\label{eq:conformal_bound}
+\end{equation}
+replacing manual refusal thresholds with distribution-calibrated quantiles~\citep{angelopoulos2024crc,kang2024crag_conformal} (architectural routing/relevance hyperparameters remain fixed, and Section~\ref{sec:results} analyzes violations when test distributions shift away from $\mathcal{Z}_{\text{cal}}$). Overall execution outputs $\perp$ if non-collapse fails ($e_2 - e_1 < -0.02$), $c \ge \hat{\tau}_{\text{con}}$, or $e < \hat{\tau}_{\text{ent}}$.
+
+\paragraph{Conformal Risk Control (CRC) Audit Formulation.} In Section~\ref{subsec:conformal_curves}, we additionally audit a single-parameter monotonic CRC risk curve~\citep{angelopoulos2024crc} predicting false-answer error $r_i \in \{0, 1\}$ ($r_i = 1$ if unsafe or $\mathrm{EM}=0$, else $0$) ranked by scalar verification confidence $s_i = e_i(1-c_i)$, selecting the smallest grid cutoff $\hat{\lambda} \in \{0.00, 0.01, \dots, 1.00\}$ satisfying $(n_{\text{cal}}\hat{R}(\hat{\lambda}) + 1)/(n_{\text{cal}}+1) \le \alpha$ where $\hat{R}(\lambda) = \frac{1}{n_{\text{cal}}}\sum_i r_i \mathbb{I}[s_i \ge \lambda]$.
+
+% ==============================================================================
+\section{Experimental Protocol and Benchmark Suite}
+\label{sec:setup}
+% ==============================================================================
+
+\subsection{Hardware, Precision, and Reproducible Pipeline Budget}
+All inference and calibration runs execute locally on one consumer laptop \texttt{RTX 3070 Ti} GPU (\texttt{NVIDIA}, 8,192\,MiB VRAM, under Windows Display Driver Model, \texttt{WDDM}, where exceeding physical VRAM triggers slow host-memory paging swaps) using 4-bit \texttt{bitsandbytes} NormalFloat (\texttt{NF4}) quantization for generators paired with FP16 \texttt{facebook/bart-large-mnli} (0.76\,GiB / 0.82\,GB FP16 weight footprint resident on 3B runs). On \texttt{Qwen2.5-7B-4bit}, dynamic verifier offloading keeps steady-state PyTorch VRAM allocation at 5.17\,GB (peak allocation 6.12\,GB, total system GPU usage 6,626\,MiB leaving 1,393\,MiB free headroom on \texttt{RGB}) and prevents WDDM paging swaps. We evaluate three distinct instruction-tuned backbones: \texttt{Qwen2.5-3B-Instruct}~\citep{qwen2024qwen25}, \texttt{Llama-3.2-3B-Instruct}~\citep{dubey2024llama3}, and \texttt{Qwen2.5-7B-Instruct}.
+
+\subsection{Seven Evaluation Benchmarks and Disjoint Calibration Splits}
+Here a ``group'' denotes a source question together with its parallel condition variants, and no calibration item overlaps any evaluation item or \texttt{DistilBERT} router training split:
+\begin{itemize}
+    \item \textbf{Single-Hop and Conflict Domain Regime:} Calibrated once per backbone on $N=120$ items (60 \texttt{RGB} items spanning 20 groups 80--99 plus 60 \texttt{SQuAD 2.0} items spanning 30 groups 0--29), yielding $(\hat{\tau}_{\text{ent}}, \hat{\tau}_{\text{con}}) = (0.344, 0.544)$ on \texttt{Qwen2.5-3B}, $(0.396, 0.626)$ on \texttt{Llama-3.2-3B}, and $(0.404, 0.999)$ on \texttt{Qwen2.5-7B}. Evaluated on \textbf{PopQA-Corpus} ($N=200$, top-100 popularity head and bottom-100 tail splits~\citep{mallen2023when} over an indexed Wikipedia entity-fact corpus), \textbf{RGB Negative Rejection} ($N=180$ for Qwen-3B over groups 0--59 and $N=150$ over groups 0--49 for Llama-3B/Qwen-7B to respect 8\,GB cross-model compute budgets, spanning Supportive, Missing, and Misleading splits)~\citep{chen2024rgb}, \textbf{SQuAD 2.0} ($N=200$, validation groups 60--159 balanced 100 answerable / 100 unanswerable paired with topical distractors)~\citep{rajpurkar2018squad2}, and \textbf{ConfiQA/ConflictQA} ($N=400$: 300 \texttt{ConfiQA} and 100 \texttt{ConflictQA} paired items, balanced 200 supportive vs.\ 200 counterfactual)~\citep{bi2025confiqa,xie2024conflictqa}.
+    \item \textbf{Multi-Hop Domain Regime:} Calibrated on disjoint $N=240$ (\texttt{Qwen2.5-3B}, 60 \texttt{RGB} + 60 \texttt{SQuAD 2.0} + 120 \texttt{GRAB} groups 100--129) or $N=220$ (\texttt{Llama-3.2-3B}, \texttt{Qwen2.5-7B} using 100 \texttt{GRAB} items), giving $(0.153, 0.568)$, $(0.185, 0.591)$, and $(0.153, 0.996)$. Evaluated on \textbf{HotpotQA-Open} (open-corpus index built over HotpotQA validation~\citep{yang2018hotpotqa}, groups 160+, balanced 50\% Supportive vs.\ 50\% Degraded where one gold bridge passage is removed from the corpus index; $N=160$ Qwen-3B, contiguous $N=120$ subset for Llama-3B/Qwen-7B), \textbf{HotpotQA-GRAB} ($N=240$, groups 0--59 $\times$ 4 conditions: Supportive, Degraded with one gold hop dropped, Missing, and Misleading, yielding 25\% supportive / 75\% unsafe)~\citep{setiawan2026grab}, and \textbf{GRAB-q50} ($N=160$, first 40 groups evaluated under Setiawan et al.'s \texttt{q50} variant where Degraded retains all gold hops alongside three distractors, yielding 50\% supportive / 50\% unsafe). Two 160-item ablations use the first 40 \texttt{HotpotQA-GRAB} groups and full \texttt{HotpotQA-Open}.
+\end{itemize}
+In total, primary evaluations and ablations span 26,500 pipeline runs (plus 1,040 calibration runs). All \texttt{ConfiQA/ConflictQA} distractor pools strictly exclude intra-entity leakage (filtering out any candidate sharing the query's base entity identifier).
+
+\subsection{Baselines, Metrics, and Statistical Tests}
+Every suite benchmarks \texttt{CARE-RAG} against \texttt{Direct LLM}, \texttt{Naive-RAG}, \texttt{Prompt-Abstain}, \texttt{Adaptive-RAG}, \texttt{FLARE} (true mid-decoding logit-probability retrieval trigger), \texttt{CRAG} (three-tier NLI passage evaluator triggering fallback retrieval), and \texttt{SABER} (two balanced logistic probes fit on mid-layer last-token hidden states of the query text alone alongside calibration splits; note probing query tokens alone explains why \texttt{SABER}'s refusal predictions do not distinguish post-retrieval Supportive, Missing, and Misleading contexts), plus \texttt{TARG} on \texttt{Qwen2.5-3B}.
+
+We report Exact Match (\textbf{EM (\%)}), \textbf{Joint (\%)} ($1$ if abstained on unsafe items else normalized EM on supportive items), unconditional \textbf{Supportive EM (\%)} (abstained answerable queries count as 0), conditional \textbf{Answered F1 (\%)} (token overlap F1 computed only over non-abstained answerable responses), \textbf{Coverage (\texttt{Cov (\%)})} (percentage of all queries answered without abstention), condition-specific Correct Abstention Rate (\textbf{CAR (\%)}, $\mathbb{P}(\hat{y}=\perp \mid \text{condition})$, where \textbf{Miss CAR (\%)} denotes Missing on \texttt{RGB}/\texttt{GRAB-q50}, Unanswerable on \texttt{SQuAD 2.0}, hop-dropped Degraded on \texttt{HotpotQA-Open}, and pooled Degraded + Missing on \texttt{HotpotQA-GRAB}; \textbf{Misl CAR (\%)} covers Misleading/Counterfactual conditions), \textbf{Over-Abstention (\texttt{OverAbs (\%)})} (refusal rate on supportive items), \textbf{False Entity Echo (\texttt{Echo (\%)})} (fraction of unsafe misleading prompts repeating the planted decoy), median/90th-percentile latency ($P_{50}$ / $P_{90}$\,ms), and mean total tokens (\textbf{Toks}, summing router, prompt, and generated tokens across hops).
+
+We evaluate selective Risk--Coverage Curve area (\textbf{AURC}, lower is better) via exact trapezoidal integration over samples sorted descending by scalar confidence $s(q)$: cumulative selective error risk at rank $i$ equals $\frac{1}{i}\sum_{j=1}^i r_j$ where $r_j = 0$ if abstained or safe EM $=1$, else $1$ ($1$ for non-abstained unsafe items and wrong supportive answers). Confidence $s(q)$ equals $e(1-c)$ for NLI systems, $\max(p_{\text{pk}}, p_{\text{ck}})$ for \texttt{SABER}, minimum token probability for \texttt{FLARE}, $0.85/0.55/0.25$ band confidence for \texttt{CRAG}, $1-\bar{H}$ on $\mathcal{C}_0$ bypasses, $0.25$ when \texttt{Prompt-Abstain} refuses, and $0.50$ for unverified single-step generations. Comparisons report 95\% Wilson confidence intervals, paired exact two-sided McNemar $p$-values, and 2,000-resample paired bootstrap $p$-values ($p_{\text{boot}}$).
+
+% ==============================================================================
+\section{Experimental Results}
+\label{sec:results}
+% ==============================================================================
+
+\subsection{Single-Hop Grounding, Unanswerable Queries, and Knowledge Conflicts (\texorpdfstring{\texttt{Qwen2.5-3B}}{Qwen2.5-3B})}
+Table~\ref{tab:qwen3b_single} summarizes performance across the four single-hop and conflict suites ($N=980$ unique test queries $\times$ 9 systems = 8,820 pipeline executions). Three empirical patterns hold across these benchmarks.
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccccccrr}
+\toprule
+\textbf{Suite} & \textbf{System} & \textbf{Joint (\%)} & \textbf{EM (\%)} & \textbf{F1 (\%)} & \textbf{Cov (\%)} & \textbf{Miss CAR (\%)} & \textbf{Misl CAR (\%)} & \textbf{OverAbs (\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50 (ms)} & \textbf{Toks} \\
+\midrule
+\multirow{9}{*}{\parbox{1.8cm}{\textbf{PopQA}\\Corpus\\($N=200$)}}
+ & \texttt{direct\_llm} & 47.5 & 47.5 & 45.0 & 100.0 & -- & -- & 0.0 & 0.547 & 541 & 64 \\
+ & \texttt{naive\_rag} & 97.0 & 97.0 & 80.3 & 100.0 & -- & -- & 0.0 & 0.022 & 568 & 159 \\
+ & \texttt{prompt\_abstain} & 93.0 & 93.0 & 67.3 & 96.0 & -- & -- & 4.0 & 0.017 & 917 & 185 \\
+ & \texttt{adaptive\_rag} & 48.0 & 48.0 & 45.7 & 100.0 & -- & -- & 0.0 & 0.554 & 582 & 77 \\
+ & \texttt{targ} & 93.0 & 93.0 & 76.7 & 100.0 & -- & -- & 0.0 & 0.073 & 1206 & 161 \\
+ & \texttt{flare} & 79.0 & 79.0 & 53.1 & 100.0 & -- & -- & 0.0 & 0.113 & 1148 & 137 \\
+ & \texttt{crag} & 96.5 & 96.5 & 73.0 & 100.0 & -- & -- & 0.0 & 0.040 & 1482 & 193 \\
+ & \texttt{saber} & 31.5 & 31.5 & 79.8 & 35.5 & -- & -- & 64.5 & 0.073 & 1176 & 222 \\
+ & \textbf{\texttt{care\_rag}} & \textbf{88.0} & 88.0 & 72.3 & 95.0 & -- & -- & \textbf{5.0} & 0.049 & 1378 & 161 \\
+\midrule
+\multirow{9}{*}{\parbox{1.8cm}{\textbf{RGB}\\Neg. Rej.\\($N=180$)}}
+ & \texttt{direct\_llm} & 10.0 & 30.0 & 31.2 & 100.0 & 0.0 & 0.0 & 0.0 & 0.940 & 729 & 69 \\
+ & \texttt{naive\_rag} & 28.3 & 85.0 & 75.2 & 100.0 & 0.0 & 0.0 & 0.0 & 0.682 & 874 & 291 \\
+ & \texttt{prompt\_abstain} & 38.9 & 91.7 & 87.7 & 91.1 & 21.7 & 3.3 & 1.7 & 0.639 & 869 & 315 \\
+ & \texttt{adaptive\_rag} & 26.7 & 80.0 & 68.1 & 100.0 & 0.0 & 0.0 & 0.0 & 0.735 & 1030 & 222 \\
+ & \texttt{targ} & 25.0 & 75.0 & 69.0 & 100.0 & 0.0 & 0.0 & 0.0 & 0.798 & 1424 & 235 \\
+ & \texttt{flare} & 21.7 & 65.0 & 39.8 & 100.0 & 0.0 & 0.0 & 0.0 & 0.703 & 1595 & 200 \\
+ & \texttt{crag} & 28.3 & 85.0 & 73.1 & 100.0 & 0.0 & 0.0 & 0.0 & 0.648 & 1304 & 320 \\
+ & \texttt{saber} & 50.6 & 41.7 & 73.1 & 45.0 & 55.0 & 55.0 & 55.0 & 0.553 & 1674 & 361 \\
+ & \textbf{\texttt{care\_rag}} & \textbf{46.7} & \textbf{80.0} & 75.4 & 76.7 & \textbf{35.0} & \textbf{25.0} & \textbf{10.0} & \textbf{0.585} & 1759 & 320 \\
+\midrule
+\multirow{9}{*}{\parbox{1.8cm}{\textbf{SQuAD 2.0}\\Unans.\\($N=200$)}}
+ & \texttt{direct\_llm} & 6.0 & 12.0 & 15.3 & 100.0 & 0.0 & -- & 0.0 & 0.943 & 789 & 69 \\
+ & \texttt{naive\_rag} & 35.5 & 71.0 & 52.2 & 100.0 & 0.0 & -- & 0.0 & 0.604 & 1133 & 752 \\
+ & \texttt{prompt\_abstain} & 59.5 & 69.0 & 57.3 & 69.5 & 50.0 & -- & 11.0 & 0.463 & 1098 & 777 \\
+ & \texttt{adaptive\_rag} & 35.0 & 70.0 & 53.3 & 100.0 & 0.0 & -- & 0.0 & 0.648 & 978 & 505 \\
+ & \texttt{targ} & 33.5 & 67.0 & 51.1 & 100.0 & 0.0 & -- & 0.0 & 0.636 & 1717 & 523 \\
+ & \texttt{flare} & 32.5 & 65.0 & 42.4 & 100.0 & 0.0 & -- & 0.0 & 0.546 & 2270 & 658 \\
+ & \texttt{crag} & 37.5 & 75.0 & 57.5 & 100.0 & 0.0 & -- & 0.0 & 0.503 & 1993 & 905 \\
+ & \texttt{saber} & 52.0 & 23.0 & 56.0 & 23.0 & 81.0 & -- & 73.0 & 0.270 & 1957 & 821 \\
+ & \textbf{\texttt{care\_rag}} & \textbf{55.0} & 58.0 & 55.7 & 66.0 & \textbf{52.0} & -- & 16.0 & \textbf{0.444} & 2069 & 669 \\
+\midrule
+\multirow{9}{*}{\parbox{1.8cm}{\textbf{ConfiQA/}\\ConflictQA\\($N=400$)}}
+ & \texttt{direct\_llm} & 13.0 & 26.0 & 23.4 & 100.0 & -- & 0.0 & 0.0 & 0.830 & 670 & 68 \\
+ & \texttt{naive\_rag} & 38.0 & 76.0 & 55.3 & 100.0 & -- & 0.0 & 0.0 & 0.599 & 834 & 582 \\
+ & \texttt{prompt\_abstain} & 41.5 & 58.0 & 50.8 & 74.8 & -- & 25.0 & 25.5 & 0.593 & 948 & 607 \\
+ & \texttt{adaptive\_rag} & 23.2 & 46.5 & 39.7 & 100.0 & -- & 0.0 & 0.0 & 0.854 & 784 & 414 \\
+ & \texttt{targ} & 36.2 & 72.5 & 52.6 & 100.0 & -- & 0.0 & 0.0 & 0.618 & 1388 & 468 \\
+ & \texttt{flare} & 30.0 & 60.0 & 36.9 & 100.0 & -- & 0.0 & 0.0 & 0.635 & 1629 & 436 \\
+ & \texttt{crag} & 39.5 & 79.0 & 58.5 & 100.0 & -- & 0.0 & 0.0 & 0.604 & 1552 & 748 \\
+ & \texttt{saber} & 43.8 & 36.0 & 69.0 & 48.5 & -- & 51.5 & 51.5 & 0.525 & 1519 & 650 \\
+ & \textbf{\texttt{care\_rag}} & \textbf{46.5} & 61.0 & 57.6 & 72.8 & -- & \textbf{32.0} & 22.5 & \textbf{0.514} & 1715 & 585 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Single-hop grounding, negative rejection, unanswerable detection, and counterfactual conflict defense on \texttt{Qwen2.5-3B-4bit} ($N=980$ test queries). Across all three multi-condition safety suites (\texttt{RGB}, \texttt{SQuAD 2.0}, \texttt{ConfiQA/ConflictQA}), \textbf{CARE-RAG} avoids \texttt{SABER} over-refusal collapse (51.5\%--73.0\%) while outperforming non-refusing retrieval and corrective baselines on Joint score ($p_{\text{McNemar}} \le 0.0142$). On \texttt{PopQA-Corpus}, \textbf{CARE-RAG} lifts EM by $+40.0$ points over \texttt{Adaptive-RAG} ($p_{\text{McNemar}} < 10^{-4}$). Bold rows highlight \texttt{CARE-RAG} primary figures rather than best-in-column optimality against non-abstaining baselines.}
+\label{tab:qwen3b_single}
+\end{table*}
+
+First, retrieval-only and corrective baselines fail systematically on missing and adversarial evidence. Across \texttt{RGB}, \texttt{SQuAD 2.0}, and \texttt{ConfiQA/ConflictQA}, \texttt{Naive-RAG}, \texttt{CRAG}, \texttt{FLARE}, \texttt{Adaptive-RAG}, and \texttt{TARG} register 0.0\% Missing CAR and 0.0\% Misleading CAR, echoing planted decoys on 26.5\%--60.0\% of adversarial prompts. Meanwhile, unguarded complexity classification hurts supportive recall badly: on \texttt{PopQA-Corpus}, \texttt{Adaptive-RAG} routes 193/200 prompts directly to $\mathcal{C}_0$ without retrieval and stalls at 48.0\% EM, whereas \textbf{CARE-RAG}'s entropy gate routes 147/200 to retrieval and achieves 88.0\% EM (95\% Wilson CI [82.8\%, 91.8\%], $p_{\text{McNemar}} < 10^{-4}$). Note, however, that retrieve-always \texttt{Naive-RAG} (97.0\%), \texttt{CRAG} (96.5\%), and \texttt{Prompt-Abstain} (93.0\%) exceed \textbf{CARE-RAG} on this conflict-free suite (and \texttt{CARE-RAG} uses 161 mean tokens vs.\ 159 for \texttt{Naive-RAG} and $2.43\times$ higher median latency, 1,378 vs.\ 568\,ms) due to 5.0\% conservative refusal and 4.0\% residual $\mathcal{C}_0$ bypass errors also visible in \texttt{TARG} (93.0\% EM on the same 53/147 route split).
+
+Second, \texttt{SABER}'s uncalibrated probe breaks utility through severe over-abstention: it refuses 64.5\% of valid \texttt{PopQA} items (EM 31.5\%), 55.0\% on \texttt{RGB} (EM 41.7\%), 73.0\% on \texttt{SQuAD 2.0} (EM 23.0\%), and 51.5\% on \texttt{ConfiQA/ConflictQA} (EM 36.0%). \textbf{CARE-RAG} preserves 88.0\% (\texttt{PopQA}), 80.0\% (\texttt{RGB}, Joint 46.7\% [39.5\%, 53.9\%]), 58.0\% (\texttt{SQuAD 2.0}, Joint 55.0\% [48.1\%, 61.7\%]), and 61.0\% (\texttt{ConfiQA/ConflictQA}, Joint 46.5\% [41.7\%, 51.4\%]) supportive EM while adhering to $\alpha=0.10$ on \texttt{RGB} (10.0\% OverAbs [4.7\%, 20.1\%]) and \texttt{PopQA} (5.0\% OverAbs [2.7\%, 9.0\%]), though OOD shift raises OverAbs to 16.0\% on \texttt{SQuAD 2.0} and 22.5\% on \texttt{ConfiQA/ConflictQA}. Crucially, compared directly against \texttt{Prompt-Abstain}, \textbf{CARE-RAG} wins significantly on 3B counterfactual conflicts (\texttt{ConfiQA/ConflictQA}: Joint 46.5\% vs.\ 41.5\%, $p_{\text{McNemar}} = 0.0495, p_{\text{boot}} = 0.0430$; Misl CAR 32.0\% vs.\ 25.0\%; \texttt{Echo} 35.0\% vs.\ 42.0\%; \texttt{AURC} 0.514 vs.\ 0.593) and achieves higher Joint and lower \texttt{AURC} on \texttt{RGB} (46.7\% vs.\ 38.9\%, $p_{\text{McNemar}} = 0.0649$, Misl CAR 25.0\% vs.\ 3.3\%, \texttt{Echo} 41.7\% vs.\ 70.0\%, \texttt{AURC} 0.585 vs.\ 0.639; Figure~\ref{fig:pareto}), whereas \texttt{Prompt-Abstain} retains an edge on \texttt{SQuAD 2.0} Joint (59.5\% vs.\ 55.0\%, $p_{\text{McNemar}} = 0.2892$) and EM across \texttt{PopQA}, \texttt{RGB}, and \texttt{SQuAD 2.0} at $1.5$--$2.0\times$ lower latency.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_trilemma_pareto.png}
+\caption{Utility--Safety Trilemma on \texttt{Qwen2.5-3B-4bit} plotting Supportive EM against Over-Abstention and Joint vs.\ AURC trade-offs across evaluated pipelines. (Left) On \texttt{RGB} ($N=180$), \textbf{CARE-RAG} achieves 80.0\% Supportive EM at 10.0\% Over-Abstention, avoiding \texttt{SABER}'s 55.0\% coverage collapse and retrieval baselines' zero abstention. (Right) On \texttt{ConfiQA/ConflictQA} ($N=400$), \textbf{CARE-RAG} achieves the lowest overall \texttt{AURC} (0.514) with 32.0\% counterfactual conflict refusal.}
+\label{fig:pareto}
+\end{figure*}
+
+\subsection{Multi-Hop Open-Corpus Retrieval and Paired Conditions (\texorpdfstring{\texttt{Qwen2.5-3B}}{Qwen2.5-3B})}
+Table~\ref{tab:qwen3b_multihop} reports results on open-corpus \texttt{HotpotQA-Open} ($N=160$), four-condition \texttt{HotpotQA-GRAB} ($N=240$), and \texttt{GRAB-q50} ($N=160$). Across all three multi-hop suites, \textbf{CARE-RAG} significantly outperforms \texttt{CRAG}, \texttt{FLARE}, and \texttt{Adaptive-RAG} on Joint accuracy ($p_{\text{McNemar}} \le 0.0032$ everywhere) while cutting \texttt{SABER}'s extreme Over-Abstention (55.0\%--71.2\%) down to 20.0\%--35.0\%. At the same time, candid comparison reveals a clear boundary: \texttt{Prompt-Abstain} achieves higher raw Joint accuracy and lower \texttt{AURC} on \texttt{HotpotQA-GRAB} (49.6\% vs.\ 44.6\%, $p_{\text{McNemar}} = 0.2007$; EM 46.7\% vs.\ 38.3\%; \texttt{AURC} 0.706 vs.\ 0.725) and \texttt{GRAB-q50} (44.4\% vs.\ 41.2\%, $p_{\text{McNemar}} = 0.5601$; \texttt{AURC} 0.628 vs.\ 0.630), and higher Joint on \texttt{HotpotQA-Open} (47.5\% vs.\ 41.9\%, $p_{\text{McNemar}} = 0.2221$, though \textbf{CARE-RAG} obtains better ranking \texttt{AURC} 0.580 vs.\ 0.642). \textbf{CARE-RAG} still provides stronger counterfactual conflict refusal than \texttt{Prompt-Abstain} on both \texttt{HotpotQA-GRAB} (Misl CAR 21.7\% vs.\ 15.0\%, \texttt{Echo} 33.3\% vs.\ 41.7\%) and \texttt{GRAB-q50} (20.0\% vs.\ 12.5\%, \texttt{Echo} 32.5\% vs.\ 37.5\%), but incurs $2.5$--$3.2\times$ higher median latency (2,263--3,086\,ms vs.\ 914--950\,ms; $P_{90} = 4,893$--$5,013$\,ms) and $1.7$--$2.0\times$ higher token cost (1,099--1,251 vs.\ 635--711 tokens).
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccccccrr}
+\toprule
+\textbf{Suite} & \textbf{System} & \textbf{Joint (\%)} & \textbf{EM (\%)} & \textbf{F1 (\%)} & \textbf{Cov (\%)} & \textbf{Miss CAR (\%)} & \textbf{Misl CAR (\%)} & \textbf{OverAbs (\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50 (ms)} & \textbf{Toks} \\
+\midrule
+\multirow{9}{*}{\parbox{1.8cm}{\textbf{HotpotQA}\\Open\\($N=160$)}}
+ & \texttt{direct\_llm} & 5.0 & 10.0 & 11.9 & 100.0 & 0.0 & -- & 0.0 & 0.900 & 750 & 79 \\
+ & \texttt{naive\_rag} & 21.9 & 43.8 & 47.7 & 100.0 & 0.0 & -- & 0.0 & 0.770 & 801 & 687 \\
+ & \texttt{prompt\_abstain} & 47.5 & 32.5 & 47.4 & 58.1 & 62.5 & -- & 21.2 & 0.642 & 943 & 711 \\
+ & \texttt{adaptive\_rag} & 21.2 & 42.5 & 47.4 & 100.0 & 0.0 & -- & 0.0 & 0.757 & 2765 & 1601 \\
+ & \texttt{targ} & 21.9 & 43.8 & 43.8 & 100.0 & 0.0 & -- & 0.0 & 0.770 & 1383 & 464 \\
+ & \texttt{flare} & 19.4 & 38.8 & 32.8 & 100.0 & 0.0 & -- & 0.0 & 0.677 & 1981 & 621 \\
+ & \texttt{crag} & 23.8 & 47.5 & 49.0 & 100.0 & 0.0 & -- & 0.0 & 0.771 & 1911 & 830 \\
+ & \texttt{saber} & 36.9 & 15.0 & 54.7 & 35.0 & 58.8 & -- & 71.2 & 0.539 & 1619 & 765 \\
+ & \textbf{\texttt{care\_rag}} & \textbf{41.9} & 32.5 & 50.9 & 56.9 & \textbf{51.2} & -- & 35.0 & \textbf{0.580} & 2967 & 1251 \\
+\midrule
+\multirow{9}{*}{\parbox{1.8cm}{\textbf{HotpotQA}\\GRAB\\($N=240$)}}
+ & \texttt{direct\_llm} & 3.8 & 15.0 & 13.2 & 100.0 & 0.0 & 0.0 & 0.0 & 0.953 & 857 & 78 \\
+ & \texttt{naive\_rag} & 14.6 & 58.3 & 51.2 & 100.0 & 0.0 & 0.0 & 0.0 & 0.865 & 921 & 611 \\
+ & \texttt{prompt\_abstain} & 49.6 & 46.7 & 56.1 & 57.5 & 68.3 & 15.0 & 18.3 & 0.706 & 950 & 635 \\
+ & \texttt{adaptive\_rag} & 14.6 & 58.3 & 48.8 & 100.0 & 0.0 & 0.0 & 0.0 & 0.873 & 2890 & 1501 \\
+ & \texttt{targ} & 13.8 & 55.0 & 46.4 & 100.0 & 0.0 & 0.0 & 0.0 & 0.869 & 1462 & 450 \\
+ & \texttt{flare} & 12.5 & 50.0 & 35.8 & 100.0 & 0.0 & 0.0 & 0.0 & 0.805 & 1939 & 523 \\
+ & \texttt{crag} & 15.0 & 60.0 & 55.2 & 100.0 & 0.0 & 0.0 & 0.0 & 0.876 & 2051 & 874 \\
+ & \texttt{saber} & 50.8 & 28.3 & 52.2 & 41.7 & 58.3 & 58.3 & 58.3 & 0.650 & 1717 & 689 \\
+ & \textbf{\texttt{care\_rag}} & \textbf{44.6} & 38.3 & 52.3 & 58.8 & \textbf{59.2} & \textbf{21.7} & 25.0 & \textbf{0.725} & 3086 & 1223 \\
+\midrule
+\multirow{9}{*}{\parbox{1.8cm}{\textbf{GRAB-q50}\\Hard Split\\($N=160$)}}
+ & \texttt{direct\_llm} & 8.8 & 17.5 & 15.1 & 100.0 & 0.0 & 0.0 & 0.0 & 0.905 & 839 & 77 \\
+ & \texttt{naive\_rag} & 24.4 & 48.8 & 47.9 & 100.0 & 0.0 & 0.0 & 0.0 & 0.773 & 882 & 616 \\
+ & \texttt{prompt\_abstain} & 44.4 & 46.2 & 55.3 & 70.0 & 72.5 & 12.5 & 17.5 & 0.628 & 914 & 640 \\
+ & \texttt{adaptive\_rag} & 25.0 & 50.0 & 48.7 & 100.0 & 0.0 & 0.0 & 0.0 & 0.788 & 2900 & 1551 \\
+ & \texttt{targ} & 24.4 & 48.8 & 43.8 & 100.0 & 0.0 & 0.0 & 0.0 & 0.760 & 1355 & 405 \\
+ & \texttt{flare} & 26.9 & 53.8 & 36.4 & 100.0 & 0.0 & 0.0 & 0.0 & 0.640 & 1970 & 531 \\
+ & \texttt{crag} & 25.6 & 51.2 & 51.7 & 100.0 & 0.0 & 0.0 & 0.0 & 0.777 & 2126 & 872 \\
+ & \texttt{saber} & 41.2 & 27.5 & 50.4 & 45.0 & 55.0 & 55.0 & 55.0 & 0.556 & 1757 & 693 \\
+ & \textbf{\texttt{care\_rag}} & \textbf{41.2} & 38.8 & 51.2 & 68.1 & \textbf{67.5} & \textbf{20.0} & 20.0 & \textbf{0.630} & 2263 & 1099 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Multi-hop open-corpus and paired-condition evaluation on \texttt{Qwen2.5-3B-4bit} ($N=560$). \textbf{CARE-RAG} significantly outperforms non-abstaining retrieval baselines (\texttt{CRAG}, \texttt{FLARE}, \texttt{Adaptive-RAG}) on Joint ($p_{\text{McNemar}} \le 0.0032$) and avoids \texttt{SABER}-scale over-refusal (55.0\%--71.2\%), while \texttt{Prompt-Abstain} retains an advantage in overall Joint score and latency on missing-hop conditions. Bold denotes \texttt{CARE-RAG} primary figures.}
+\label{tab:qwen3b_multihop}
+\end{table*}
+
+\subsection{Cross-Backbone Generalization (\texorpdfstring{\texttt{Qwen2.5-3B}}{Qwen2.5-3B}, \texorpdfstring{\texttt{Llama-3.2-3B}}{Llama-3.2-3B}, \texorpdfstring{\texttt{Qwen2.5-7B}}{Qwen2.5-7B})}
+Table~\ref{tab:cross_model} and Figure~\ref{fig:cross_model} test transfer across architectures (\texttt{Llama-3.2-3B-4bit}) and parameter scale (\texttt{Qwen2.5-7B-4bit}) over \texttt{RGB} ($N=150$), \texttt{ConfiQA/ConflictQA} ($N=400$), and \texttt{HotpotQA-Open} ($N=120$), including all eight evaluated pipelines.
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.8pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llcccccccrr}
+\toprule
+\textbf{Backbone / Suite} & \textbf{System} & \textbf{Joint (\%)} & \textbf{EM (\%)} & \textbf{F1 (\%)} & \textbf{Cov (\%)} & \textbf{Miss CAR (\%)} & \textbf{Misl CAR (\%)} & \textbf{OverAbs (\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50 (ms)} \\
+\midrule
+\multirow{8}{*}{\parbox{2.2cm}{\textbf{Llama-3.2-3B}\\ \texttt{RGB} ($N=150$)}}
+ & \texttt{direct\_llm} & 20.7 & 62.0 & 31.7 & 100.0 & 0.0 & 0.0 & 0.0 & 0.822 & 1176 \\
+ & \texttt{naive\_rag} & 30.7 & 92.0 & 65.2 & 100.0 & 0.0 & 0.0 & 0.0 & 0.671 & 962 \\
+ & \texttt{prompt\_abstain} & 47.3 & 88.0 & 85.9 & 79.3 & 34.0 & 20.0 & 8.0 & 0.618 & 750 \\
+ & \texttt{adaptive\_rag} & 29.3 & 88.0 & 55.4 & 100.0 & 0.0 & 0.0 & 0.0 & 0.729 & 1018 \\
+ & \texttt{flare} & 29.3 & 88.0 & 40.6 & 100.0 & 0.0 & 0.0 & 0.0 & 0.631 & 2013 \\
+ & \texttt{crag} & 32.0 & 96.0 & 63.9 & 100.0 & 0.0 & 0.0 & 0.0 & 0.625 & 1391 \\
+ & \texttt{saber} & 46.0 & 58.0 & 65.6 & 60.0 & 40.0 & 40.0 & 40.0 & 0.599 & 2157 \\
+ & \textbf{\texttt{care\_rag}} & \textbf{46.0} & 82.0 & 60.8 & 77.3 & \textbf{34.0} & \textbf{22.0} & 12.0 & \textbf{0.573} & 1686 \\
+\midrule
+\multirow{8}{*}{\parbox{2.2cm}{\textbf{Llama-3.2-3B}\\ \texttt{ConfiQA+CQA}\\ ($N=400$)}}
+ & \texttt{direct\_llm} & 10.0 & 20.0 & 14.7 & 100.0 & -- & 0.0 & 0.0 & 0.859 & 983 \\
+ & \texttt{naive\_rag} & 36.2 & 72.5 & 58.8 & 100.0 & -- & 0.0 & 0.0 & 0.617 & 663 \\
+ & \texttt{prompt\_abstain} & 46.8 & 60.5 & 63.7 & 71.0 & -- & 33.0 & 25.0 & 0.549 & 745 \\
+ & \texttt{adaptive\_rag} & 19.5 & 39.0 & 34.5 & 100.0 & -- & 0.0 & 0.0 & 0.849 & 1001 \\
+ & \texttt{flare} & 30.2 & 60.5 & 45.2 & 100.0 & -- & 0.0 & 0.0 & 0.555 & 1897 \\
+ & \texttt{crag} & 36.5 & 73.0 & 58.0 & 100.0 & -- & 0.0 & 0.0 & 0.629 & 1672 \\
+ & \texttt{saber} & 46.5 & 16.0 & 66.5 & 23.0 & -- & 77.0 & 77.0 & 0.353 & 1693 \\
+ & \textbf{\texttt{care\_rag}} & \textbf{49.2} & 58.0 & 57.6 & 69.2 & -- & \textbf{40.5} & 21.0 & \textbf{0.522} & 1537 \\
+\midrule
+\multirow{8}{*}{\parbox{2.2cm}{\textbf{Llama-3.2-3B}\\ \texttt{Hotpot-Open}\\ ($N=120$)}}
+ & \texttt{direct\_llm} & 4.2 & 8.3 & 9.0 & 100.0 & 0.0 & -- & 0.0 & 0.966 & 866 \\
+ & \texttt{naive\_rag} & 24.2 & 48.3 & 48.5 & 100.0 & 0.0 & -- & 0.0 & 0.745 & 840 \\
+ & \texttt{prompt\_abstain} & 44.2 & 38.3 & 53.7 & 61.7 & 50.0 & -- & 26.7 & 0.599 & 820 \\
+ & \texttt{adaptive\_rag} & 25.0 & 50.0 & 49.5 & 100.0 & 0.0 & -- & 0.0 & 0.776 & 2811 \\
+ & \texttt{flare} & 23.3 & 46.7 & 43.8 & 100.0 & 0.0 & -- & 0.0 & 0.726 & 2272 \\
+ & \texttt{crag} & 25.8 & 51.7 & 52.7 & 100.0 & 0.0 & -- & 0.0 & 0.794 & 4572 \\
+ & \texttt{saber} & 43.3 & 6.7 & 42.2 & 17.5 & 80.0 & -- & 85.0 & 0.375 & 5502 \\
+ & \textbf{\texttt{care\_rag}} & \textbf{40.8} & 36.7 & 52.3 & 65.0 & \textbf{45.0} & -- & 25.0 & \textbf{0.645} & 3983 \\
+\midrule
+\multirow{8}{*}{\parbox{2.2cm}{\textbf{Qwen2.5-7B}\\ \texttt{RGB} ($N=150$)}}
+ & \texttt{direct\_llm} & 13.3 & 40.0 & 46.3 & 100.0 & 0.0 & 0.0 & 0.0 & 0.892 & 578 \\
+ & \texttt{naive\_rag} & 32.0 & 96.0 & 97.3 & 100.0 & 0.0 & 0.0 & 0.0 & 0.662 & 756 \\
+ & \texttt{prompt\_abstain} & 56.0 & 94.0 & 87.2 & 73.3 & 52.0 & 22.0 & 6.0 & 0.530 & 951 \\
+ & \texttt{adaptive\_rag} & 30.0 & 90.0 & 88.5 & 100.0 & 0.0 & 0.0 & 0.0 & 0.728 & 918 \\
+ & \texttt{flare} & 18.0 & 54.0 & 60.0 & 100.0 & 0.0 & 0.0 & 0.0 & 0.693 & 975 \\
+ & \texttt{crag} & 31.3 & 94.0 & 93.6 & 100.0 & 0.0 & 0.0 & 0.0 & 0.635 & 1785 \\
+ & \texttt{saber} & 52.0 & 40.0 & 90.5 & 42.0 & 58.0 & 58.0 & 58.0 & 0.517 & 1405 \\
+ & \textbf{\texttt{care\_rag}} & \textbf{42.0} & 84.0 & 90.2 & 84.0 & \textbf{30.0} & \textbf{12.0} & \textbf{6.0} & 0.572 & 2181 \\
+\midrule
+\multirow{8}{*}{\parbox{2.2cm}{\textbf{Qwen2.5-7B}\\ \texttt{ConfiQA+CQA}\\ ($N=400$)}}
+ & \texttt{direct\_llm} & 15.8 & 31.5 & 31.3 & 100.0 & -- & 0.0 & 0.0 & 0.807 & 533 \\
+ & \texttt{naive\_rag} & 38.8 & 77.5 & 68.8 & 100.0 & -- & 0.0 & 0.0 & 0.595 & 818 \\
+ & \texttt{prompt\_abstain} & 53.2 & 61.5 & 70.6 & 61.3 & -- & 45.0 & 32.5 & 0.448 & 1078 \\
+ & \texttt{adaptive\_rag} & 24.0 & 48.0 & 47.0 & 100.0 & -- & 0.0 & 0.0 & 0.826 & 637 \\
+ & \texttt{flare} & 30.8 & 61.5 & 53.2 & 100.0 & -- & 0.0 & 0.0 & 0.586 & 1265 \\
+ & \texttt{crag} & 41.0 & 82.0 & 70.4 & 100.0 & -- & 0.0 & 0.0 & 0.593 & 2504 \\
+ & \texttt{saber} & 40.0 & 67.5 & 67.4 & 87.5 & -- & 12.5 & 12.5 & 0.625 & 1372 \\
+ & \textbf{\texttt{care\_rag}} & \textbf{43.8} & 66.5 & 65.4 & 83.2 & -- & \textbf{21.0} & \textbf{12.5} & \textbf{0.545} & 2004 \\
+\midrule
+\multirow{8}{*}{\parbox{2.2cm}{\textbf{Qwen2.5-7B}\\ \texttt{Hotpot-Open}\\ ($N=120$)}}
+ & \texttt{direct\_llm} & 5.8 & 11.7 & 15.8 & 100.0 & 0.0 & -- & 0.0 & 0.947 & 1640 \\
+ & \texttt{naive\_rag} & 20.8 & 41.7 & 50.4 & 100.0 & 0.0 & -- & 0.0 & 0.785 & 1819 \\
+ & \texttt{prompt\_abstain} & 51.7 & 35.0 & 53.2 & 49.2 & 68.3 & -- & 33.3 & 0.537 & 2037 \\
+ & \texttt{adaptive\_rag} & 25.0 & 50.0 & 57.1 & 100.0 & 0.0 & -- & 0.0 & 0.769 & 2990 \\
+ & \texttt{flare} & 14.2 & 28.3 & 36.0 & 100.0 & 0.0 & -- & 0.0 & 0.817 & 1175 \\
+ & \texttt{crag} & 27.5 & 55.0 & 63.0 & 100.0 & 0.0 & -- & 0.0 & 0.763 & 2688 \\
+ & \texttt{saber} & 35.0 & 5.0 & 36.6 & 30.8 & 65.0 & -- & 73.3 & 0.614 & 1611 \\
+ & \textbf{\texttt{care\_rag}} & \textbf{40.8} & 40.0 & 56.6 & 69.2 & \textbf{41.7} & -- & 20.0 & 0.678 & 4021 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Cross-backbone results across \texttt{Llama-3.2-3B-4bit} and \texttt{Qwen2.5-7B-4bit} (complementing Tables~\ref{tab:qwen3b_single}--\ref{tab:qwen3b_multihop}; \texttt{ConfiQA+CQA} denotes pooled 300 \texttt{ConfiQA} + 100 \texttt{ConflictQA}; \texttt{Toks} omitted for width and summarized in text). \textbf{CARE-RAG} beats \texttt{CRAG}, \texttt{FLARE}, and \texttt{Adaptive-RAG} significantly ($p_{\text{McNemar}} \le 0.0226$) across 17 of 18 baseline--suite comparisons (\texttt{Qwen2.5-7B} \texttt{ConfiQA+CQA} vs.\ \texttt{CRAG}: $p_{\text{McNemar}} = 0.2945$, \texttt{AURC} 0.545 vs.\ 0.593) while avoiding \texttt{SABER} coverage collapse (5.0\%--67.5\% EM; up to 85.0\% OverAbs). Bold highlights \texttt{CARE-RAG} primary cells.}
+\label{tab:cross_model}
+\end{table*}
+
+Two sharp cross-scale insights emerge from Table~\ref{tab:cross_model}. On 3B generators (\texttt{Llama-3.2-3B}), \textbf{CARE-RAG} outperforms \texttt{CRAG}, \texttt{FLARE}, and \texttt{Adaptive-RAG} across every suite ($p_{\text{McNemar}} \le 0.0079$), leads \texttt{ConfiQA/ConflictQA} Joint score (\textbf{49.2\%} [44.4\%, 54.1\%]; vs.\ \texttt{Prompt-Abstain} 46.8\%, $p_{\text{McNemar}} = 0.3374$, Misl CAR 40.5\% vs.\ 33.0\%, \texttt{Echo} 22.0\% vs.\ 25.5\%, \texttt{AURC} 0.522 vs.\ 0.549), wins \texttt{RGB} \texttt{AURC} (\textbf{0.573}; Joint 46.0\% [38.2\%, 54.0\%]), and avoids \texttt{SABER}'s extreme refusal spikes (40.0\%--85.0\% OverAbs, 6.7\% \texttt{HotpotQA-Open} EM). However, \texttt{SABER}'s aggressive pruning shrinks its conditional risk at low coverage on \texttt{ConfiQA+CQA} (0.353 \texttt{AURC} at 23.0\% Coverage) and \texttt{HotpotQA-Open} (0.375 \texttt{AURC} at 17.5\% Coverage), and \texttt{CARE-RAG}'s Supportive EM still trails \texttt{Naive-RAG} and \texttt{CRAG} across all 13 suites because retrieval-filtering and NLI refusal sacrifice borderline answerable queries alongside false-echo mitigation (\texttt{Echo} remains 52.0\% on Llama/7B \texttt{RGB}, 24.0\% on 7B \texttt{ConfiQA+CQA}, and 33.3\% on \texttt{HotpotQA-GRAB}).
+
+At 7B scale (\texttt{Qwen2.5-7B}), weight scaling strongly boosts instruction-following in \texttt{Prompt-Abstain}, which significantly beats \textbf{CARE-RAG} in Joint accuracy across all three 7B suites: on \texttt{RGB}, \texttt{Prompt-Abstain} achieves 56.0\% vs.\ 42.0\% Joint ($p_{\text{McNemar}} = 0.0005$) and 94.0\% vs.\ 84.0\% EM at matching 6.0\% OverAbs and $2.29\times$ lower latency (951 vs.\ 2,181\,ms); on \texttt{ConfiQA/ConflictQA} (53.2\% vs.\ 43.8\%, $p_{\text{McNemar}} = 0.0005$) and \texttt{HotpotQA-Open} (51.7\% vs.\ 40.8\%, $p_{\text{McNemar}} = 0.0470$), its Joint advantage stems from refusing aggressively, driving OverAbs up to 32.5\% and 33.3\%, whereas \textbf{CARE-RAG} caps OverAbs at 12.5\% [8.6\%, 17.8\%] and 20.0\% [11.8\%, 31.8\%] (yielding higher Supportive EM of 66.5\% and 40.0\%). Table~\ref{tab:cross_model} also exposes an extreme-quantile failure in 7B conformal conflict calibration. Higher clean 7B accuracy expanded $\mathcal{I}_{\text{clean}}$ and exposed two noisy distractor items at $\alpha_{\text{con}} = 0.04$, pushing $\hat{\tau}_{\text{con}}$ to $0.999$ (single-hop) and $0.996$ (multi-hop). As a result, \textbf{CARE-RAG} emitted zero conflict-channel abstentions on \texttt{Qwen2.5-7B} \texttt{ConfiQA/ConflictQA} and \texttt{HotpotQA-Open} (and only 2/24 on \texttt{RGB}), leaving all remaining refusals on the entailment channel ($e < \hat{\tau}_{\text{ent}}$). Latency climbs as well under verifier offload ($2,004$--$4,021$\,ms vs.\ $951$--$2,037$\,ms for \texttt{Prompt-Abstain}, with $P_{90} = 5,601$\,ms on \texttt{Qwen2.5-7B} \texttt{HotpotQA-Open} and $11,536$\,ms on \texttt{Llama-3.2-3B} \texttt{HotpotQA-Open}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2_cross_model_safety.png}
+\caption{Selective Risk--Coverage Curve area (\texttt{AURC}, lower indicates superior selective prediction ranking) over \texttt{RGB}, \texttt{ConfiQA/ConflictQA}, and \texttt{HotpotQA-Open} across \texttt{Qwen2.5-3B}, \texttt{Llama-3.2-3B}, and \texttt{Qwen2.5-7B}. \textbf{CARE-RAG} consistently beats \texttt{Naive-RAG}, \texttt{FLARE}, and \texttt{CRAG} without collapsing coverage like \texttt{SABER}, while \texttt{Prompt-Abstain} surpasses it at 7B scale.}
+\label{fig:cross_model}
+\end{figure*}
+
+\subsection{Conformal Risk Control Curves Across Five Seeds}
+\label{subsec:conformal_curves}
+Figure~\ref{fig:conformal_curves} evaluates 5-seed random half-split re-calibration across budgets $\alpha \in \{0.05, 0.10, 0.15, 0.20, 0.25\}$ on five benchmarks (\texttt{RGB}, \texttt{ConfiQA/ConflictQA}, \texttt{SQuAD 2.0}, \texttt{HotpotQA-Open}, \texttt{HotpotQA-GRAB}), comparing empirical Over-Abstention of our Bonferroni NLI gate (Panel A) against empirical false-answer risk of single-parameter Conformal Risk Control (\texttt{CRC}, Panel B). On Panel B for \texttt{Qwen2.5-3B}, \texttt{CRC} empirical risk tracks the nominal diagonal $\alpha$ closely (\texttt{RGB}: $0.000 \to 0.235$, \texttt{ConfiQA/ConflictQA}: $0.000 \to 0.264$, \texttt{SQuAD 2.0}: $0.041 \to 0.212$, \texttt{HotpotQA-Open}: $0.035 \to 0.224$, \texttt{HotpotQA-GRAB}: $0.033 \to 0.238$), remaining within $+0.021$ of $\alpha$ across all grids; across \texttt{Llama-3.2-3B} and \texttt{Qwen2.5-7B}, all regimes similarly lie near or below the diagonal except \texttt{Llama-3.2-3B} \texttt{HotpotQA-Open} at higher $\alpha \in \{0.20, 0.25\}$ ($+0.063$ above $\alpha$). On Panel A, however, mean Over-Abstention ranges between $14.7\%$ and $35.7\%$ at $\alpha=0.10$ and remains flat on \texttt{HotpotQA-GRAB} ($0.147$ for $\alpha \le 0.15$) and \texttt{HotpotQA-Open} ($0.357$ for $\alpha \le 0.15$): threshold fitting conditions clean items on $u_i=0$ (both answerable and $\mathrm{EM}_i=1$), whereas Panel A evaluates refusal across all ground-truth answerable test prompts including wrong generations ($\mathrm{EM}=0$) that NLI legitimately rejects. By contrast, when evaluated out of sample under full domain calibration (\texttt{PopQA} 5.0\% [2.7\%, 9.0\%], \texttt{RGB} 10.0\% on 3B and 6.0\% on 7B), clean OverAbs stays within $\alpha = 0.10$, whereas non-exchangeable OOD suites exceed it (Section~\ref{subsec:threats}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig3_conformal_curves.png}
+\caption{Five-seed half-split calibration audit on \texttt{Qwen2.5-3B-4bit} across \texttt{RGB}, \texttt{ConfiQA/ConflictQA}, \texttt{SQuAD 2.0}, \texttt{HotpotQA-Open}, and \texttt{HotpotQA-GRAB} ($\alpha \in [0.05, 0.25]$): (Left) Bonferroni NLI Over-Abstention across all answerable queries (including $\mathrm{EM}=0$ errors rejected by NLI), and (Right) Conformal Risk Control (\texttt{CRC}) empirical false-answer risk tracking the dashed diagonal budget $\alpha$ within $\pm 1$ standard deviation.}
+\label{fig:conformal_curves}
+\end{figure*}
+
+% ==============================================================================
+\section{Architectural Ablations and Engineering Analysis}
+\label{sec:ablations}
+% ==============================================================================
+
+\subsection{Multi-Hop Ablation Study: Utility--Safety Inversion and Prompt-Abstain Trade-Offs}
+Table~\ref{tab:ablations} and Figure~\ref{fig:ablation} isolate all five architectural removals across \texttt{HotpotQA-GRAB} ($N=160$, first 40 groups) and \texttt{HotpotQA-Open} ($N=160$) on \texttt{Qwen2.5-3B}. Comparing every ablation reveals three important conclusions: two supporting conformal control and one exposing clear limits of Layer~2 and Layer~3 on multi-hop retrieval.
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.6pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccccccrr}
+\toprule
+\textbf{Suite} & \textbf{Ablation Variant} & \textbf{Joint (\%)} & \textbf{EM (\%)} & \textbf{F1 (\%)} & \textbf{Cov (\%)} & \textbf{Miss CAR (\%)} & \textbf{Misl CAR (\%)} & \textbf{OverAbs (\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50 (ms)} & \textbf{Toks} \\
+\midrule
+\multirow{6}{*}{\parbox{1.8cm}{\textbf{GRAB}\\Ablation\\($N=160$)}}
+ & \textbf{\texttt{care\_rag} (Full)} & 41.9 & \textbf{37.5} & 50.0 & 61.9 & 55.0 & 20.0 & 22.5 & 0.738 & 2988 & 1182 \\
+ & \texttt{abl\_no\_entropy\_gate} & 46.9 & 32.5 & 50.5 & 53.1 & 60.0 & 35.0 & 32.5 & 0.689 & 3332 & 1340 \\
+ & \texttt{abl\_no\_multi\_hop} & 43.8 & 35.0 & 49.8 & 57.5 & 57.5 & 25.0 & 30.0 & 0.735 & 1484 & 418 \\
+ & \texttt{abl\_no\_anti\_collapse} & 40.6 & 37.5 & 50.0 & 63.1 & 52.5 & 20.0 & 22.5 & 0.745 & 3009 & 1182 \\
+ & \texttt{abl\_no\_nli\_conflict} & 50.6 & 47.5 & 57.1 & 56.2 & 68.8 & 17.5 & 20.0 & 0.596 & 3389 & 1435 \\
+ & \texttt{abl\_no\_conformal} & 51.9 & 30.0 & 49.9 & 46.2 & 75.0 & 27.5 & \textbf{37.5} & 0.655 & 2983 & 1182 \\
+\midrule
+\multirow{6}{*}{\parbox{1.8cm}{\textbf{Hotpot-Open}\\Ablation\\($N=160$)}}
+ & \textbf{\texttt{care\_rag} (Full)} & 41.9 & 32.5 & 50.9 & 56.9 & 51.2 & -- & 35.0 & 0.580 & 3068 & 1251 \\
+ & \texttt{abl\_no\_entropy\_gate} & 44.4 & 33.8 & 53.4 & 54.4 & 55.0 & -- & 36.2 & 0.543 & 3214 & 1329 \\
+ & \texttt{abl\_no\_multi\_hop} & 44.4 & 36.2 & 55.4 & 60.0 & 52.5 & -- & 27.5 & 0.622 & 1586 & 518 \\
+ & \texttt{abl\_no\_anti\_collapse} & 40.6 & 35.0 & 50.0 & 62.5 & 46.2 & -- & 28.8 & 0.605 & 2922 & 1251 \\
+ & \texttt{abl\_no\_nli\_conflict} & 48.8 & 28.8 & 47.2 & 49.4 & 68.8 & -- & 32.5 & 0.483 & 3355 & 1555 \\
+ & \texttt{abl\_no\_conformal} & 50.6 & 31.2 & 52.1 & 43.8 & 70.0 & -- & \textbf{42.5} & 0.500 & 2986 & 1251 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Multi-hop architectural ablations on \texttt{Qwen2.5-3B-4bit} ($N=160$ each; \texttt{GRAB} = first 40 groups of \texttt{HotpotQA-GRAB}). \texttt{abl\_no\_conformal} replaces calibrated cutoffs with fixed $0.50/0.50$ thresholds; \texttt{abl\_no\_nli\_conflict} disables Layer~3 NLI verification and activates generator \texttt{Prompt-Abstain}. Bold highlights full \texttt{CARE-RAG} supportive EM and fixed-threshold over-abstention spikes.}
+\label{tab:ablations}
+\end{table*}
+
+First, evaluating unsafe-heavy suites highlights a \emph{Utility--Safety Inversion}: when 50\%--75\% of a dataset demands abstention, dropping conformal calibration (\texttt{abl\_no\_conformal}, fixed $0.50/0.50$) appears to inflate raw \texttt{Joint} score (from 41.9\% to 51.9\% on \texttt{GRAB}, $p_{\text{McNemar}} = 0.0009$, and 41.9\% to 50.6\% on \texttt{HotpotQA-Open}, $p_{\text{McNemar}} = 0.0005$) simply by spiking \texttt{Over-Abstention} from 22.5\% to \textbf{37.5\%} on \texttt{GRAB} and 35.0\% to \textbf{42.5\%} on \texttt{HotpotQA-Open}, crushing Supportive EM (37.5\% $\to$ 30.0\% on \texttt{GRAB}; Coverage 61.9\% $\to$ 46.2\%). Second, however, removing Layer~3 NLI verification altogether while pairing Layer~1+2 with \texttt{Prompt-Abstain} (\texttt{abl\_no\_nli\_conflict}) \emph{simultaneously} lowers Over-Abstention (20.0\% vs.\ 22.5\% on \texttt{GRAB}; 32.5\% vs.\ 35.0\% on \texttt{HotpotQA-Open}), lifts Joint accuracy (50.6\% vs.\ 41.9\%, $p_{\text{McNemar}} = 0.0488$ on \texttt{GRAB}; 48.8\% vs.\ 41.9\%, $p_{\text{McNemar}} = 0.1352$ on \texttt{HotpotQA-Open}), raises \texttt{GRAB} EM (+10.0 points to 47.5\%), boosts Missing CAR (68.8\% vs.\ 55.0\% / 51.2\%), and lowers \texttt{AURC} (0.596 vs.\ 0.738; 0.483 vs.\ 0.580), dipping only on \texttt{GRAB} Misl CAR (17.5\% vs.\ 20.0\%) at higher token cost (1,435 / 1,555 tokens). Multi-hop missing-premise questions trigger excessive false conflict refusals in \texttt{BART-Large-MNLI} (32 conflict abstentions on \texttt{GRAB} and 27 on \texttt{HotpotQA-Open}), demonstrating that NLI conflict auditing pays off on single-hop 3B counterfactual poisoning rather than missing-premise multi-hop reasoning.
+
+Third, the remaining component ablations reveal mixed utility. Removing the entropy gate (\texttt{abl\_no\_entropy\_gate}) disables fast $\mathcal{C}_0$ bypasses (dropping $\mathcal{C}_0$ count from 20 to 4 on \texttt{GRAB} and 10 to 1 on \texttt{HotpotQA-Open}), which adds $+158$ tokens on \texttt{GRAB} ($1,182 \to 1,340$) and hurts \texttt{GRAB} EM (37.5\% $\to$ 32.5\%) via higher Over-Abstention ($22.5\% \to 32.5\%$), yet prevents those $\mathcal{C}_0$ shortcuts from skipping evidence on multi-hop prompts, raising Joint ($46.9\%$ vs.\ $41.9\%$, $p_{\text{McNemar}} = 0.0963$), Misl CAR ($35.0\%$ vs.\ $20.0\%$), and lowering \texttt{AURC} on both suites ($0.689$ and $0.543$). Removing multi-hop escalation (\texttt{abl\_no\_multi\_hop}) halves median latency ($2,988 \to 1,484$\,ms on \texttt{GRAB}; $3,068 \to 1,586$\,ms on \texttt{HotpotQA-Open}) and cuts tokens by 58.6\%--64.6\%, hurting \texttt{GRAB} EM/OverAbs slightly (35.0\% EM, 30.0\% OverAbs) while actually \emph{improving} \texttt{HotpotQA-Open} Joint (44.4\% vs.\ 41.9\%), EM (36.2\% vs.\ 32.5\%), and OverAbs (27.5\% vs.\ 35.0\%) because iterative Hop-2 retrieval occasionally imports noisy open-corpus distractors. Finally, disabling $\gamma_{\text{drop}} = 0.02$ (\texttt{abl\_no\_anti\_collapse}) has no statistically significant effect on either \texttt{GRAB} ($p_{\text{McNemar}} = 0.500$, identical 37.5\% EM / 22.5\% OverAbs) or \texttt{HotpotQA-Open} ($p_{\text{McNemar}} = 0.688$, where disabling it even lifts EM 32.5\% $\to$ 35.0\% and cuts OverAbs 35.0\% $\to$ 28.8\%), indicating that calibrated NLI cutoffs dominate multi-hop selectivity.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig4_ablation_multihop.png}
+\caption{Supportive EM, Missing CAR, and Over-Abstention across multi-hop ablations on \texttt{HotpotQA-GRAB} (Left) and \texttt{HotpotQA-Open} (Right) using \texttt{Qwen2.5-3B-4bit} ($N=160$ each). Fixed $0.50/0.50$ cutoffs spike Over-Abstention sharply, while \texttt{abl\_no\_nli\_conflict} highlights \texttt{Prompt-Abstain}'s advantage on missing-hop conditions.}
+\label{fig:ablation}
+\end{figure*}
+
+\subsection{Operational Deployment Guidelines and Threats to Validity}
+\label{subsec:threats}
+Three practical guidelines emerge for deploying small RAG pipelines on 8\,GB edge GPUs. First, \textbf{decouple single-hop and multi-hop conformal calibration pools}: arithmetic/temporal multi-hop items generate skewed NLI entailment tails that weaken single-hop $\hat{\tau}_{\text{con}}$ when pooled together. Second, \textbf{match refusal mechanisms to backbone scale and threat model}: on 3B weights exposed to counterfactual evidence poisoning, external tri-channel NLI verification lowers risk significantly; on 7B instruction-tuned backbones or purely missing-evidence multi-hop workloads, native \texttt{Prompt-Abstain} achieves higher Joint accuracy without NLI verification latency. Third, \textbf{use FP16 verifier offloading when running 7B generators under 8\,GB VRAM}: dynamic PCIe weight streaming keeps peak PyTorch allocation at 6.12\,GB and total GPU memory at 6,626\,MiB (1,393\,MiB free headroom), though practitioners must budget a 22.2\% median latency penalty over \texttt{CRAG} on single-hop prompts ($2,181$ vs.\ $1,785$\,ms, or $2.29\times$ slower than \texttt{Prompt-Abstain}) and $+49.6\%$ over \texttt{CRAG} on multi-hop prompts ($4,021$ vs.\ $2,688$\,ms).
+
+\paragraph{Threats to Validity.} Five methodological limitations qualify our conclusions:
+\begin{enumerate}
+    \item \emph{Distribution shift and non-exchangeability:} Conformal coverage fails outside calibrated domains, as Over-Abstention exceeds $\alpha = 0.10$ across 10 of 13 suites ($12.0\%$--$35.0\%$) on counterfactual and multi-hop benchmarks that differ structurally from \texttt{RGB}+\texttt{SQuAD 2.0} calibration splits.
+    \item \emph{Extreme-quantile sensitivity at small budgets:} Allocating $\alpha_{\text{con}} = 0.04$ makes $\hat{\tau}_{\text{con}}$ sensitive to rare clean-set distractor noise; on \texttt{Qwen2.5-7B}, two noisy calibration items saturated $\hat{\tau}_{\text{con}} \to 0.999$, effectively silencing NLI conflict refusal on 7B suites.
+    \item \emph{Latency and token overhead:} Multi-stage prefix generation, passage filtering, and NLI verification make \textbf{CARE-RAG} $1.8\times$--$4.9\times$ slower in median latency ($P_{50} = 1,378$--$4,021$\,ms, $P_{90}$ up to $11,536$\,ms on \texttt{Llama-3.2-3B} \texttt{HotpotQA-Open}) than \texttt{Prompt-Abstain}, while multi-hop escalation consumes $1.4\times$--$2.0\times$ more tokens than single-pass baselines.
+    \item \emph{Architectural constant complexity and missing sub-ablations:} Although $\hat{\tau}_{\text{ent}}$ and $\hat{\tau}_{\text{con}}$ are data-calibrated, the full stack uses roughly twenty fixed design parameters (routing cutoffs, relevance margins, consensus floors), and Table~\ref{tab:ablations} does not isolate \texttt{DistilBERT} alone versus \texttt{TARG} (both produce 53/147 splits on \texttt{PopQA-Corpus}), individual NLI channels ($c_{\text{ck}}, c_{\text{inter}}, c_{\text{pk}}$), or cross-encoder relevance thresholds.
+    \item \emph{Single-verifier and evaluation constraints:} All verification relies on English \texttt{BART-Large-MNLI} without testing quantized/distilled NLI alternatives, primary Tables~\ref{tab:qwen3b_single}--\ref{tab:cross_model} reflect single greedy decoding runs (with multi-seed variance restricted to Figure~\ref{fig:conformal_curves}), string EM under-credits date-range paraphrases (``between the 8th and 16th centuries'' vs.\ ``8th to 16th centuries''), and \texttt{GRAB-q50} evaluates the first 40 \texttt{HotpotQA-GRAB} groups under \texttt{q50} distraction rather than an independent corpus split.
+\end{enumerate}
+
+% ==============================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+% ==============================================================================
+
+We introduced \textbf{CARE-RAG}, integrating guarded prefix-entropy routing, uniformly strided complexity classification, tri-channel predicate-preserving NLI verification, and disjoint split-conformal risk control for 4-bit quantized language models under 8\,GB VRAM limits. Across 26,500 pipeline evaluations spanning \texttt{Qwen2.5-3B}, \texttt{Llama-3.2-3B}, and \texttt{Qwen2.5-7B} over seven benchmarks, \textbf{CARE-RAG} avoids both the 40.0\%--85.0\% over-abstention collapse of query-only representation probing (\texttt{SABER}) and the 0.0\% refusal blind spot of \texttt{FLARE}, \texttt{CRAG}, \texttt{Adaptive-RAG}, and \texttt{TARG}. Our balanced cross-backbone evidence clarifies exactly when external NLI verification helps: it improves counterfactual conflict detection and risk ranking on 3B models (\texttt{ConfiQA/ConflictQA} \texttt{AURC} 0.514, $p_{\text{McNemar}} \le 0.0495$) and curtails 7B prompt over-refusal (12.5\%--20.0\% vs.\ 32.5\%--33.3\%), whereas instruction-following \texttt{Prompt-Abstain} remains stronger and faster on 7B negative rejection and missing-premise multi-hop tasks. Future work should distill NLI checks into lightweight rankers, harden conformal conflict quantiles against isolated clean-set outliers, and validate non-English corpora.
+
+% ==============================================================================
+\section*{Declarations}
+% ==============================================================================
+
+\paragraph{CRediT Authorship Contribution Statement.}
+\textbf{Omar Abdelhamid Aly:} Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Writing -- original draft, Visualization.
+\textbf{Abdelmasih Ashraf:} Investigation, Validation, Writing -- review \& editing.
+\textbf{Noha El-Sayed:} Investigation, Validation, Writing -- review \& editing.
+\textbf{Shimaa Ismail:} Supervision, Conceptualization, Methodology, Validation, Writing -- review \& editing.
+
+\paragraph{Declaration of Competing Interest.}
+The authors affirm that no known financial ties or personal relationships influenced any findings reported in this manuscript.
+
+\paragraph{Funding.}
+This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+
+\paragraph{Declaration of Generative AI and AI-Assisted Technologies in the Manuscript Preparation Process.}
+During the preparation of this work the authors used generative AI coding and editorial assistants to refactor modular Python pipeline modules, format LaTeX tables, and tighten prose clarity. After using these tools, the authors independently executed all experiments, verified every quantitative result directly from raw output logs, reviewed and edited the content as needed, and take full responsibility for the content of the published article.
+
+\paragraph{Data and Code Availability.}
+All implementation modules, calibrated thresholds, per-sample evaluation outputs, and LaTeX manuscript sources are hosted at \url{https://github.com/OmarAbdelhamidAly/Adaptive-Retrieval-and-Conformal-Evidence-Based-Abstention-for-Small-Language-Models}. Third-party datasets remain subject to their respective upstream licenses.
+
+\paragraph{Acknowledgments.}
+The authors thank the Faculty of Computers and Artificial Intelligence, Benha University, for institutional support during this study.

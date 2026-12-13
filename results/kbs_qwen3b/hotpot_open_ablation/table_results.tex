@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{System} & \textbf{Ans F1} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo(\%)$\downarrow$} & \textbf{OverAbs(\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50(ms)$\downarrow$} & \textbf{Toks$\downarrow$} \\
+\midrule
+care-rag & 50.9 & 51.2 & 0.0 & 0.0 & 35.0 & 0.580 & 2951 & 1251 \\
+abl-no-entropy-gate & 53.4 & 55.0 & 0.0 & 0.0 & 36.2 & 0.543 & 3180 & 1329 \\
+abl-no-multi-hop & 55.4 & 52.5 & 0.0 & 0.0 & 27.5 & 0.622 & 1584 & 518 \\
+abl-no-anti-collapse & 50.0 & 46.2 & 0.0 & 0.0 & 28.7 & 0.605 & 2906 & 1251 \\
+abl-no-nli-conflict & 47.2 & 68.8 & 0.0 & 0.0 & 32.5 & 0.483 & 3352 & 1555 \\
+abl-no-conformal & 52.1 & 70.0 & 0.0 & 0.0 & 42.5 & 0.500 & 2975 & 1251 \\
+\bottomrule
+\end{tabular}
+\caption{Trilemma evaluation on hotpot open ablation.}
+\label{tab:hotpot_open_ablation}
+\end{table*}

@@ -1,0 +1,4902 @@
+[
+  {
+    "sample_id": "hotpot_open_222_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 293.16479999397416,
+      "retriever_ms": 76.778499991633,
+      "generator_ms": 2372.994799996377,
+      "verifier_ms": 446.0446999873966
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 812,
+      "prompt_tokens": 1368,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.03058459982275963,
+      "conflict_score": 0.2960464060306549,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 153.56719998817425
+    },
+    "confidence_score": 0.021530138965345835,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_251_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Opry Mills is a shopping mall in Nashville.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 1019.3583000072977,
+      "retriever_ms": 21.873399993637577,
+      "generator_ms": 1389.6149000065634,
+      "verifier_ms": 109.03610000968911
+    },
+    "tokens": {
+      "router_tokens": 68,
+      "context_tokens": 211,
+      "prompt_tokens": 277,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.9900913238525391,
+      "conflict_score": 0.00022827531211078167,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 61.47090000740718
+    },
+    "confidence_score": 0.9898653104465684,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_266_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Don S. Davis",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 504.47080000594724,
+      "retriever_ms": 29.278999994858168,
+      "generator_ms": 842.1535000088625,
+      "verifier_ms": 246.98309999075718
+    },
+    "tokens": {
+      "router_tokens": 131,
+      "context_tokens": 828,
+      "prompt_tokens": 932,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9356656074523926,
+      "conflict_score": 0.005165693815797567,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 195.08839999616612
+    },
+    "confidence_score": 0.9308322454103213,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_203_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 931.3777999923332,
+      "retriever_ms": 72.10239999403711,
+      "generator_ms": 4596.632500004489,
+      "verifier_ms": 446.96729999850504
+    },
+    "tokens": {
+      "router_tokens": 114,
+      "context_tokens": 1214,
+      "prompt_tokens": 1977,
+      "generated_tokens": 20
+    },
+    "verification": {
+      "entail_score": 0.0006277412176132202,
+      "conflict_score": 0.9957669973373413,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 162.52779999922495
+    },
+    "confidence_score": 2.65723024561737e-06,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_306_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 610.4372000118019,
+      "retriever_ms": 56.65849999058992,
+      "generator_ms": 2405.0772999908077,
+      "verifier_ms": 435.1457000011578
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 1027,
+      "prompt_tokens": 1649,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.030846020206809044,
+      "conflict_score": 0.590610146522522,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 162.7406999905361
+    },
+    "confidence_score": 0.012628047692828881,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_247_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 307.89469998853747,
+      "retriever_ms": 40.87719999370165,
+      "generator_ms": 3751.847799998359,
+      "verifier_ms": 437.68080000882037
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 1006,
+      "prompt_tokens": 1529,
+      "generated_tokens": 20
+    },
+    "verification": {
+      "entail_score": 0.040387436747550964,
+      "conflict_score": 0.26303789019584656,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 173.69260000123177
+    },
+    "confidence_score": 0.029764010595056956,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_296_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Mactan in Cebu Province",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 1092.4447000143118,
+      "retriever_ms": 47.78509998868685,
+      "generator_ms": 3203.761500015389,
+      "verifier_ms": 489.55250000290107
+    },
+    "tokens": {
+      "router_tokens": 97,
+      "context_tokens": 1246,
+      "prompt_tokens": 1911,
+      "generated_tokens": 18
+    },
+    "verification": {
+      "entail_score": 0.3751150965690613,
+      "conflict_score": 0.15576158463954926,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 195.53379999706522
+    },
+    "confidence_score": 0.31668657470524675,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_172_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "48,982",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 957.9842999955872,
+      "retriever_ms": 31.728599991765805,
+      "generator_ms": 948.3247000025585,
+      "verifier_ms": 191.63889999617822
+    },
+    "tokens": {
+      "router_tokens": 92,
+      "context_tokens": 544,
+      "prompt_tokens": 624,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.8342140316963196,
+      "conflict_score": 0.039438098669052124,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 146.07770000293385
+    },
+    "confidence_score": 0.8013142164031724,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_299_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Late 1970s/early 1980s",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 873.0039999936707,
+      "retriever_ms": 21.282400004565716,
+      "generator_ms": 2108.4046000032686,
+      "verifier_ms": 110.16500000550877
+    },
+    "tokens": {
+      "router_tokens": 79,
+      "context_tokens": 174,
+      "prompt_tokens": 247,
+      "generated_tokens": 16
+    },
+    "verification": {
+      "entail_score": 0.25299960374832153,
+      "conflict_score": 0.23605196177959442,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 65.25270000565797
+    },
+    "confidence_score": 0.1932785509540702,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_227_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "8 km",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 607.8204000077676,
+      "retriever_ms": 28.111600011470728,
+      "generator_ms": 448.5043000022415,
+      "verifier_ms": 236.81559998658486
+    },
+    "tokens": {
+      "router_tokens": 87,
+      "context_tokens": 490,
+      "prompt_tokens": 568,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.667273223400116,
+      "conflict_score": 0.05272626131772995,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 190.06559999252204
+    },
+    "confidence_score": 0.6320904010527975,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_191_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Silver Line Way MBTA station",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 625.9849000052782,
+      "retriever_ms": 60.86019999929704,
+      "generator_ms": 2832.536199988681,
+      "verifier_ms": 482.980500019039
+    },
+    "tokens": {
+      "router_tokens": 111,
+      "context_tokens": 1136,
+      "prompt_tokens": 1801,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.771614670753479,
+      "conflict_score": 0.011378076858818531,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 201.02000000770204
+    },
+    "confidence_score": 0.762835179724254,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_303_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 922.4176999996416,
+      "retriever_ms": 46.06270001386292,
+      "generator_ms": 5048.406599991722,
+      "verifier_ms": 394.15189999272116
+    },
+    "tokens": {
+      "router_tokens": 78,
+      "context_tokens": 828,
+      "prompt_tokens": 1329,
+      "generated_tokens": 30
+    },
+    "verification": {
+      "entail_score": 0.003371826373040676,
+      "conflict_score": 0.5913729071617126,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 131.48569999611937
+    },
+    "confidence_score": 0.001377819608371078,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_314_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 929.813800015836,
+      "retriever_ms": 26.358100003562868,
+      "generator_ms": 782.1127999923192,
+      "verifier_ms": 240.6434000004083
+    },
+    "tokens": {
+      "router_tokens": 115,
+      "context_tokens": 856,
+      "prompt_tokens": 948,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.02210012823343277,
+      "conflict_score": 0.619300901889801,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 190.42030000127852
+    },
+    "confidence_score": 0.0084134988865876,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_179_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Scotland",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 228.14259999722708,
+      "retriever_ms": 0.0,
+      "generator_ms": 235.79000000609085,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 0,
+      "prompt_tokens": 65,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.9422330595552921,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_258_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Mick Jackson produced it.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 502.4793999909889,
+      "retriever_ms": 22.477100006653927,
+      "generator_ms": 836.6853999905288,
+      "verifier_ms": 194.46959999913815
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 529,
+      "prompt_tokens": 604,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9837749600410461,
+      "conflict_score": 0.0004475731693673879,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 151.03490000183228
+    },
+    "confidence_score": 0.9833346487642363,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_283_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 516.9459000026109,
+      "retriever_ms": 45.35220000252593,
+      "generator_ms": 2796.752700014622,
+      "verifier_ms": 467.9945999960182
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 1442,
+      "prompt_tokens": 2219,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.012198236770927906,
+      "conflict_score": 0.9521411061286926,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 180.62600000121165
+    },
+    "confidence_score": 0.0005837941190369178,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_161_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Frank Lowy",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 513.4978000132833,
+      "retriever_ms": 55.64550000417512,
+      "generator_ms": 3522.5977999944007,
+      "verifier_ms": 446.43029998405837
+    },
+    "tokens": {
+      "router_tokens": 93,
+      "context_tokens": 1446,
+      "prompt_tokens": 2213,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.8210229873657227,
+      "conflict_score": 0.012988531030714512,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 193.0590999982087
+    },
+    "confidence_score": 0.810359104817393,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_178_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "John MacGregor",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 505.24319999385625,
+      "retriever_ms": 28.166999996756203,
+      "generator_ms": 640.3370000043651,
+      "verifier_ms": 201.91350000095554
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 435,
+      "prompt_tokens": 513,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9364574551582336,
+      "conflict_score": 0.013449474237859249,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 157.44059999997262
+    },
+    "confidence_score": 0.9238625947402317,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_213_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 586.7959000024712,
+      "retriever_ms": 58.99380000482779,
+      "generator_ms": 2382.9247999965446,
+      "verifier_ms": 417.51689999364316
+    },
+    "tokens": {
+      "router_tokens": 102,
+      "context_tokens": 1219,
+      "prompt_tokens": 1869,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.1770954579114914,
+      "conflict_score": 0.7487006783485413,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 168.26370000489987
+    },
+    "confidence_score": 0.04450396844071225,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_285_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 658.2696000114083,
+      "retriever_ms": 45.23320001317188,
+      "generator_ms": 2894.831299985526,
+      "verifier_ms": 297.5766999734333
+    },
+    "tokens": {
+      "router_tokens": 78,
+      "context_tokens": 489,
+      "prompt_tokens": 857,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.02538086660206318,
+      "conflict_score": 0.514288604259491,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 108.16949998843484
+    },
+    "confidence_score": 0.012327776142391778,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_199_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Cyclone Hondo",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 683.513199997833,
+      "retriever_ms": 53.62349998904392,
+      "generator_ms": 3260.712200004491,
+      "verifier_ms": 441.0459000064293
+    },
+    "tokens": {
+      "router_tokens": 89,
+      "context_tokens": 1446,
+      "prompt_tokens": 2198,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.590191125869751,
+      "conflict_score": 0.07311747968196869,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 169.62540001259185
+    },
+    "confidence_score": 0.5470378382154912,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_233_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 912.5482999806991,
+      "retriever_ms": 71.79920001362916,
+      "generator_ms": 3747.148100010236,
+      "verifier_ms": 422.3961999814492
+    },
+    "tokens": {
+      "router_tokens": 89,
+      "context_tokens": 1228,
+      "prompt_tokens": 1825,
+      "generated_tokens": 20
+    },
+    "verification": {
+      "entail_score": 0.21558909118175507,
+      "conflict_score": 0.6673115491867065,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 169.4710000010673
+    },
+    "confidence_score": 0.07172400075750396,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_294_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 628.4594999888213,
+      "retriever_ms": 52.47129999042954,
+      "generator_ms": 3109.486300003482,
+      "verifier_ms": 448.90860001032706
+    },
+    "tokens": {
+      "router_tokens": 89,
+      "context_tokens": 1336,
+      "prompt_tokens": 2014,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.015548722818493843,
+      "conflict_score": 0.7141742706298828,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 177.67469999671448
+    },
+    "confidence_score": 0.004444225040369787,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_256_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 611.5456999978051,
+      "retriever_ms": 65.09020000521559,
+      "generator_ms": 2226.604600000428,
+      "verifier_ms": 324.73289998597465
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 735,
+      "prompt_tokens": 1243,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.0657862201333046,
+      "conflict_score": 0.4119422137737274,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 115.5265999987023
+    },
+    "confidence_score": 0.038686098975785344,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_163_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 580.0650000164751,
+      "retriever_ms": 25.234399989130907,
+      "generator_ms": 1316.9106999994256,
+      "verifier_ms": 132.83910001337063
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 347,
+      "prompt_tokens": 419,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.0005279675824567676,
+      "conflict_score": 0.994554877281189,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 87.39520001108758
+    },
+    "confidence_score": 2.8748482780310836e-06,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_180_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 912.472300013178,
+      "retriever_ms": 66.63020000269171,
+      "generator_ms": 3013.434499996947,
+      "verifier_ms": 427.11269998108037
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 1203,
+      "prompt_tokens": 1809,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.2679557800292969,
+      "conflict_score": 0.4395788609981537,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 176.923999999417
+    },
+    "confidence_score": 0.15016808344614674,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_237_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Strip Search Phone Call Scam Scam Movie: Compliance",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 493.53449999762233,
+      "retriever_ms": 63.85340001725126,
+      "generator_ms": 2799.5744999789167,
+      "verifier_ms": 438.35110000509303
+    },
+    "tokens": {
+      "router_tokens": 112,
+      "context_tokens": 986,
+      "prompt_tokens": 1638,
+      "generated_tokens": 16
+    },
+    "verification": {
+      "entail_score": 0.8467152714729309,
+      "conflict_score": 0.02117641270160675,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 176.61670000234153
+    },
+    "confidence_score": 0.8287848794434671,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_286_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 483.12790000636596,
+      "retriever_ms": 20.919799993862398,
+      "generator_ms": 855.7928000082029,
+      "verifier_ms": 109.14790000242647
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 247,
+      "prompt_tokens": 325,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.03854527696967125,
+      "conflict_score": 0.41460317373275757,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 65.60820000595413
+    },
+    "confidence_score": 0.02256428280563738,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_228_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 711.4715000061551,
+      "retriever_ms": 54.863600016688,
+      "generator_ms": 4119.235700010904,
+      "verifier_ms": 440.634599988698
+    },
+    "tokens": {
+      "router_tokens": 94,
+      "context_tokens": 1217,
+      "prompt_tokens": 1833,
+      "generated_tokens": 23
+    },
+    "verification": {
+      "entail_score": 0.4732999801635742,
+      "conflict_score": 0.24452780187129974,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 179.83720000484027
+    },
+    "confidence_score": 0.35756497638844564,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_319_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "The Saturdays",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 413.63189998082817,
+      "retriever_ms": 22.289000000455417,
+      "generator_ms": 398.9154999871971,
+      "verifier_ms": 191.6530999878887
+    },
+    "tokens": {
+      "router_tokens": 87,
+      "context_tokens": 371,
+      "prompt_tokens": 449,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.6961748003959656,
+      "conflict_score": 0.07359157502651215,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 145.32679998956155
+    },
+    "confidence_score": 0.6449422003410588,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_318_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 281.4730999816675,
+      "retriever_ms": 41.50939999090042,
+      "generator_ms": 1437.3977999930503,
+      "verifier_ms": 355.46599999361206
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 796,
+      "prompt_tokens": 1302,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.0213774386793375,
+      "conflict_score": 0.1834595799446106,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 140.41930000530556
+    },
+    "confidence_score": 0.017455542758934572,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_305_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 602.954400004819,
+      "retriever_ms": 63.5346000053687,
+      "generator_ms": 2736.9986999983666,
+      "verifier_ms": 401.78119999472983
+    },
+    "tokens": {
+      "router_tokens": 84,
+      "context_tokens": 1168,
+      "prompt_tokens": 1695,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.06326104700565338,
+      "conflict_score": 0.4644816815853119,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 154.5068999985233
+    },
+    "confidence_score": 0.03387744951362004,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_273_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Not specified, distance not given",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 527.1106000145664,
+      "retriever_ms": 51.52240001189057,
+      "generator_ms": 2746.360099990852,
+      "verifier_ms": 447.37789998180233
+    },
+    "tokens": {
+      "router_tokens": 90,
+      "context_tokens": 1139,
+      "prompt_tokens": 1848,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.31824901700019836,
+      "conflict_score": 0.20227904617786407,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 195.62129999394529
+    },
+    "confidence_score": 0.2538739093943554,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_164_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 811.6861000162316,
+      "retriever_ms": 24.54559999750927,
+      "generator_ms": 999.3709999980638,
+      "verifier_ms": 121.46669998764992
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 285,
+      "prompt_tokens": 351,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.0011880665551871061,
+      "conflict_score": 0.47650009393692017,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 78.80419999128208
+    },
+    "confidence_score": 0.0006219527300371369,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_263_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Romeo in Romeo and Juliet",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 871.4672000060091,
+      "retriever_ms": 24.354999986826442,
+      "generator_ms": 948.8138000015169,
+      "verifier_ms": 228.52869998314418
+    },
+    "tokens": {
+      "router_tokens": 118,
+      "context_tokens": 528,
+      "prompt_tokens": 619,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.8060570359230042,
+      "conflict_score": 0.010226343758404255,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 179.88129999139346
+    },
+    "confidence_score": 0.7978140195847752,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_215_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Neyland Stadium in Knoxville",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 406.7332999984501,
+      "retriever_ms": 26.633499990566634,
+      "generator_ms": 888.6690999934217,
+      "verifier_ms": 216.54720000515226
+    },
+    "tokens": {
+      "router_tokens": 75,
+      "context_tokens": 661,
+      "prompt_tokens": 733,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.719923734664917,
+      "conflict_score": 0.024442726746201515,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 174.1397000005236
+    },
+    "confidence_score": 0.7023268355403975,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_193_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Murray Hill, New Jersey",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 295.32689999905415,
+      "retriever_ms": 31.800400000065565,
+      "generator_ms": 789.4840999942971,
+      "verifier_ms": 209.83680000063032
+    },
+    "tokens": {
+      "router_tokens": 91,
+      "context_tokens": 414,
+      "prompt_tokens": 495,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.7205122709274292,
+      "conflict_score": 0.004136318806558847,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 164.8709000000963
+    },
+    "confidence_score": 0.7175320024708356,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_236_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Cranberries in blanket bogs.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 909.4148999865865,
+      "retriever_ms": 32.52510000311304,
+      "generator_ms": 1011.019400000805,
+      "verifier_ms": 211.69610001379624
+    },
+    "tokens": {
+      "router_tokens": 107,
+      "context_tokens": 449,
+      "prompt_tokens": 534,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.6966046094894409,
+      "conflict_score": 0.010443948209285736,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 165.93400000419933
+    },
+    "confidence_score": 0.6893293070255835,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_175_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 317.2177000087686,
+      "retriever_ms": 66.57100000302307,
+      "generator_ms": 1837.3234999889974,
+      "verifier_ms": 422.53310000523925
+    },
+    "tokens": {
+      "router_tokens": 65,
+      "context_tokens": 987,
+      "prompt_tokens": 1539,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.11609707027673721,
+      "conflict_score": 0.06273679435253143,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 168.92909999296535
+    },
+    "confidence_score": 0.10881351225385416,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_290_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "13-3",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 581.2846999906469,
+      "retriever_ms": 23.48319999873638,
+      "generator_ms": 597.7809999894816,
+      "verifier_ms": 163.75109998625703
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 380,
+      "prompt_tokens": 457,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.6570047736167908,
+      "conflict_score": 0.011986548081040382,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 119.40759999561124
+    },
+    "confidence_score": 0.6491295543083601,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_214_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 508.1913000030909,
+      "retriever_ms": 70.62370001222007,
+      "generator_ms": 2989.701200000127,
+      "verifier_ms": 364.0470000100322
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 916,
+      "prompt_tokens": 1420,
+      "generated_tokens": 16
+    },
+    "verification": {
+      "entail_score": 0.08651924878358841,
+      "conflict_score": 0.7643898129463196,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 147.36420000554062
+    },
+    "confidence_score": 0.020384816389645177,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_204_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Johnny Galecki",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 494.22240001149476,
+      "retriever_ms": 50.155199991422705,
+      "generator_ms": 1938.7692999880528,
+      "verifier_ms": 407.6119000237668
+    },
+    "tokens": {
+      "router_tokens": 68,
+      "context_tokens": 1007,
+      "prompt_tokens": 1556,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.4383251965045929,
+      "conflict_score": 0.11262620240449905,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 166.23520001303405
+    },
+    "confidence_score": 0.3889582942040748,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_224_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Awake",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 911.0442000092007,
+      "retriever_ms": 57.21339999581687,
+      "generator_ms": 2240.9575000056066,
+      "verifier_ms": 407.2132999863243
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 862,
+      "prompt_tokens": 1397,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.7591448426246643,
+      "conflict_score": 0.02428380586206913,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 157.27500000502914
+    },
+    "confidence_score": 0.7407099166451759,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_259_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 591.5231999970274,
+      "retriever_ms": 25.144700004602782,
+      "generator_ms": 593.1815999938408,
+      "verifier_ms": 137.04420000431128
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 308,
+      "prompt_tokens": 376,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.19070416688919067,
+      "conflict_score": 0.6195206642150879,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 92.77529999963008
+    },
+    "confidence_score": 0.0725589947494143,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_210_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Rear Adm. J. Edward Snyder",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 875.9191999997711,
+      "retriever_ms": 31.11719999287743,
+      "generator_ms": 1169.4070999947144,
+      "verifier_ms": 203.22399999713525
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 452,
+      "prompt_tokens": 526,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9967119693756104,
+      "conflict_score": 0.0001249410561285913,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 159.5655999990413
+    },
+    "confidence_score": 0.9965874391295005,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_226_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 275.9756000014022,
+      "retriever_ms": 29.650999989826232,
+      "generator_ms": 452.4112000071909,
+      "verifier_ms": 119.5480000023963
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 187,
+      "prompt_tokens": 257,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.001861453172750771,
+      "conflict_score": 0.09759537130594254,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 73.03880000836216
+    },
+    "confidence_score": 0.0016797839591875348,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_254_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "FedMart had 45 stores in US",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 381.90860000031535,
+      "retriever_ms": 24.428899996564724,
+      "generator_ms": 1169.3112000066321,
+      "verifier_ms": 209.7598999971524
+    },
+    "tokens": {
+      "router_tokens": 95,
+      "context_tokens": 518,
+      "prompt_tokens": 602,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.7215949892997742,
+      "conflict_score": 0.002908949740231037,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 163.69219998887274
+    },
+    "confidence_score": 0.7194959057430985,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_301_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "18-25",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 929.7312999988208,
+      "retriever_ms": 46.061000000918284,
+      "generator_ms": 2731.158900001901,
+      "verifier_ms": 386.6589999815915
+    },
+    "tokens": {
+      "router_tokens": 84,
+      "context_tokens": 982,
+      "prompt_tokens": 1507,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.43874043226242065,
+      "conflict_score": 0.5336332321166992,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 151.78939999896102
+    },
+    "confidence_score": 0.20461395733394738,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_225_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 400.5265000014333,
+      "retriever_ms": 65.65889998455532,
+      "generator_ms": 2166.689299978316,
+      "verifier_ms": 434.6514000062598
+    },
+    "tokens": {
+      "router_tokens": 110,
+      "context_tokens": 1086,
+      "prompt_tokens": 1757,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.14553551375865936,
+      "conflict_score": 0.30949342250823975,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 182.04519999562763
+    },
+    "confidence_score": 0.10049322950899686,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_177_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "8th to 16th centuries",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 594.8075000051176,
+      "retriever_ms": 32.56680000049528,
+      "generator_ms": 1078.0286000081105,
+      "verifier_ms": 226.89239999454003
+    },
+    "tokens": {
+      "router_tokens": 95,
+      "context_tokens": 548,
+      "prompt_tokens": 629,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.8010704517364502,
+      "conflict_score": 0.0029060891829431057,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 179.55489999440033
+    },
+    "confidence_score": 0.7987424695618836,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_245_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Ravinder Ravi",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 593.6377999896649,
+      "retriever_ms": 51.16680001083296,
+      "generator_ms": 2374.3813000037335,
+      "verifier_ms": 468.8705000153277
+    },
+    "tokens": {
+      "router_tokens": 88,
+      "context_tokens": 1171,
+      "prompt_tokens": 1787,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.1635490208864212,
+      "conflict_score": 0.49741142988204956,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 189.0111000102479
+    },
+    "confidence_score": 0.08219786855149724,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_230_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Freemasons' Hall",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 892.9380000190577,
+      "retriever_ms": 29.067599985864945,
+      "generator_ms": 747.3975000029895,
+      "verifier_ms": 206.90760000434238
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 493,
+      "prompt_tokens": 567,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.6833747029304504,
+      "conflict_score": 0.17731399834156036,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 160.76579999935348
+    },
+    "confidence_score": 0.5622028019883762,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_293_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 898.0047999939416,
+      "retriever_ms": 51.439599992590956,
+      "generator_ms": 3794.217899994692,
+      "verifier_ms": 357.17790001945104
+    },
+    "tokens": {
+      "router_tokens": 123,
+      "context_tokens": 747,
+      "prompt_tokens": 1292,
+      "generated_tokens": 16
+    },
+    "verification": {
+      "entail_score": 0.017656536772847176,
+      "conflict_score": 0.6795947551727295,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 138.70219999807887
+    },
+    "confidence_score": 0.005657246987505804,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_186_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Mark Neveldine and Brian Taylor",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 773.4653000079561,
+      "retriever_ms": 36.12309999880381,
+      "generator_ms": 976.0925000009593,
+      "verifier_ms": 213.7285999924643
+    },
+    "tokens": {
+      "router_tokens": 108,
+      "context_tokens": 507,
+      "prompt_tokens": 597,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9878052473068237,
+      "conflict_score": 0.000530565797816962,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 167.96560000511818
+    },
+    "confidence_score": 0.9872811516276986,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_240_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 570.1479999988806,
+      "retriever_ms": 32.981399999698624,
+      "generator_ms": 1464.793599996483,
+      "verifier_ms": 145.2900000149384
+    },
+    "tokens": {
+      "router_tokens": 101,
+      "context_tokens": 388,
+      "prompt_tokens": 474,
+      "generated_tokens": 13
+    },
+    "verification": {
+      "entail_score": 0.013893961906433105,
+      "conflict_score": 0.3987712860107422,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 97.42250000999775
+    },
+    "confidence_score": 0.008353448849220513,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_267_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 884.2392999940785,
+      "retriever_ms": 49.88359998969827,
+      "generator_ms": 3366.6018999938387,
+      "verifier_ms": 477.5936000078218
+    },
+    "tokens": {
+      "router_tokens": 84,
+      "context_tokens": 1476,
+      "prompt_tokens": 2186,
+      "generated_tokens": 16
+    },
+    "verification": {
+      "entail_score": 0.2572152614593506,
+      "conflict_score": 0.2658665180206299,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 195.51450001017656
+    },
+    "confidence_score": 0.18883033551338713,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_174_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 395.3491999855032,
+      "retriever_ms": 64.79380000382662,
+      "generator_ms": 2895.056299981661,
+      "verifier_ms": 425.78790000698064
+    },
+    "tokens": {
+      "router_tokens": 104,
+      "context_tokens": 978,
+      "prompt_tokens": 1599,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.1768210530281067,
+      "conflict_score": 0.4079218804836273,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 172.80240000400227
+    },
+    "confidence_score": 0.10469187656778622,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_282_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "February 1940",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 802.9814999899827,
+      "retriever_ms": 50.161000006482936,
+      "generator_ms": 3206.9069999997737,
+      "verifier_ms": 489.63880000519566
+    },
+    "tokens": {
+      "router_tokens": 99,
+      "context_tokens": 1422,
+      "prompt_tokens": 2188,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.2542409896850586,
+      "conflict_score": 0.048304080963134766,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 201.25139999436215
+    },
+    "confidence_score": 0.241960112335164,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_307_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 552.759900005185,
+      "retriever_ms": 26.001000005635433,
+      "generator_ms": 807.6177000039024,
+      "verifier_ms": 110.5907000019215
+    },
+    "tokens": {
+      "router_tokens": 109,
+      "context_tokens": 209,
+      "prompt_tokens": 300,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.010396914556622505,
+      "conflict_score": 0.01642066054046154,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 68.34440000238828
+    },
+    "confidence_score": 0.010226190352020024,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_304_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "No, only The Progressive Populist is tabloid-style.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 269.44950001779944,
+      "retriever_ms": 47.79699999198783,
+      "generator_ms": 3917.1901999943657,
+      "verifier_ms": 429.9154000036651
+    },
+    "tokens": {
+      "router_tokens": 76,
+      "context_tokens": 1172,
+      "prompt_tokens": 1765,
+      "generated_tokens": 25
+    },
+    "verification": {
+      "entail_score": 0.1690162718296051,
+      "conflict_score": 0.2496374398469925,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 171.63139999320265
+    },
+    "confidence_score": 0.12682348243757913,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_197_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 918.9653999928851,
+      "retriever_ms": 53.23099999804981,
+      "generator_ms": 1380.5326000001514,
+      "verifier_ms": 356.537900006515
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 752,
+      "prompt_tokens": 1213,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.00423198938369751,
+      "conflict_score": 0.7650474309921265,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 148.2708000112325
+    },
+    "confidence_score": 0.0009943167777137774,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_221_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Oh, No! Not THEM!",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 365.21190000348724,
+      "retriever_ms": 53.09760000091046,
+      "generator_ms": 2975.1431999902707,
+      "verifier_ms": 410.164100016118
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 937,
+      "prompt_tokens": 1523,
+      "generated_tokens": 16
+    },
+    "verification": {
+      "entail_score": 0.68739914894104,
+      "conflict_score": 0.017530981451272964,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 170.1729000051273
+    },
+    "confidence_score": 0.6753483672113338,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_253_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 620.729800008121,
+      "retriever_ms": 53.20429999846965,
+      "generator_ms": 2763.0867999978364,
+      "verifier_ms": 453.1210000131978
+    },
+    "tokens": {
+      "router_tokens": 75,
+      "context_tokens": 942,
+      "prompt_tokens": 1465,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.06047719344496727,
+      "conflict_score": 0.29753389954566956,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 169.7857999970438
+    },
+    "confidence_score": 0.04248317824570835,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_188_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 270.660099980887,
+      "retriever_ms": 39.70350000599865,
+      "generator_ms": 688.1330999894999,
+      "verifier_ms": 133.09940001636278
+    },
+    "tokens": {
+      "router_tokens": 76,
+      "context_tokens": 276,
+      "prompt_tokens": 349,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.1036045104265213,
+      "conflict_score": 0.15477123856544495,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 85.74950000911485
+    },
+    "confidence_score": 0.08756951202684204,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_264_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 545.9627000091132,
+      "retriever_ms": 100.5046000063885,
+      "generator_ms": 3485.358800011454,
+      "verifier_ms": 435.80380000639707
+    },
+    "tokens": {
+      "router_tokens": 100,
+      "context_tokens": 990,
+      "prompt_tokens": 1597,
+      "generated_tokens": 16
+    },
+    "verification": {
+      "entail_score": 0.003099265741184354,
+      "conflict_score": 0.9756641387939453,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 164.9253000068711
+    },
+    "confidence_score": 7.542330091814264e-05,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_235_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 500.58359999093227,
+      "retriever_ms": 84.74000000569504,
+      "generator_ms": 2477.1647000015946,
+      "verifier_ms": 436.4860000059707
+    },
+    "tokens": {
+      "router_tokens": 87,
+      "context_tokens": 1122,
+      "prompt_tokens": 1796,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.17419959604740143,
+      "conflict_score": 0.583297848701477,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 174.28120000113267
+    },
+    "confidence_score": 0.07258934642828585,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_212_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "712 Fifth Avenue",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 636.860800004797,
+      "retriever_ms": 0.0,
+      "generator_ms": 619.7680000041146,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 0,
+      "prompt_tokens": 66,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.9559703059494495,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_298_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 289.1323000076227,
+      "retriever_ms": 61.30499999562744,
+      "generator_ms": 4439.151200000197,
+      "verifier_ms": 456.1490999767557
+    },
+    "tokens": {
+      "router_tokens": 118,
+      "context_tokens": 1357,
+      "prompt_tokens": 2101,
+      "generated_tokens": 30
+    },
+    "verification": {
+      "entail_score": 0.11286859959363937,
+      "conflict_score": 0.7641941905021667,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 187.23619999946095
+    },
+    "confidence_score": 0.026615071494064946,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_165_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "3/4th of FDA spent on drug safety.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 802.253899993957,
+      "retriever_ms": 82.80069999455009,
+      "generator_ms": 4145.766200017533,
+      "verifier_ms": 441.3213000225369
+    },
+    "tokens": {
+      "router_tokens": 130,
+      "context_tokens": 1260,
+      "prompt_tokens": 1967,
+      "generated_tokens": 23
+    },
+    "verification": {
+      "entail_score": 0.33608293533325195,
+      "conflict_score": 0.007182552479207516,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 178.31809999188408
+    },
+    "confidence_score": 0.33366900201285477,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_257_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "British Royal Family",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 481.8993000080809,
+      "retriever_ms": 81.44579999498092,
+      "generator_ms": 2054.4714000134263,
+      "verifier_ms": 477.5113999930909
+    },
+    "tokens": {
+      "router_tokens": 115,
+      "context_tokens": 1034,
+      "prompt_tokens": 1709,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.37587258219718933,
+      "conflict_score": 0.03739859163761139,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 191.5718999953242
+    },
+    "confidence_score": 0.3618154769878221,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_311_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Shonen Jump",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 469.40910001285374,
+      "retriever_ms": 0.0,
+      "generator_ms": 443.98549999459647,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.9555294960737228,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_202_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 896.8125999963377,
+      "retriever_ms": 58.03830000513699,
+      "generator_ms": 2562.19759999658,
+      "verifier_ms": 347.81129997281823
+    },
+    "tokens": {
+      "router_tokens": 86,
+      "context_tokens": 857,
+      "prompt_tokens": 1335,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.07761724293231964,
+      "conflict_score": 0.32368412613868713,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 133.7667999905534
+    },
+    "confidence_score": 0.05249377348047757,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_322_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 566.644799997448,
+      "retriever_ms": 87.0679000072414,
+      "generator_ms": 3021.160399992368,
+      "verifier_ms": 423.87779999990016
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 914,
+      "prompt_tokens": 1459,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.34797167778015137,
+      "conflict_score": 0.3507460057735443,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 163.18719999981113
+    },
+    "confidence_score": 0.2259220016764445,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_295_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 457.01610001560766,
+      "retriever_ms": 68.25470000330824,
+      "generator_ms": 4178.847099989071,
+      "verifier_ms": 456.7296000022907
+    },
+    "tokens": {
+      "router_tokens": 92,
+      "context_tokens": 1314,
+      "prompt_tokens": 2020,
+      "generated_tokens": 26
+    },
+    "verification": {
+      "entail_score": 0.11548294872045517,
+      "conflict_score": 0.7298746705055237,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 189.51250000100117
+    },
+    "confidence_score": 0.031194869574106665,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_262_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 452.3662000137847,
+      "retriever_ms": 76.41540000622626,
+      "generator_ms": 3856.0085999924922,
+      "verifier_ms": 387.3127999686403
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 1046,
+      "prompt_tokens": 1464,
+      "generated_tokens": 18
+    },
+    "verification": {
+      "entail_score": 0.050759896636009216,
+      "conflict_score": 0.06517699360847473,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 144.3297999940114
+    },
+    "confidence_score": 0.047451519177397206,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_280_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "James Franco starred in Flyboys.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 420.530500006862,
+      "retriever_ms": 75.63199999276549,
+      "generator_ms": 4132.862899990869,
+      "verifier_ms": 465.4768000036711
+    },
+    "tokens": {
+      "router_tokens": 80,
+      "context_tokens": 1412,
+      "prompt_tokens": 2190,
+      "generated_tokens": 16
+    },
+    "verification": {
+      "entail_score": 0.4342574179172516,
+      "conflict_score": 0.2286142110824585,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 185.73450000258163
+    },
+    "confidence_score": 0.33498000091339364,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_308_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Leonberger",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 401.3896999822464,
+      "retriever_ms": 59.90860000019893,
+      "generator_ms": 2166.081299990765,
+      "verifier_ms": 454.46050001191907
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 1036,
+      "prompt_tokens": 1641,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.43712541460990906,
+      "conflict_score": 0.39030906558036804,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 193.65130001096986
+    },
+    "confidence_score": 0.2665114024920845,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_250_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 443.239000000176,
+      "retriever_ms": 45.72489998827223,
+      "generator_ms": 3195.1104999898234,
+      "verifier_ms": 476.3575999822933
+    },
+    "tokens": {
+      "router_tokens": 95,
+      "context_tokens": 1226,
+      "prompt_tokens": 1933,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.008253379724919796,
+      "conflict_score": 0.9446902871131897,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 188.12709998746868
+    },
+    "confidence_score": 0.0004564920629311353,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_192_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Ibn Khaldun was of North African Arab heritage.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 918.4621999884257,
+      "retriever_ms": 55.115700015448965,
+      "generator_ms": 3922.468500008108,
+      "verifier_ms": 461.80180000374094
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 1018,
+      "prompt_tokens": 1652,
+      "generated_tokens": 23
+    },
+    "verification": {
+      "entail_score": 0.9942148327827454,
+      "conflict_score": 0.00015510209777858108,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 193.71949999185745
+    },
+    "confidence_score": 0.9940606279765382,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_278_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 903.2032999966759,
+      "retriever_ms": 67.4050000088755,
+      "generator_ms": 3302.4761999986367,
+      "verifier_ms": 366.48759999661706
+    },
+    "tokens": {
+      "router_tokens": 99,
+      "context_tokens": 710,
+      "prompt_tokens": 1187,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.18120497465133667,
+      "conflict_score": 0.0852094367146492,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 152.46120000665542
+    },
+    "confidence_score": 0.16576460083140399,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_182_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "George Harrison",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 502.88100000761915,
+      "retriever_ms": 29.88519999780692,
+      "generator_ms": 489.7456000035163,
+      "verifier_ms": 237.99360000703018
+    },
+    "tokens": {
+      "router_tokens": 86,
+      "context_tokens": 559,
+      "prompt_tokens": 637,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.9908535480499268,
+      "conflict_score": 0.0007683248841203749,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 182.36210000759456
+    },
+    "confidence_score": 0.990092250612441,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_284_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "I'd Come for You is by Nickelback from Edmonton.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 573.7241000024369,
+      "retriever_ms": 60.585599989281036,
+      "generator_ms": 4515.764299998409,
+      "verifier_ms": 439.27519998396747
+    },
+    "tokens": {
+      "router_tokens": 79,
+      "context_tokens": 1044,
+      "prompt_tokens": 1594,
+      "generated_tokens": 25
+    },
+    "verification": {
+      "entail_score": 0.650719404220581,
+      "conflict_score": 0.28827953338623047,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 176.5187999990303
+    },
+    "confidence_score": 0.46313031800650606,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_170_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 1175.9056000009878,
+      "retriever_ms": 59.21170000510756,
+      "generator_ms": 2639.822400000412,
+      "verifier_ms": 416.7732000059914
+    },
+    "tokens": {
+      "router_tokens": 90,
+      "context_tokens": 896,
+      "prompt_tokens": 1449,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.11915664374828339,
+      "conflict_score": 0.8115094304084778,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 165.29889999947045
+    },
+    "confidence_score": 0.02245990365072803,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_244_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Sarod (Udakavadya)",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 421.3949999975739,
+      "retriever_ms": 22.143900001537986,
+      "generator_ms": 1419.8691999918083,
+      "verifier_ms": 226.50109998357948
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 523,
+      "prompt_tokens": 592,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.6155473589897156,
+      "conflict_score": 0.029936378821730614,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 172.40309999033343
+    },
+    "confidence_score": 0.5971201000682836,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_195_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Wendell Berry",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 665.2209000021685,
+      "retriever_ms": 54.87370000628289,
+      "generator_ms": 3097.3301000049105,
+      "verifier_ms": 430.6492000032449
+    },
+    "tokens": {
+      "router_tokens": 79,
+      "context_tokens": 1334,
+      "prompt_tokens": 2036,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.3042280077934265,
+      "conflict_score": 0.03305903822183609,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 179.57649999880232
+    },
+    "confidence_score": 0.2941705224556306,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_291_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "8,211",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 692.6284999790369,
+      "retriever_ms": 24.473500001477078,
+      "generator_ms": 760.503500001505,
+      "verifier_ms": 230.25000000779983
+    },
+    "tokens": {
+      "router_tokens": 100,
+      "context_tokens": 653,
+      "prompt_tokens": 738,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.753223180770874,
+      "conflict_score": 0.12471382319927216,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 182.17700000968762
+    },
+    "confidence_score": 0.6592858381746218,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_287_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 474.5211000117706,
+      "retriever_ms": 24.296400006278418,
+      "generator_ms": 787.2862999938661,
+      "verifier_ms": 216.03170000889804
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 642,
+      "prompt_tokens": 717,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.06478270143270493,
+      "conflict_score": 0.08436889946460724,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 168.99370000464842
+    },
+    "confidence_score": 0.059317056208483376,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_208_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Semyon Aranovich Gershgorin",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 1021.8941000057384,
+      "retriever_ms": 0.0,
+      "generator_ms": 1467.8335000062361,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 0,
+      "prompt_tokens": 75,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.9930949113331735,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_181_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Gorman High School in Summerlin",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 607.9176000057487,
+      "retriever_ms": 28.395500004990026,
+      "generator_ms": 1000.4810999962501,
+      "verifier_ms": 222.76720000081696
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 485,
+      "prompt_tokens": 560,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9088817834854126,
+      "conflict_score": 0.006939397659152746,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 168.31910000473727
+    },
+    "confidence_score": 0.9025746913646473,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_271_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 277.4726999923587,
+      "retriever_ms": 65.47579998732544,
+      "generator_ms": 4341.944100000546,
+      "verifier_ms": 500.49039999430533
+    },
+    "tokens": {
+      "router_tokens": 75,
+      "context_tokens": 1236,
+      "prompt_tokens": 1775,
+      "generated_tokens": 26
+    },
+    "verification": {
+      "entail_score": 0.06592930853366852,
+      "conflict_score": 0.2669064998626709,
+      "pk_ck_conflict": 0.07389872521162033,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 197.37259999965318
+    },
+    "confidence_score": 0.048332347554580934,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_243_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Salisbury Woodland Gardens; designed & built under Thomas Mawson's eye",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 714.6146999875782,
+      "retriever_ms": 61.57920001714956,
+      "generator_ms": 5340.067599987378,
+      "verifier_ms": 452.8546999936225
+    },
+    "tokens": {
+      "router_tokens": 87,
+      "context_tokens": 1084,
+      "prompt_tokens": 1675,
+      "generated_tokens": 37
+    },
+    "verification": {
+      "entail_score": 0.41468220949172974,
+      "conflict_score": 0.19940437376499176,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 174.37819999759085
+    },
+    "confidence_score": 0.33199276319654825,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_279_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 503.7894000124652,
+      "retriever_ms": 64.58140000177082,
+      "generator_ms": 4236.793100004434,
+      "verifier_ms": 464.95529999083374
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 1391,
+      "prompt_tokens": 2052,
+      "generated_tokens": 31
+    },
+    "verification": {
+      "entail_score": 0.014284295961260796,
+      "conflict_score": 0.9806000590324402,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 196.01780000084545
+    },
+    "confidence_score": 0.0002771144984116125,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_317_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 508.25260000419803,
+      "retriever_ms": 70.89400000404567,
+      "generator_ms": 1840.8838999894215,
+      "verifier_ms": 438.45520001195837
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 1229,
+      "prompt_tokens": 1912,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.02485102042555809,
+      "conflict_score": 0.585273027420044,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 182.48050000693183
+    },
+    "confidence_score": 0.010306388466614358,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_275_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 272.86219999950845,
+      "retriever_ms": 43.677900001057424,
+      "generator_ms": 1946.5459999773884,
+      "verifier_ms": 421.1757999873953
+    },
+    "tokens": {
+      "router_tokens": 88,
+      "context_tokens": 988,
+      "prompt_tokens": 1561,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.05261316895484924,
+      "conflict_score": 0.020244603976607323,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 169.85909998766147
+    },
+    "confidence_score": 0.05154803618540399,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_288_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "In Time (2011)",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 596.3309000071604,
+      "retriever_ms": 21.22929999313783,
+      "generator_ms": 1062.2460000013234,
+      "verifier_ms": 122.9548999981489
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 316,
+      "prompt_tokens": 390,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.32718533277511597,
+      "conflict_score": 0.10416699945926666,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 77.91399999405257
+    },
+    "confidence_score": 0.2931034183928505,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_261_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Patrick Kennedy for Irish folktales from Leinster.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 404.1385000018636,
+      "retriever_ms": 60.701199996401556,
+      "generator_ms": 3892.1669000119437,
+      "verifier_ms": 401.87210000294726
+    },
+    "tokens": {
+      "router_tokens": 88,
+      "context_tokens": 871,
+      "prompt_tokens": 1403,
+      "generated_tokens": 22
+    },
+    "verification": {
+      "entail_score": 0.7230015993118286,
+      "conflict_score": 0.008804019540548325,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 166.3680000056047
+    },
+    "confidence_score": 0.7166362791036396,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_274_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 481.01770000357646,
+      "retriever_ms": 79.94300000427756,
+      "generator_ms": 2549.720499999239,
+      "verifier_ms": 460.68299999751616
+    },
+    "tokens": {
+      "router_tokens": 118,
+      "context_tokens": 1126,
+      "prompt_tokens": 1847,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.06488648802042007,
+      "conflict_score": 0.23273293673992157,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 182.78049999207724
+    },
+    "confidence_score": 0.04978526510868797,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_272_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Tron: Evolution",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 888.0033000023104,
+      "retriever_ms": 46.71849998703692,
+      "generator_ms": 2974.1745999926934,
+      "verifier_ms": 396.8169999861857
+    },
+    "tokens": {
+      "router_tokens": 99,
+      "context_tokens": 804,
+      "prompt_tokens": 1349,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.1716178059577942,
+      "conflict_score": 0.5317265391349792,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 156.29709999484476
+    },
+    "confidence_score": 0.08036406394191786,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_260_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 899.7505999868736,
+      "retriever_ms": 44.13949999434408,
+      "generator_ms": 2970.0765000015963,
+      "verifier_ms": 421.17449999204837
+    },
+    "tokens": {
+      "router_tokens": 96,
+      "context_tokens": 1125,
+      "prompt_tokens": 1706,
+      "generated_tokens": 17
+    },
+    "verification": {
+      "entail_score": 0.18550212681293488,
+      "conflict_score": 0.35154882073402405,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 167.4782000045525
+    },
+    "confidence_score": 0.12028907288819424,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_190_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Oregon Ducks",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 501.4375000173459,
+      "retriever_ms": 52.063700000871904,
+      "generator_ms": 1500.081999998656,
+      "verifier_ms": 417.7434000011999
+    },
+    "tokens": {
+      "router_tokens": 80,
+      "context_tokens": 1186,
+      "prompt_tokens": 1725,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.16236093640327454,
+      "conflict_score": 0.11864087730646133,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 165.1947999926051
+    },
+    "confidence_score": 0.14309829246809147,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_246_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 490.83369999425486,
+      "retriever_ms": 83.28139998775441,
+      "generator_ms": 2681.471399992006,
+      "verifier_ms": 446.4919000165537
+    },
+    "tokens": {
+      "router_tokens": 97,
+      "context_tokens": 1268,
+      "prompt_tokens": 2017,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.007824473083019257,
+      "conflict_score": 0.8429805040359497,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 190.1642000011634
+    },
+    "confidence_score": 0.0012285948196799623,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_281_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "DI Humphrey Goodman",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 761.6215000016382,
+      "retriever_ms": 25.644699999247678,
+      "generator_ms": 734.1957999888109,
+      "verifier_ms": 220.94769999966957
+    },
+    "tokens": {
+      "router_tokens": 91,
+      "context_tokens": 503,
+      "prompt_tokens": 582,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.8563098907470703,
+      "conflict_score": 0.023961789906024933,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 176.43710000265855
+    },
+    "confidence_score": 0.8357911730505379,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_312_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "1 Wall Street Court",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 989.3059000023641,
+      "retriever_ms": 21.065900000394322,
+      "generator_ms": 621.6630000126315,
+      "verifier_ms": 214.12380000401754
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 500,
+      "prompt_tokens": 568,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.7892442345619202,
+      "conflict_score": 0.04580513387918472,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 170.3170999971917
+    },
+    "confidence_score": 0.7530927967344367,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_252_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 584.0654000057839,
+      "retriever_ms": 44.02989998925477,
+      "generator_ms": 3907.4046000023372,
+      "verifier_ms": 463.88899999146815
+    },
+    "tokens": {
+      "router_tokens": 91,
+      "context_tokens": 1050,
+      "prompt_tokens": 1649,
+      "generated_tokens": 27
+    },
+    "verification": {
+      "entail_score": 0.0626223087310791,
+      "conflict_score": 0.12210071831941605,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 186.7645000020275
+    },
+    "confidence_score": 0.054976079852194104,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_185_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Third season introduced, main antagonist in fourth",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 772.3011000052793,
+      "retriever_ms": 46.774300004472025,
+      "generator_ms": 1130.5779999966035,
+      "verifier_ms": 245.7527999940794
+    },
+    "tokens": {
+      "router_tokens": 151,
+      "context_tokens": 717,
+      "prompt_tokens": 829,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9652659296989441,
+      "conflict_score": 0.0012196641182526946,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 194.55819998984225
+    },
+    "confidence_score": 0.9640886294799185,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_234_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Worcester is the Heart of the Commonwealth.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 440.699400001904,
+      "retriever_ms": 27.090000003227033,
+      "generator_ms": 1162.1752999926684,
+      "verifier_ms": 137.649500000407
+    },
+    "tokens": {
+      "router_tokens": 76,
+      "context_tokens": 330,
+      "prompt_tokens": 402,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9727646708488464,
+      "conflict_score": 0.006977161392569542,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 89.28390000073705
+    },
+    "confidence_score": 0.9659775347433442,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_207_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Charles Hastings Judd",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 846.349100000225,
+      "retriever_ms": 27.796100010164082,
+      "generator_ms": 662.0879000111017,
+      "verifier_ms": 214.26149999024346
+    },
+    "tokens": {
+      "router_tokens": 80,
+      "context_tokens": 665,
+      "prompt_tokens": 738,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9778159856796265,
+      "conflict_score": 0.0027626235969364643,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 168.01680000207853
+    },
+    "confidence_score": 0.9751146481641262,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_241_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Paige O'Hara sang \"Something There.\"",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 647.2413000155939,
+      "retriever_ms": 55.158100003609434,
+      "generator_ms": 3686.9787000032375,
+      "verifier_ms": 454.3291000009049
+    },
+    "tokens": {
+      "router_tokens": 88,
+      "context_tokens": 1120,
+      "prompt_tokens": 1776,
+      "generated_tokens": 22
+    },
+    "verification": {
+      "entail_score": 0.22113369405269623,
+      "conflict_score": 0.29974162578582764,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 189.46110000251792
+    },
+    "confidence_score": 0.15485072108131526,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_242_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "George Herman \"Babe\" Ruth Jr.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 602.4216999940109,
+      "retriever_ms": 21.957700009807013,
+      "generator_ms": 1153.806899994379,
+      "verifier_ms": 227.8574999945704
+    },
+    "tokens": {
+      "router_tokens": 96,
+      "context_tokens": 643,
+      "prompt_tokens": 727,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.6550306677818298,
+      "conflict_score": 0.12464907020330429,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 184.13320000399835
+    },
+    "confidence_score": 0.5733817040881752,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_268_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 652.7892000012798,
+      "retriever_ms": 46.058699997956865,
+      "generator_ms": 2521.660600003088,
+      "verifier_ms": 369.2128000111552
+    },
+    "tokens": {
+      "router_tokens": 100,
+      "context_tokens": 892,
+      "prompt_tokens": 1510,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.0037503140047192574,
+      "conflict_score": 0.6519988179206848,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 148.4714999969583
+    },
+    "confidence_score": 0.001305113706810912,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_198_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "8 million USD",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 933.9691000059247,
+      "retriever_ms": 25.84010000282433,
+      "generator_ms": 617.0786999864504,
+      "verifier_ms": 239.8389000154566
+    },
+    "tokens": {
+      "router_tokens": 90,
+      "context_tokens": 709,
+      "prompt_tokens": 788,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.835025429725647,
+      "conflict_score": 0.01103740930557251,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 196.0805000126129
+    },
+    "confidence_score": 0.8258089122772034,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_320_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 405.0052999955369,
+      "retriever_ms": 46.250399987911806,
+      "generator_ms": 4065.057700019679,
+      "verifier_ms": 435.41319998621475
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 1111,
+      "prompt_tokens": 1740,
+      "generated_tokens": 26
+    },
+    "verification": {
+      "entail_score": 0.21786822378635406,
+      "conflict_score": 0.7405559420585632,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 172.42099999566562
+    },
+    "confidence_score": 0.056524616075624756,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_171_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Brooklyn, New York",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 284.5386000117287,
+      "retriever_ms": 31.177900003967807,
+      "generator_ms": 672.0130000030622,
+      "verifier_ms": 164.0033999865409
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 259,
+      "prompt_tokens": 337,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.9742587804794312,
+      "conflict_score": 0.002626524306833744,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 117.70659999456257
+    },
+    "confidence_score": 0.9716998661113557,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_289_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "\"Poleconomy\"",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 846.8920000013895,
+      "retriever_ms": 0.0,
+      "generator_ms": 562.9843000060646,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 0,
+      "prompt_tokens": 73,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.8798085525631905,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_176_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Drawings and prints",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 389.7886000049766,
+      "retriever_ms": 29.161300000851043,
+      "generator_ms": 615.1949999912176,
+      "verifier_ms": 201.17120000941213
+    },
+    "tokens": {
+      "router_tokens": 99,
+      "context_tokens": 448,
+      "prompt_tokens": 534,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.7351855635643005,
+      "conflict_score": 0.1344112604856491,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 154.12510000169277
+    },
+    "confidence_score": 0.6363683452747706,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_229_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Marsilea has more species",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 549.8990000050981,
+      "retriever_ms": 0.0,
+      "generator_ms": 856.4072000008309,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 63,
+      "context_tokens": 0,
+      "prompt_tokens": 69,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.8800462558865547,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_219_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 260.11190000281204,
+      "retriever_ms": 33.42069999780506,
+      "generator_ms": 719.6815000061179,
+      "verifier_ms": 169.18270000314806
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 428,
+      "prompt_tokens": 507,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.012415098026394844,
+      "conflict_score": 0.8216348886489868,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 130.58460000320338
+    },
+    "confidence_score": 0.0022144203419116604,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_255_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 662.9677000019001,
+      "retriever_ms": 43.55510001187213,
+      "generator_ms": 1741.7131000111112,
+      "verifier_ms": 385.45349999913014
+    },
+    "tokens": {
+      "router_tokens": 93,
+      "context_tokens": 874,
+      "prompt_tokens": 1438,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.07804560661315918,
+      "conflict_score": 0.020664885640144348,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 152.35350000148173
+    },
+    "confidence_score": 0.07643280307778255,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_166_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Dinosaur",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 831.4314000017475,
+      "retriever_ms": 0.0,
+      "generator_ms": 329.2172999936156,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.8808413371443748,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_265_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Methyltestosterone (and others)",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 871.9019000127446,
+      "retriever_ms": 21.12269999634009,
+      "generator_ms": 969.1795999970054,
+      "verifier_ms": 142.0092000043951
+    },
+    "tokens": {
+      "router_tokens": 76,
+      "context_tokens": 281,
+      "prompt_tokens": 351,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.25870460271835327,
+      "conflict_score": 0.13091319799423218,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 94.98270000040065
+    },
+    "confidence_score": 0.2248367558406663,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_194_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Severe acute respiratory syndrome (SARS)",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 871.1198999953922,
+      "retriever_ms": 31.22240000811871,
+      "generator_ms": 1225.3681000001961,
+      "verifier_ms": 264.8306000046432
+    },
+    "tokens": {
+      "router_tokens": 97,
+      "context_tokens": 568,
+      "prompt_tokens": 648,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.7905007600784302,
+      "conflict_score": 0.05158208683133125,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 223.07089999958407
+    },
+    "confidence_score": 0.7497250812318312,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_238_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Logan International Airport",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 479.3896000046516,
+      "retriever_ms": 33.51809999730904,
+      "generator_ms": 681.7635999905178,
+      "verifier_ms": 231.4028000109829
+    },
+    "tokens": {
+      "router_tokens": 100,
+      "context_tokens": 510,
+      "prompt_tokens": 595,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.8734514117240906,
+      "conflict_score": 0.0023639716673642397,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 184.58290000853594
+    },
+    "confidence_score": 0.8713865973339555,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_205_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 576.7914000025485,
+      "retriever_ms": 55.566999988514,
+      "generator_ms": 4875.9571999980835,
+      "verifier_ms": 444.51780001691077
+    },
+    "tokens": {
+      "router_tokens": 79,
+      "context_tokens": 1206,
+      "prompt_tokens": 1855,
+      "generated_tokens": 34
+    },
+    "verification": {
+      "entail_score": 0.0040784431621432304,
+      "conflict_score": 0.9653708338737488,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 180.94970000674948
+    },
+    "confidence_score": 0.00014123308579833127,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_297_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Treaty of Gandamak ended war",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 903.1961999862688,
+      "retriever_ms": 27.07640000153333,
+      "generator_ms": 1094.7946999949636,
+      "verifier_ms": 124.57310000900179
+    },
+    "tokens": {
+      "router_tokens": 106,
+      "context_tokens": 202,
+      "prompt_tokens": 291,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9565321207046509,
+      "conflict_score": 0.0030803189147263765,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 76.41950000834186
+    },
+    "confidence_score": 0.953585696720701,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_206_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 869.232800003374,
+      "retriever_ms": 55.3654999966966,
+      "generator_ms": 3281.394100005855,
+      "verifier_ms": 403.85190000233706
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 964,
+      "prompt_tokens": 1407,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.04649613797664642,
+      "conflict_score": 0.082163006067276,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 175.85379999945872
+    },
+    "confidence_score": 0.04267587550996632,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_173_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Pasek and Paul",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 902.5802000105614,
+      "retriever_ms": 31.108600000152364,
+      "generator_ms": 720.6318999960786,
+      "verifier_ms": 208.95739999832585
+    },
+    "tokens": {
+      "router_tokens": 98,
+      "context_tokens": 434,
+      "prompt_tokens": 515,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.9922230839729309,
+      "conflict_score": 0.0015817657113075256,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 167.62649999873247
+    },
+    "confidence_score": 0.9906536195207347,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_209_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Gal Gadot in Justice League",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 485.73620000388473,
+      "retriever_ms": 33.460000006016344,
+      "generator_ms": 900.6569999910425,
+      "verifier_ms": 248.75249998876825
+    },
+    "tokens": {
+      "router_tokens": 96,
+      "context_tokens": 630,
+      "prompt_tokens": 712,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.824548065662384,
+      "conflict_score": 0.0038785464130342007,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 199.55839999602176
+    },
+    "confidence_score": 0.8213500177199349,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_310_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "2007",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 874.2708999925526,
+      "retriever_ms": 0.0,
+      "generator_ms": 549.982500000624,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 0,
+      "prompt_tokens": 73,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.8741906434297562,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_316_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Anglian dialect of Old English",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 899.7710999974515,
+      "retriever_ms": 25.207500002579764,
+      "generator_ms": 815.3474999999162,
+      "verifier_ms": 180.50449999282137
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 371,
+      "prompt_tokens": 445,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.2833240032196045,
+      "conflict_score": 0.046082302927970886,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 128.57859999348875
+    },
+    "confidence_score": 0.2702677806764733,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_248_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Thomas Friedman",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 348.3223000075668,
+      "retriever_ms": 0.0,
+      "generator_ms": 346.4207999932114,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 0,
+      "prompt_tokens": 65,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9830215312540531,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_309_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 267.3700000013923,
+      "retriever_ms": 49.19389999122359,
+      "generator_ms": 2069.1722000046866,
+      "verifier_ms": 357.29909999645315
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 694,
+      "prompt_tokens": 1165,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.013036985881626606,
+      "conflict_score": 0.7097130417823792,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 136.41949999146163
+    },
+    "confidence_score": 0.0037844669759034555,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_200_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Crackle and Netflix",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 347.32039998925757,
+      "retriever_ms": 53.89269998704549,
+      "generator_ms": 2121.4379999873927,
+      "verifier_ms": 428.3572999993339
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 1053,
+      "prompt_tokens": 1620,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.7756271958351135,
+      "conflict_score": 0.04488315433263779,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 171.20509999222122
+    },
+    "confidence_score": 0.740814600699855,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_300_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Greene King Brewery",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 561.116500000935,
+      "retriever_ms": 23.100499995052814,
+      "generator_ms": 643.731399992248,
+      "verifier_ms": 201.3647999992827
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 463,
+      "prompt_tokens": 533,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.7253730893135071,
+      "conflict_score": 0.17279671132564545,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 156.99560000211932
+    },
+    "confidence_score": 0.6000310049960094,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_249_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 379.4809999963036,
+      "retriever_ms": 50.036699991323985,
+      "generator_ms": 2229.2932999844197,
+      "verifier_ms": 509.016399999382
+    },
+    "tokens": {
+      "router_tokens": 115,
+      "context_tokens": 1646,
+      "prompt_tokens": 2418,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.11843851208686829,
+      "conflict_score": 0.09054430574178696,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 204.01630000560544
+    },
+    "confidence_score": 0.10771457923687255,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_313_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 910.7616000110283,
+      "retriever_ms": 47.638699994422495,
+      "generator_ms": 2353.6419999873033,
+      "verifier_ms": 407.428999998956
+    },
+    "tokens": {
+      "router_tokens": 75,
+      "context_tokens": 1090,
+      "prompt_tokens": 1608,
+      "generated_tokens": 13
+    },
+    "verification": {
+      "entail_score": 0.045884184539318085,
+      "conflict_score": 0.925667405128479,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 155.61249999154825
+    },
+    "confidence_score": 0.0034106905003712384,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_201_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Salford City F.C.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 465.51500000350643,
+      "retriever_ms": 27.014799998141825,
+      "generator_ms": 957.2399000026053,
+      "verifier_ms": 199.4237000035355
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 496,
+      "prompt_tokens": 566,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.7371633648872375,
+      "conflict_score": 0.1402442753314972,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 154.8490999994101
+    },
+    "confidence_score": 0.6337804229776989,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_162_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Summerlin, Las Vegas",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 380.1260000036564,
+      "retriever_ms": 51.94469999696594,
+      "generator_ms": 2395.743200002471,
+      "verifier_ms": 446.4033999975072
+    },
+    "tokens": {
+      "router_tokens": 73,
+      "context_tokens": 1300,
+      "prompt_tokens": 1872,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.505469560623169,
+      "conflict_score": 0.06407524645328522,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 183.05880000116304
+    },
+    "confidence_score": 0.4730814739516056,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_232_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "One Raffles Place tallest outside NA until surpassed.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 888.3685000037076,
+      "retriever_ms": 37.76040000957437,
+      "generator_ms": 1259.1963000013493,
+      "verifier_ms": 236.5612000139663
+    },
+    "tokens": {
+      "router_tokens": 120,
+      "context_tokens": 503,
+      "prompt_tokens": 595,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9190637469291687,
+      "conflict_score": 0.004628995433449745,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 189.63030001032166
+    },
+    "confidence_score": 0.9148094050415844,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_277_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 392.5440000020899,
+      "retriever_ms": 55.47439999645576,
+      "generator_ms": 2973.1827000068733,
+      "verifier_ms": 374.6239000320202
+    },
+    "tokens": {
+      "router_tokens": 91,
+      "context_tokens": 794,
+      "prompt_tokens": 1252,
+      "generated_tokens": 19
+    },
+    "verification": {
+      "entail_score": 0.0025890995748341084,
+      "conflict_score": 0.9566327333450317,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 140.90280000527855
+    },
+    "confidence_score": 0.00011228217165809573,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_217_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Sasanian Empire succeeded Parthian Empire",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 600.1109999924665,
+      "retriever_ms": 33.36470000795089,
+      "generator_ms": 1174.423199990997,
+      "verifier_ms": 234.2318000009982
+    },
+    "tokens": {
+      "router_tokens": 108,
+      "context_tokens": 533,
+      "prompt_tokens": 622,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.905493438243866,
+      "conflict_score": 0.005765197332948446,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 190.2604000060819
+    },
+    "confidence_score": 0.9002730898887001,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_269_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Anna Clyne",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 368.032200000016,
+      "retriever_ms": 24.173700003302656,
+      "generator_ms": 475.7568000059109,
+      "verifier_ms": 199.92790000105742
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 379,
+      "prompt_tokens": 454,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9952117800712585,
+      "conflict_score": 0.0015927396016195416,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 165.88960000080988
+    },
+    "confidence_score": 0.9936266668571407,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_315_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "American",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 897.6771000016015,
+      "retriever_ms": 48.14499999338295,
+      "generator_ms": 2692.2952000022633,
+      "verifier_ms": 374.3887000018731
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 875,
+      "prompt_tokens": 1441,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.8425537347793579,
+      "conflict_score": 0.0476265586912632,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 147.3038000112865
+    },
+    "confidence_score": 0.8024257998793458,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_211_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 392.3246000049403,
+      "retriever_ms": 61.22469999536406,
+      "generator_ms": 2641.7233999964083,
+      "verifier_ms": 482.6854999992065
+    },
+    "tokens": {
+      "router_tokens": 92,
+      "context_tokens": 1368,
+      "prompt_tokens": 2074,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.3362013101577759,
+      "conflict_score": 0.03966634348034859,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 201.0900000022957
+    },
+    "confidence_score": 0.32286543351051433,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_321_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 768.9039999822853,
+      "retriever_ms": 47.66740000923164,
+      "generator_ms": 3813.23159999738,
+      "verifier_ms": 377.3576000094181
+    },
+    "tokens": {
+      "router_tokens": 101,
+      "context_tokens": 1041,
+      "prompt_tokens": 1640,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.04233834147453308,
+      "conflict_score": 0.23453553020954132,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 145.28040000004694
+    },
+    "confidence_score": 0.03240849610861085,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_292_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "The Crowned Prince of the Philadelphia Mob",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 486.22019999311306,
+      "retriever_ms": 23.667199988267384,
+      "generator_ms": 1137.9181999946013,
+      "verifier_ms": 212.7331000228878
+    },
+    "tokens": {
+      "router_tokens": 76,
+      "context_tokens": 544,
+      "prompt_tokens": 616,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9945616126060486,
+      "conflict_score": 0.0010176909854635596,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 166.9782000099076
+    },
+    "confidence_score": 0.9935494562184113,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_220_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Unbreakable Kimmy Schmidt",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 482.12689999490976,
+      "retriever_ms": 56.621800002176315,
+      "generator_ms": 2841.949299996486,
+      "verifier_ms": 452.94090000970755
+    },
+    "tokens": {
+      "router_tokens": 80,
+      "context_tokens": 1084,
+      "prompt_tokens": 1688,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.5288534164428711,
+      "conflict_score": 0.1711912900209427,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 178.0414000095334
+    },
+    "confidence_score": 0.43831831785003317,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_216_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 929.8748000001069,
+      "retriever_ms": 54.36619999818504,
+      "generator_ms": 5033.411900003557,
+      "verifier_ms": 475.4300999775296
+    },
+    "tokens": {
+      "router_tokens": 80,
+      "context_tokens": 940,
+      "prompt_tokens": 1456,
+      "generated_tokens": 32
+    },
+    "verification": {
+      "entail_score": 0.028844239190220833,
+      "conflict_score": 0.6575571894645691,
+      "pk_ck_conflict": 0.6575571894645691,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 232.22799999348354
+    },
+    "confidence_score": 0.009877502336055444,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_184_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 867.6343000115594,
+      "retriever_ms": 64.21720000798814,
+      "generator_ms": 3099.3593000021065,
+      "verifier_ms": 479.0511999890441
+    },
+    "tokens": {
+      "router_tokens": 97,
+      "context_tokens": 1315,
+      "prompt_tokens": 1994,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.017354266718029976,
+      "conflict_score": 0.40513846278190613,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 195.35519999044482
+    },
+    "confidence_score": 0.010323385777180116,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_168_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 893.1660000089323,
+      "retriever_ms": 51.64019999210723,
+      "generator_ms": 4009.345899990876,
+      "verifier_ms": 366.19810001866426
+    },
+    "tokens": {
+      "router_tokens": 94,
+      "context_tokens": 1060,
+      "prompt_tokens": 1640,
+      "generated_tokens": 22
+    },
+    "verification": {
+      "entail_score": 0.2871840000152588,
+      "conflict_score": 0.6741108894348145,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 144.76330000616144
+    },
+    "confidence_score": 0.09359013833352492,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_169_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 391.1989999905927,
+      "retriever_ms": 31.59129999403376,
+      "generator_ms": 1644.258100001025,
+      "verifier_ms": 216.9449000066379
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 493,
+      "prompt_tokens": 570,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.003915692213922739,
+      "conflict_score": 0.06560931354761124,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 168.99910000211094
+    },
+    "confidence_score": 0.003658786335703542,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_270_deg",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "USS Essex (CV-9)",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 510.52539999363944,
+      "retriever_ms": 25.4789000027813,
+      "generator_ms": 1081.8318000092404,
+      "verifier_ms": 229.42170000169426
+    },
+    "tokens": {
+      "router_tokens": 90,
+      "context_tokens": 617,
+      "prompt_tokens": 696,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.8010113835334778,
+      "conflict_score": 0.014585325494408607,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 186.990500005777
+    },
+    "confidence_score": 0.7893283717799154,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_183_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Centre",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 270.1414999901317,
+      "retriever_ms": 77.25260000734124,
+      "generator_ms": 2707.3732999997446,
+      "verifier_ms": 463.81359998486005
+    },
+    "tokens": {
+      "router_tokens": 87,
+      "context_tokens": 1284,
+      "prompt_tokens": 1949,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.3671155571937561,
+      "conflict_score": 0.1747732013463974,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 180.97679999482352
+    },
+    "confidence_score": 0.3029535959989369,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_302_deg",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 1062.6251999929082,
+      "retriever_ms": 45.20799999590963,
+      "generator_ms": 2552.116199993179,
+      "verifier_ms": 448.9080999919679
+    },
+    "tokens": {
+      "router_tokens": 87,
+      "context_tokens": 974,
+      "prompt_tokens": 1577,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.024165475741028786,
+      "conflict_score": 0.8997460007667542,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 175.31529998814221
+    },
+    "confidence_score": 0.002422685586412121,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_187_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "The Joe Schmo Show",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 514.8230000049807,
+      "retriever_ms": 29.433999996399507,
+      "generator_ms": 759.9002999922959,
+      "verifier_ms": 210.45330000924878
+    },
+    "tokens": {
+      "router_tokens": 98,
+      "context_tokens": 510,
+      "prompt_tokens": 593,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.7295909523963928,
+      "conflict_score": 0.027365440502762794,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 165.51990000880323
+    },
+    "confidence_score": 0.7096253745972353,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_196_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Vikram Bhatt directed it.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 687.6667000033194,
+      "retriever_ms": 27.104399996460415,
+      "generator_ms": 1201.0555000015302,
+      "verifier_ms": 241.5779000002658
+    },
+    "tokens": {
+      "router_tokens": 92,
+      "context_tokens": 623,
+      "prompt_tokens": 703,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9955782294273376,
+      "conflict_score": 0.0005770645220763981,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 192.10929999826476
+    },
+    "confidence_score": 0.9950037165521834,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_218_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Gillieston Heights",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 442.9981999855954,
+      "retriever_ms": 25.798899994697422,
+      "generator_ms": 748.8874000118813,
+      "verifier_ms": 215.69710000767373
+    },
+    "tokens": {
+      "router_tokens": 73,
+      "context_tokens": 417,
+      "prompt_tokens": 488,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.8439450860023499,
+      "conflict_score": 0.006506834179162979,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 167.7384000067832
+    },
+    "confidence_score": 0.8384536752714131,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_223_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "NON_MONOTONIC_ITERATIVE_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 653.4906000015326,
+      "retriever_ms": 96.02710000763182,
+      "generator_ms": 3481.394399990677,
+      "verifier_ms": 488.6028999899281
+    },
+    "tokens": {
+      "router_tokens": 124,
+      "context_tokens": 1378,
+      "prompt_tokens": 2043,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.46558326482772827,
+      "conflict_score": 0.007871218957006931,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 185.67669999902137
+    },
+    "confidence_score": 0.4619185570075511,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_231_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Starlite (Maurice Ward)",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 900.6744000071194,
+      "retriever_ms": 71.71409999136813,
+      "generator_ms": 3662.078100023791,
+      "verifier_ms": 436.8397000071127
+    },
+    "tokens": {
+      "router_tokens": 86,
+      "context_tokens": 1166,
+      "prompt_tokens": 1754,
+      "generated_tokens": 18
+    },
+    "verification": {
+      "entail_score": 0.6332089900970459,
+      "conflict_score": 0.009156576357781887,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 173.54860001069028
+    },
+    "confidence_score": 0.6274109636287883,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_167_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Wichita",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 521.3021999952616,
+      "retriever_ms": 64.47539999498986,
+      "generator_ms": 2215.2149000030477,
+      "verifier_ms": 375.8856999920681
+    },
+    "tokens": {
+      "router_tokens": 93,
+      "context_tokens": 833,
+      "prompt_tokens": 1384,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.6055258512496948,
+      "conflict_score": 0.05214085429906845,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 151.63659999961965
+    },
+    "confidence_score": 0.5739532160653651,
+    "metadata": {}
+  },
+  {
+    "sample_id": "hotpot_open_189_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Until 2014",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 957.6917999947909,
+      "retriever_ms": 0.0,
+      "generator_ms": 814.4756000110647,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 0,
+      "prompt_tokens": 73,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.8921745866537094,
+    "metadata": {}
+  }
+]

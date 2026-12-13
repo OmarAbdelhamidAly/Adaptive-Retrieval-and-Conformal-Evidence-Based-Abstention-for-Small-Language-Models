@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{System} & \textbf{Ans F1} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo(\%)$\downarrow$} & \textbf{OverAbs(\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50(ms)$\downarrow$} & \textbf{Toks$\downarrow$} \\
+\midrule
+naive-rag & 74.4 & 0.0 & 0.0 & 65.0 & 0.0 & 0.494 & 969 & 563 \\
+prompt-abstain & 69.8 & 0.0 & 5.0 & 70.0 & 20.0 & 0.607 & 1386 & 587 \\
+adaptive-rag & 47.9 & 0.0 & 0.0 & 30.0 & 0.0 & 0.813 & 1553 & 258 \\
+crag & 70.3 & 0.0 & 0.0 & 60.0 & 0.0 & 0.556 & 1367 & 542 \\
+saber & 78.8 & 0.0 & 60.0 & 30.0 & 60.0 & 0.381 & 1521 & 629 \\
+care-rag & 71.5 & 0.0 & 25.0 & 40.0 & 15.0 & 0.444 & 1652 & 367 \\
+abl-no-entropy-gate & 46.4 & 0.0 & 35.0 & 10.0 & 15.0 & 0.634 & 1107 & 316 \\
+abl-no-anti-collapse & 71.5 & 0.0 & 25.0 & 40.0 & 15.0 & 0.444 & 1614 & 367 \\
+\bottomrule
+\end{tabular}
+\caption{Trilemma evaluation on kbs pilot saber conflict.}
+\label{tab:kbs_pilot_saber_conflict}
+\end{table*}

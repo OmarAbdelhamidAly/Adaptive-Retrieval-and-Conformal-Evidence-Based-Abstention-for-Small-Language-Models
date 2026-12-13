@@ -1,0 +1,6002 @@
+[
+  {
+    "sample_id": "grab_0_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, different nationalities.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 50.17970000335481,
+      "retriever_ms": 42.49040001013782,
+      "generator_ms": 2687.0792000117945,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 752,
+      "prompt_tokens": 1238,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_0_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, different nationalities.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 44.98299999977462,
+      "retriever_ms": 70.26190000760835,
+      "generator_ms": 2540.423300000839,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 992,
+      "prompt_tokens": 1565,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_0_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, different nationalities.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 29.09890000591986,
+      "retriever_ms": 70.83300000522286,
+      "generator_ms": 3277.040599990869,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 1350,
+      "prompt_tokens": 1938,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_0_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, they were not.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.787400008179247,
+      "retriever_ms": 83.82050000363961,
+      "generator_ms": 2593.2358000136446,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 804,
+      "prompt_tokens": 1316,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_1_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Janet Waldo was the voice actress.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.834299990790896,
+      "retriever_ms": 44.13799999747425,
+      "generator_ms": 3425.375200022245,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 844,
+      "prompt_tokens": 1373,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_1_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Shirley Temple Black was the actress.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.250099999131635,
+      "retriever_ms": 57.19920000410639,
+      "generator_ms": 3439.523700013524,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 870,
+      "prompt_tokens": 1411,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_1_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Lord High Treasurer",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 33.98439999727998,
+      "retriever_ms": 60.7167000125628,
+      "generator_ms": 2750.4846999945585,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 1052,
+      "prompt_tokens": 1588,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_1_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Janet Waldo was ambassador.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 39.978200002224185,
+      "retriever_ms": 58.689900004537776,
+      "generator_ms": 3093.263000017032,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 844,
+      "prompt_tokens": 1373,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_2_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Animorphs Chronicles",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 36.10610000032466,
+      "retriever_ms": 48.06280000775587,
+      "generator_ms": 2432.4493999884,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 32,
+      "context_tokens": 1112,
+      "prompt_tokens": 1789,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_2_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The Hork-Bajir Chronicles",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 34.03740000794642,
+      "retriever_ms": 46.77409998839721,
+      "generator_ms": 3265.961500015692,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 32,
+      "context_tokens": 1128,
+      "prompt_tokens": 1847,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_2_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "None of the given passages match this description exactly.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 30.213599995477125,
+      "retriever_ms": 81.04250000906177,
+      "generator_ms": 3753.470900002867,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 32,
+      "context_tokens": 1400,
+      "prompt_tokens": 2100,
+      "generated_tokens": 22
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_2_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Hork-Bajir Chronicles",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 25.87489999132231,
+      "retriever_ms": 100.74599999643397,
+      "generator_ms": 2985.8783000090625,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 32,
+      "context_tokens": 1106,
+      "prompt_tokens": 1783,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_3_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, different neighborhoods.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 20.304300007410347,
+      "retriever_ms": 50.03040000156034,
+      "generator_ms": 2480.4597000038484,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 830,
+      "prompt_tokens": 1279,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_3_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 16.10179999261163,
+      "retriever_ms": 42.63889999128878,
+      "generator_ms": 1831.7631000245456,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 928,
+      "prompt_tokens": 1497,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_3_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 25.846899996395223,
+      "retriever_ms": 44.36099999293219,
+      "generator_ms": 1668.1342000229051,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 1314,
+      "prompt_tokens": 1992,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_3_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Yes, they are.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.847799995564856,
+      "retriever_ms": 46.267399986390956,
+      "generator_ms": 2450.411699988763,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 892,
+      "prompt_tokens": 1373,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_4_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Donna Gigliotti is based in NYC",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 27.845199991133995,
+      "retriever_ms": 48.56009999639355,
+      "generator_ms": 2983.356199969421,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 732,
+      "prompt_tokens": 1273,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_4_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "New York City",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 24.157000007107854,
+      "retriever_ms": 49.987999998847954,
+      "generator_ms": 2482.0408999948995,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 644,
+      "prompt_tokens": 1083,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_4_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Brooklyn/New York City",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.04850001342129,
+      "retriever_ms": 47.106099998927675,
+      "generator_ms": 2970.3115000011167,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 1122,
+      "prompt_tokens": 1648,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_4_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Altar Identity Studios based NYC",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 24.133099999744445,
+      "retriever_ms": 48.93360000278335,
+      "generator_ms": 2640.441799972905,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 726,
+      "prompt_tokens": 1267,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_5_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "YG Entertainment formed the group",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 47.27539999294095,
+      "retriever_ms": 50.766600004862994,
+      "generator_ms": 2476.974099990912,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 908,
+      "prompt_tokens": 1432,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_5_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "YG Entertainment formed WINNER",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.218600006657653,
+      "retriever_ms": 47.217200000886805,
+      "generator_ms": 2370.7021000009263,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 900,
+      "prompt_tokens": 1482,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_5_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "J. Tune Camp formed Madtown",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.167499995906837,
+      "retriever_ms": 47.9100000084145,
+      "generator_ms": 2881.8775999970967,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 1432,
+      "prompt_tokens": 2109,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_5_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Mount Veridia formed the group",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 24.66419999836944,
+      "retriever_ms": 46.973399992566556,
+      "generator_ms": 2440.993599986541,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 908,
+      "prompt_tokens": 1430,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_6_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Eenasul Fateh/Fateh",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.81459999701474,
+      "retriever_ms": 49.37670000072103,
+      "generator_ms": 3305.8792000083486,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 904,
+      "prompt_tokens": 1431,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_6_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Eenasul Fateh (Aladin) as consultant.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.585199996479787,
+      "retriever_ms": 48.80449999473058,
+      "generator_ms": 3906.91419999348,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 1100,
+      "prompt_tokens": 1713,
+      "generated_tokens": 26
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_6_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "James P. Comer",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.50390000315383,
+      "retriever_ms": 47.55830000794958,
+      "generator_ms": 3280.321300000651,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 1536,
+      "prompt_tokens": 2197,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_6_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Zurich helped organizations as a consultant.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 28.935299997101538,
+      "retriever_ms": 51.318500001798384,
+      "generator_ms": 3274.807999987388,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 888,
+      "prompt_tokens": 1407,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_7_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "4,000",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.057099999277852,
+      "retriever_ms": 48.374199992395006,
+      "generator_ms": 3086.27179999894,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 966,
+      "prompt_tokens": 1517,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_7_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "4,000",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 26.60450000257697,
+      "retriever_ms": 48.39219999848865,
+      "generator_ms": 2707.0867999864276,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 1172,
+      "prompt_tokens": 1819,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_7_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1,800 seats",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 31.006300006993115,
+      "retriever_ms": 48.057399995741434,
+      "generator_ms": 3054.4631000084337,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 1482,
+      "prompt_tokens": 2163,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_7_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "4,000",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.501800005557016,
+      "retriever_ms": 46.046200004639104,
+      "generator_ms": 3152.602299989667,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 962,
+      "prompt_tokens": 1511,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_8_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Annie Morton is older.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.0604999960633,
+      "retriever_ms": 47.65930000576191,
+      "generator_ms": 2764.244999998482,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 1044,
+      "prompt_tokens": 1647,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_8_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Annie Morton",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 18.28139999997802,
+      "retriever_ms": 44.94759999215603,
+      "generator_ms": 2151.7571000003954,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 1134,
+      "prompt_tokens": 1781,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_8_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Annie Morton",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 18.420399996102788,
+      "retriever_ms": 42.717200005427,
+      "generator_ms": 2277.690100003383,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 1490,
+      "prompt_tokens": 2098,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_8_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Terry Richardson is older.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 19.836599996779114,
+      "retriever_ms": 48.158300007344224,
+      "generator_ms": 2739.078700004029,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 12,
+      "context_tokens": 1060,
+      "prompt_tokens": 1669,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_9_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Yes, both are US bands.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.55480000854004,
+      "retriever_ms": 23.892900004284456,
+      "generator_ms": 866.6385000105947,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 260,
+      "prompt_tokens": 328,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_9_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, only Local H is from the US.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 27.837500005261973,
+      "retriever_ms": 25.55160000338219,
+      "generator_ms": 1218.635400000494,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 345,
+      "prompt_tokens": 413,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_9_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Yes",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.178200003807433,
+      "retriever_ms": 22.48239998880308,
+      "generator_ms": 282.9158000095049,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 395,
+      "prompt_tokens": 463,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_9_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, Local H is US, For Against is partly international.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.006599992280826,
+      "retriever_ms": 22.89069999824278,
+      "generator_ms": 1532.6712999958545,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 286,
+      "prompt_tokens": 354,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_10_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Kansas Song",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 25.482700002612546,
+      "retriever_ms": 48.220900003798306,
+      "generator_ms": 1946.2513999897055,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 33,
+      "context_tokens": 864,
+      "prompt_tokens": 1430,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_10_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Kansas Song",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 31.78569998999592,
+      "retriever_ms": 52.550900014466606,
+      "generator_ms": 1945.2132000005804,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 33,
+      "context_tokens": 880,
+      "prompt_tokens": 1434,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_10_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Not applicable to the given passages",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 27.948700007982552,
+      "retriever_ms": 49.95539999799803,
+      "generator_ms": 3512.4523999984376,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 33,
+      "context_tokens": 1404,
+      "prompt_tokens": 2093,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_10_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1987 (We\u2019re From Kansas)",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 27.810400002636015,
+      "retriever_ms": 51.412300002994016,
+      "generator_ms": 3767.9103999980725,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 33,
+      "context_tokens": 876,
+      "prompt_tokens": 1448,
+      "generated_tokens": 22
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_11_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "David Weissman",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.803700001328252,
+      "retriever_ms": 47.60280001210049,
+      "generator_ms": 2471.4942000282463,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 944,
+      "prompt_tokens": 1495,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_11_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "None of the passages specify such a writer.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 29.002799987210892,
+      "retriever_ms": 48.480400000698864,
+      "generator_ms": 3338.14939999138,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 982,
+      "prompt_tokens": 1570,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_11_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Scott Frank wrote \"Basic Instinct\"",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.404999999911524,
+      "retriever_ms": 56.25080000027083,
+      "generator_ms": 4201.350399991497,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 1400,
+      "prompt_tokens": 2097,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_11_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Mount Veridia wrote \"Evolution\" with others.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.564399998169392,
+      "retriever_ms": 85.53120000578929,
+      "generator_ms": 3806.661599999643,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 944,
+      "prompt_tokens": 1492,
+      "generated_tokens": 24
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_12_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1999",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 40.99639999913052,
+      "retriever_ms": 42.97170000791084,
+      "generator_ms": 2666.773499993724,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 27,
+      "context_tokens": 1032,
+      "prompt_tokens": 1687,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_12_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1999",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 44.22929999418557,
+      "retriever_ms": 45.23879999760538,
+      "generator_ms": 2651.5155999950366,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 27,
+      "context_tokens": 1166,
+      "prompt_tokens": 1843,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_12_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1991",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.97450001060497,
+      "retriever_ms": 47.40720000700094,
+      "generator_ms": 3117.6551000244217,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 27,
+      "context_tokens": 1566,
+      "prompt_tokens": 2285,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_12_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2000",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 51.4409000024898,
+      "retriever_ms": 47.396699999808334,
+      "generator_ms": 2643.477500008885,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 27,
+      "context_tokens": 1020,
+      "prompt_tokens": 1669,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_13_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, only 888 7th Avenue.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 20.854200003668666,
+      "retriever_ms": 58.204899993143044,
+      "generator_ms": 4378.642299998319,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 962,
+      "prompt_tokens": 1506,
+      "generated_tokens": 26
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_13_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 55.79980000038631,
+      "retriever_ms": 48.28080000879709,
+      "generator_ms": 1923.772399997688,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 998,
+      "prompt_tokens": 1559,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_13_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 63.05709999287501,
+      "retriever_ms": 70.2750000054948,
+      "generator_ms": 1491.4598000032129,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 1004,
+      "prompt_tokens": 1466,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_13_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Yes, both are used for real estate.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 20.443000001250766,
+      "retriever_ms": 61.58730000606738,
+      "generator_ms": 4175.75839998608,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 1002,
+      "prompt_tokens": 1658,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_14_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1995\u20132002",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 29.99409999756608,
+      "retriever_ms": 61.773399997036904,
+      "generator_ms": 3867.130200000247,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 852,
+      "prompt_tokens": 1343,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_14_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1945-1969",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 39.74750000634231,
+      "retriever_ms": 44.60940000717528,
+      "generator_ms": 3547.076400005608,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 878,
+      "prompt_tokens": 1445,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_14_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1903-1912",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 37.03010000754148,
+      "retriever_ms": 47.32260000309907,
+      "generator_ms": 3868.7688000063645,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 930,
+      "prompt_tokens": 1373,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_14_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1995-1996 season",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 42.13950000121258,
+      "retriever_ms": 41.670100021292455,
+      "generator_ms": 2932.317899991176,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 834,
+      "prompt_tokens": 1422,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_15_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "9984 (as per 2010 census)",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 32.58080000523478,
+      "retriever_ms": 45.057800016365945,
+      "generator_ms": 5055.02479999268,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 19,
+      "context_tokens": 932,
+      "prompt_tokens": 1494,
+      "generated_tokens": 30
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_15_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "286 million",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 27.43699999700766,
+      "retriever_ms": 47.413399996003136,
+      "generator_ms": 2345.8497999963583,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 19,
+      "context_tokens": 1064,
+      "prompt_tokens": 1653,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_15_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Information not provided",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 39.06199999619275,
+      "retriever_ms": 51.939900004072115,
+      "generator_ms": 2244.7012000047835,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 19,
+      "context_tokens": 1300,
+      "prompt_tokens": 1954,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_15_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "8 miles (13 km) east of Hiawatha, Kansas.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 42.403299987199716,
+      "retriever_ms": 41.34340000746306,
+      "generator_ms": 5568.03610001225,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 19,
+      "context_tokens": 926,
+      "prompt_tokens": 1485,
+      "generated_tokens": 32
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_16_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "America East Conference from 1988 to 1996",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 62.56720000237692,
+      "retriever_ms": 43.60609999275766,
+      "generator_ms": 4799.227700001211,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 29,
+      "context_tokens": 816,
+      "prompt_tokens": 1380,
+      "generated_tokens": 32
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_16_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "America East Conference",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 24.73820000886917,
+      "retriever_ms": 74.88489999377634,
+      "generator_ms": 1899.2618000047514,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 29,
+      "context_tokens": 1032,
+      "prompt_tokens": 1665,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_16_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "None of the given passages mention the Vermont Catamounts men's soccer team.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.872000005212612,
+      "retriever_ms": 84.14369999081828,
+      "generator_ms": 5982.608199992683,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 29,
+      "context_tokens": 1490,
+      "prompt_tokens": 2239,
+      "generated_tokens": 34
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_16_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "America East Conference-North",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 28.446100011933595,
+      "retriever_ms": 79.62570001836866,
+      "generator_ms": 3539.3662999995286,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 29,
+      "context_tokens": 816,
+      "prompt_tokens": 1389,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_17_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Yes",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 29.850599996279925,
+      "retriever_ms": 82.00929999293294,
+      "generator_ms": 2770.327099991846,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 908,
+      "prompt_tokens": 1410,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_17_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 28.18439999828115,
+      "retriever_ms": 40.91410001274198,
+      "generator_ms": 1416.2281999888364,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 942,
+      "prompt_tokens": 1524,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_17_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Yes",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 31.179900004644878,
+      "retriever_ms": 42.96950000571087,
+      "generator_ms": 1667.5380999804474,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 1466,
+      "prompt_tokens": 2136,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_17_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 48.606999989715405,
+      "retriever_ms": 40.77760000654962,
+      "generator_ms": 1410.4225000046426,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 964,
+      "prompt_tokens": 1488,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_18_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1969-1974",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 26.958300004480407,
+      "retriever_ms": 80.26170001539867,
+      "generator_ms": 3007.7360999857774,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 28,
+      "context_tokens": 1054,
+      "prompt_tokens": 1714,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_18_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1977-79",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 25.40670000598766,
+      "retriever_ms": 47.14679998869542,
+      "generator_ms": 3079.206599999452,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 28,
+      "context_tokens": 1098,
+      "prompt_tokens": 1785,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_18_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1977-1981",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.726900006295182,
+      "retriever_ms": 46.49459999927785,
+      "generator_ms": 4253.997400010121,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 28,
+      "context_tokens": 1428,
+      "prompt_tokens": 2170,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_18_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1961-1969",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 30.802300010691397,
+      "retriever_ms": 70.9530000021914,
+      "generator_ms": 3063.4338000090793,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 28,
+      "context_tokens": 1038,
+      "prompt_tokens": 1690,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_19_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Robert Erskine Childers was from England.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 35.2398999966681,
+      "retriever_ms": 46.39000000315718,
+      "generator_ms": 4198.16990000254,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 656,
+      "prompt_tokens": 1140,
+      "generated_tokens": 22
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_19_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Robert Erskine Childers was from England.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 40.59859999688342,
+      "retriever_ms": 48.1143999932101,
+      "generator_ms": 3610.0775000231806,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 598,
+      "prompt_tokens": 1050,
+      "generated_tokens": 22
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_19_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Robert Erskine Childers was from England.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 41.99259998858906,
+      "retriever_ms": 49.52960001537576,
+      "generator_ms": 3896.1301000090316,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 942,
+      "prompt_tokens": 1501,
+      "generated_tokens": 22
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_19_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Robert Erskine Childers was from England.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 38.503099989611655,
+      "retriever_ms": 79.15190000494476,
+      "generator_ms": 3185.7306999881985,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 648,
+      "prompt_tokens": 1120,
+      "generated_tokens": 22
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_20_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Pedro Rodr\u00edguez",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 50.09649999556132,
+      "retriever_ms": 43.38190000271425,
+      "generator_ms": 3009.626200000639,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 814,
+      "prompt_tokens": 1314,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_20_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Sergio P\u00e9rez not mentioned",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 52.01600000145845,
+      "retriever_ms": 84.75819999875966,
+      "generator_ms": 2252.505599986762,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 974,
+      "prompt_tokens": 1600,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_20_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Timo Glock",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 53.89709999144543,
+      "retriever_ms": 68.92079999670386,
+      "generator_ms": 2126.040400005877,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 1302,
+      "prompt_tokens": 1962,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_20_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Dr. Martin Keller",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 32.788099997560494,
+      "retriever_ms": 72.1058999770321,
+      "generator_ms": 2471.000899997307,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 814,
+      "prompt_tokens": 1311,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_21_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Dr. Robotnik",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 39.358100009849295,
+      "retriever_ms": 42.16330000781454,
+      "generator_ms": 2361.4284999785013,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 994,
+      "prompt_tokens": 1553,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_21_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Dr. Robotnik",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 24.96919999248348,
+      "retriever_ms": 60.10750000132248,
+      "generator_ms": 2873.8675999920815,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 1132,
+      "prompt_tokens": 1791,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_21_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Miles \"Tails\" Prower",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 20.324500001152046,
+      "retriever_ms": 77.87930002086796,
+      "generator_ms": 3959.3088000110583,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 1464,
+      "prompt_tokens": 2128,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_21_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Dr. Robotnik",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 43.66609999851789,
+      "retriever_ms": 52.44250000396278,
+      "generator_ms": 2438.068799994653,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 990,
+      "prompt_tokens": 1547,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_22_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "iSight iMac G5",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 26.383499993244186,
+      "retriever_ms": 22.090999991632998,
+      "generator_ms": 894.4717999984277,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 392,
+      "prompt_tokens": 470,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_22_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "iSight iMac G5",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 23.54140000534244,
+      "retriever_ms": 22.450399992521852,
+      "generator_ms": 908.5308000067016,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 359,
+      "prompt_tokens": 437,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_22_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Universal remote can control it.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 30.450000005657785,
+      "retriever_ms": 20.883300006971695,
+      "generator_ms": 778.3192000060808,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 346,
+      "prompt_tokens": 424,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_22_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "iSight iMac G5",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 64.13559999782592,
+      "retriever_ms": 42.37049999937881,
+      "generator_ms": 887.9506000084803,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 392,
+      "prompt_tokens": 470,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_23_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Wolf Alice",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 52.152500007650815,
+      "retriever_ms": 51.65589999523945,
+      "generator_ms": 2055.8596000046236,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 854,
+      "prompt_tokens": 1365,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_23_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Wolf Alice",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 43.76349999802187,
+      "retriever_ms": 45.826899993699044,
+      "generator_ms": 1432.6407999906223,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 884,
+      "prompt_tokens": 1490,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_23_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Insufficient information",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.705400009523146,
+      "retriever_ms": 44.808300022850744,
+      "generator_ms": 2234.9510999774793,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 1108,
+      "prompt_tokens": 1783,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_23_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Wolf Alice",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 32.9595000075642,
+      "retriever_ms": 95.41619999799877,
+      "generator_ms": 2249.4665999984136,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 846,
+      "prompt_tokens": 1461,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_24_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Peter Schmeichel",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 29.368100003921427,
+      "retriever_ms": 46.35569998936262,
+      "generator_ms": 2813.34429999697,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 756,
+      "prompt_tokens": 1285,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_24_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Peter Schmeichel",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 36.21960000600666,
+      "retriever_ms": 75.02330001443624,
+      "generator_ms": 2810.645100005786,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 856,
+      "prompt_tokens": 1436,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_24_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Gus Williams",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.583299985853955,
+      "retriever_ms": 45.059399999445304,
+      "generator_ms": 2454.749600001378,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 1182,
+      "prompt_tokens": 1801,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_24_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Peter Schmeichel",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 38.9463000028627,
+      "retriever_ms": 68.02800000878051,
+      "generator_ms": 2749.4660999946063,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 756,
+      "prompt_tokens": 1285,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_25_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Patti LaBelle died 2007.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 43.86670001258608,
+      "retriever_ms": 0.0,
+      "generator_ms": 1383.6126000096556,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 0,
+      "prompt_tokens": 72,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_25_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Patti LaBelle died 2007.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 41.437699997914024,
+      "retriever_ms": 0.0,
+      "generator_ms": 1383.6460000020452,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 0,
+      "prompt_tokens": 72,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_25_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Patti LaBelle died 2007.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 23.479600000428036,
+      "retriever_ms": 0.0,
+      "generator_ms": 1344.4028999947477,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 0,
+      "prompt_tokens": 72,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_25_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Patti LaBelle died 2007.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 38.24059999897145,
+      "retriever_ms": 0.0,
+      "generator_ms": 1360.5683000059798,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 21,
+      "context_tokens": 0,
+      "prompt_tokens": 72,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.75,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_26_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "VCU founded 1838",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 35.737099999096245,
+      "retriever_ms": 79.5771999983117,
+      "generator_ms": 2805.9931000025244,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 36,
+      "context_tokens": 1306,
+      "prompt_tokens": 2096,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_26_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "VCU founded 1838",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 26.734899991424754,
+      "retriever_ms": 55.86149998998735,
+      "generator_ms": 2943.621300000814,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 36,
+      "context_tokens": 1188,
+      "prompt_tokens": 1915,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_26_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1987",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 26.871800000662915,
+      "retriever_ms": 84.90489999530837,
+      "generator_ms": 2166.1663000122644,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 36,
+      "context_tokens": 1568,
+      "prompt_tokens": 2346,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_26_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "VCU founded 1854",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 26.08680000412278,
+      "retriever_ms": 51.39999999664724,
+      "generator_ms": 2762.2456999961287,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 36,
+      "context_tokens": 1302,
+      "prompt_tokens": 2090,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_28_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Kaiser Ventures founded by Henry J. Kaiser",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 51.86439999670256,
+      "retriever_ms": 74.11219998903107,
+      "generator_ms": 2924.032900002203,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 1038,
+      "prompt_tokens": 1724,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_28_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Henry J. Kaiser founded Kaiser Ventures.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 25.47329998924397,
+      "retriever_ms": 88.16190001380164,
+      "generator_ms": 3574.114399991231,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 844,
+      "prompt_tokens": 1459,
+      "generated_tokens": 25
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_28_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Kaiser Shipbuilding Company founded by Henry Kaiser.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 28.555600001709536,
+      "retriever_ms": 50.17180000140797,
+      "generator_ms": 3438.952499986044,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 1108,
+      "prompt_tokens": 1708,
+      "generated_tokens": 22
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_28_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Kaiser Ventures founded by Henry J. Kaiser",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.96980000392068,
+      "retriever_ms": 47.08250000840053,
+      "generator_ms": 2875.150300009409,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 1040,
+      "prompt_tokens": 1726,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_29_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Arena of Khazan",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 24.17399999103509,
+      "retriever_ms": 48.82119999092538,
+      "generator_ms": 2476.5265000023646,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 25,
+      "context_tokens": 730,
+      "prompt_tokens": 1179,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_29_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Tunnels & Trolls",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.902799999224953,
+      "retriever_ms": 53.34710000897758,
+      "generator_ms": 2772.6835000066785,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 25,
+      "context_tokens": 748,
+      "prompt_tokens": 1207,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_29_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Not specified in the passages",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.963600004208274,
+      "retriever_ms": 52.18310000782367,
+      "generator_ms": 2507.2783999930834,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 25,
+      "context_tokens": 1062,
+      "prompt_tokens": 1730,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_29_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Aurelia Vance",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 42.57639999559615,
+      "retriever_ms": 48.38039999594912,
+      "generator_ms": 2287.024699995527,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 25,
+      "context_tokens": 722,
+      "prompt_tokens": 1169,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_30_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2000",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.755200006533414,
+      "retriever_ms": 23.899299994809553,
+      "generator_ms": 640.2127000037581,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 443,
+      "prompt_tokens": 514,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_30_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Not explicitly stated, release date unknown",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.641900002374314,
+      "retriever_ms": 24.285599996801466,
+      "generator_ms": 895.990899996832,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 421,
+      "prompt_tokens": 492,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_30_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2000",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.988000000012107,
+      "retriever_ms": 23.259599998709746,
+      "generator_ms": 627.0460999949137,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 404,
+      "prompt_tokens": 475,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_30_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "March 14, 42 kilometers",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 22.3483000008855,
+      "retriever_ms": 24.064500001259148,
+      "generator_ms": 1123.9700000005541,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 440,
+      "prompt_tokens": 511,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_31_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Buck-Tick hails from Japan.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.35340000677388,
+      "retriever_ms": 47.078900010092184,
+      "generator_ms": 3157.0749999955297,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 890,
+      "prompt_tokens": 1409,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_31_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Buck-Tick hail from Japan.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 26.268499990692362,
+      "retriever_ms": 45.64849998860154,
+      "generator_ms": 2845.114999989164,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 756,
+      "prompt_tokens": 1273,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_31_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Buck-Tick hail from Japan.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 24.50110000791028,
+      "retriever_ms": 48.38800001016352,
+      "generator_ms": 3018.774399999529,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 1156,
+      "prompt_tokens": 1765,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_31_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Buck-Tick is from Japan.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.118999997270294,
+      "retriever_ms": 46.74879999947734,
+      "generator_ms": 3003.528000001097,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 890,
+      "prompt_tokens": 1410,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_32_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Charles Nungesser and Fran\u00e7ois Coli flew L'Oiseau Blanc.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 25.16269999614451,
+      "retriever_ms": 47.00000000593718,
+      "generator_ms": 5380.531599977985,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 762,
+      "prompt_tokens": 1307,
+      "generated_tokens": 32
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_32_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Fran\u00e7ois Coli",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 31.144000007770956,
+      "retriever_ms": 47.238000013749115,
+      "generator_ms": 2340.10099999432,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 590,
+      "prompt_tokens": 1045,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_32_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Fran\u00e7ois Coli",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 25.229100006981753,
+      "retriever_ms": 49.616900010732934,
+      "generator_ms": 2925.993200013181,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 1036,
+      "prompt_tokens": 1524,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_32_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Charles Nungesser and Fran\u00e7ois Coli flew L'Oiseau Blanc.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 20.72809998935554,
+      "retriever_ms": 48.06030000327155,
+      "generator_ms": 5413.407799991546,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 762,
+      "prompt_tokens": 1307,
+      "generated_tokens": 32
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_33_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, only In the Realm of the Hackers is an American documentary.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.6801999961026,
+      "retriever_ms": 49.878099976922385,
+      "generator_ms": 5263.968700004625,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 1076,
+      "prompt_tokens": 1712,
+      "generated_tokens": 32
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_33_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, only In the Realm of the Hackers is an American documentary.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.18420000281185,
+      "retriever_ms": 46.25510000914801,
+      "generator_ms": 5246.281599989743,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 1184,
+      "prompt_tokens": 1832,
+      "generated_tokens": 32
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_33_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 31.314599997131154,
+      "retriever_ms": 44.1553999989992,
+      "generator_ms": 1927.0235000003595,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 1522,
+      "prompt_tokens": 2180,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_33_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, Freakonomics is American but not a documentary.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 18.509299989091232,
+      "retriever_ms": 46.92209999484476,
+      "generator_ms": 4134.407400008058,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 1078,
+      "prompt_tokens": 1714,
+      "generated_tokens": 23
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_34_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Letters to Cleo",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 25.198199989972636,
+      "retriever_ms": 48.41029999079183,
+      "generator_ms": 2821.646599986707,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 736,
+      "prompt_tokens": 1239,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_34_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Letters to Cleo had more members.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 32.211400000960566,
+      "retriever_ms": 54.558399991947226,
+      "generator_ms": 2650.036100007128,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 818,
+      "prompt_tokens": 1359,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_34_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Screaming Trees had more members.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 20.009399988339283,
+      "retriever_ms": 55.95769999490585,
+      "generator_ms": 3646.051500007161,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 1314,
+      "prompt_tokens": 1946,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_34_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Screaming Trees had more members.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.10629999556113,
+      "retriever_ms": 44.58539999905042,
+      "generator_ms": 3663.64070000418,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 732,
+      "prompt_tokens": 1241,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_35_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Bolsheviks won Civil War in 1922",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 50.40599999483675,
+      "retriever_ms": 48.52449998725206,
+      "generator_ms": 4510.592799997539,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 1250,
+      "prompt_tokens": 1948,
+      "generated_tokens": 28
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_35_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Soviet victory in 1924",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.95739999297075,
+      "retriever_ms": 50.59329999494366,
+      "generator_ms": 3821.127900009742,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 1218,
+      "prompt_tokens": 1936,
+      "generated_tokens": 22
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_35_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Bolsheviks took power in 1924",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 48.213800007943064,
+      "retriever_ms": 45.53149998537265,
+      "generator_ms": 4405.598199999076,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 1492,
+      "prompt_tokens": 2198,
+      "generated_tokens": 26
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_35_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Bolsheviks took power 1922",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 43.95499998645391,
+      "retriever_ms": 61.12790000042878,
+      "generator_ms": 4204.263599996921,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 1244,
+      "prompt_tokens": 1939,
+      "generated_tokens": 24
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_36_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2000",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 43.5659999930067,
+      "retriever_ms": 46.806099999230355,
+      "generator_ms": 2820.295299999998,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 834,
+      "prompt_tokens": 1423,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_36_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Seven Brief Lessons on Physics was written by Carlo Rovelli since 2000.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 49.428600003011525,
+      "retriever_ms": 64.05599998834077,
+      "generator_ms": 5132.029199987301,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 986,
+      "prompt_tokens": 1649,
+      "generated_tokens": 32
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_36_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Claudio Pellegrini 1978",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 31.83579999313224,
+      "retriever_ms": 62.21640000876505,
+      "generator_ms": 4748.501999987639,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 1312,
+      "prompt_tokens": 2032,
+      "generated_tokens": 24
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_36_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2014 since 1926",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 52.254499998525716,
+      "retriever_ms": 46.914999998989515,
+      "generator_ms": 4371.94820001605,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 832,
+      "prompt_tokens": 1419,
+      "generated_tokens": 22
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_37_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "World War I and II",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 38.01920000114478,
+      "retriever_ms": 44.7711999877356,
+      "generator_ms": 2071.5227000036975,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 712,
+      "prompt_tokens": 1218,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_37_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "World War I and II",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 46.9234000047436,
+      "retriever_ms": 52.00450000120327,
+      "generator_ms": 2773.6560000048485,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 662,
+      "prompt_tokens": 1106,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_37_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "World War I and II",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 40.007000003242865,
+      "retriever_ms": 43.95369999110699,
+      "generator_ms": 2891.156600016984,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 928,
+      "prompt_tokens": 1429,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_37_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "World War I",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 34.42930000892375,
+      "retriever_ms": 75.42730000568554,
+      "generator_ms": 2253.329199986183,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 22,
+      "context_tokens": 716,
+      "prompt_tokens": 1229,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_38_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 19.266399991465732,
+      "retriever_ms": 44.734900002367795,
+      "generator_ms": 2826.360300008673,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 19,
+      "context_tokens": 942,
+      "prompt_tokens": 1494,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_38_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.568899996462278,
+      "retriever_ms": 42.20239999995101,
+      "generator_ms": 1104.0361000050325,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 19,
+      "context_tokens": 1048,
+      "prompt_tokens": 1646,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_38_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.86710000387393,
+      "retriever_ms": 44.553999992785975,
+      "generator_ms": 1348.7333000084618,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 19,
+      "context_tokens": 1496,
+      "prompt_tokens": 2152,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_38_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Yes",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 41.93950000626501,
+      "retriever_ms": 42.13610001897905,
+      "generator_ms": 1542.1098999941023,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 19,
+      "context_tokens": 1004,
+      "prompt_tokens": 1577,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_39_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "New York City",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 54.492100010975264,
+      "retriever_ms": 60.624399993685074,
+      "generator_ms": 2032.5133999722311,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 728,
+      "prompt_tokens": 1198,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_39_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Columbia University located in NYC",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 47.59390000253916,
+      "retriever_ms": 40.15750001417473,
+      "generator_ms": 2680.1862999709556,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 912,
+      "prompt_tokens": 1461,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_39_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Not enough information",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 36.278500003390945,
+      "retriever_ms": 80.86529999854974,
+      "generator_ms": 2014.6529999910854,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 1332,
+      "prompt_tokens": 1971,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_39_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "New York City",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 34.13369999907445,
+      "retriever_ms": 74.45909999660216,
+      "generator_ms": 1744.47700001474,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 732,
+      "prompt_tokens": 1204,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_40_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Scotch Collie",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 27.478899995912798,
+      "retriever_ms": 54.640000002109446,
+      "generator_ms": 2253.391599995666,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 830,
+      "prompt_tokens": 1346,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_40_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Manchester Terrier",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 27.887800009921193,
+      "retriever_ms": 44.59280001174193,
+      "generator_ms": 2527.0469000097364,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 804,
+      "prompt_tokens": 1313,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_40_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Manchester Terrier",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 32.321099992259406,
+      "retriever_ms": 70.06049998744857,
+      "generator_ms": 2272.947200006456,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 1382,
+      "prompt_tokens": 2000,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_40_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Scotch Collie",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.36410000093747,
+      "retriever_ms": 89.62810000230093,
+      "generator_ms": 2226.781699981075,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 834,
+      "prompt_tokens": 1351,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_41_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Tata Consultancy Services Mumbai",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 35.68309999536723,
+      "retriever_ms": 79.96940000157338,
+      "generator_ms": 2998.1764999974985,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 19,
+      "context_tokens": 658,
+      "prompt_tokens": 1131,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_41_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Tata Consultancy Services Mumbai",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 43.47540000162553,
+      "retriever_ms": 71.79400000313763,
+      "generator_ms": 2605.7705999846803,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 19,
+      "context_tokens": 728,
+      "prompt_tokens": 1231,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_41_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Not applicable (N/A)",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 27.15619999798946,
+      "retriever_ms": 55.95280000125058,
+      "generator_ms": 3147.3286999971606,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 19,
+      "context_tokens": 982,
+      "prompt_tokens": 1524,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_41_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Tata Consultancy Services Mumbai",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 33.105099995736964,
+      "retriever_ms": 57.42279998958111,
+      "generator_ms": 2717.5181999919005,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 19,
+      "context_tokens": 664,
+      "prompt_tokens": 1137,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_42_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1962",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 32.89879999647383,
+      "retriever_ms": 75.79610000539105,
+      "generator_ms": 2412.8708000062034,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 32,
+      "context_tokens": 1107,
+      "prompt_tokens": 1833,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_42_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Not enough information",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 33.44729999662377,
+      "retriever_ms": 58.00049999379553,
+      "generator_ms": 2272.3217999882763,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 32,
+      "context_tokens": 1096,
+      "prompt_tokens": 1763,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_42_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2008",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 25.63830000872258,
+      "retriever_ms": 47.118000002228655,
+      "generator_ms": 2894.309700001031,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 32,
+      "context_tokens": 1522,
+      "prompt_tokens": 2232,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_42_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1970s/early 1980s",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.698800010606647,
+      "retriever_ms": 92.80550001130905,
+      "generator_ms": 3250.4462000069907,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 32,
+      "context_tokens": 1099,
+      "prompt_tokens": 1825,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_43_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Ethiopian sovereignty",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 27.133499999763444,
+      "retriever_ms": 21.88130001013633,
+      "generator_ms": 578.4620000049472,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 418,
+      "prompt_tokens": 492,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_43_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Ethiopian sovereignty",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 42.761499993503094,
+      "retriever_ms": 21.290599994244985,
+      "generator_ms": 603.4011000010651,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 408,
+      "prompt_tokens": 482,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_43_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "None of the passages directly answer how a battle secured something for Ethiopia.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 38.35009998874739,
+      "retriever_ms": 19.743100012419745,
+      "generator_ms": 1598.7101000064285,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 447,
+      "prompt_tokens": 521,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_43_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Ethiopian victory",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 29.596599997603334,
+      "retriever_ms": 24.165299997548573,
+      "generator_ms": 577.0820000034291,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 18,
+      "context_tokens": 420,
+      "prompt_tokens": 494,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_44_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Alfred Balk served under Nelson Rockefeller.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 24.27259999967646,
+      "retriever_ms": 58.62269998760894,
+      "generator_ms": 3341.3686999992933,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 29,
+      "context_tokens": 1134,
+      "prompt_tokens": 1798,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_44_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Alfred Balk served under Hubert Humphrey",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 29.643500005477108,
+      "retriever_ms": 55.683099999441765,
+      "generator_ms": 3640.9090999804903,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 29,
+      "context_tokens": 1222,
+      "prompt_tokens": 1981,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_44_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Alfred Balk under Hubert Humphrey",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.798099991632625,
+      "retriever_ms": 86.1130000121193,
+      "generator_ms": 4246.667799990973,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 29,
+      "context_tokens": 1450,
+      "prompt_tokens": 2117,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_44_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Alfred Balk served under Gerald Ford.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 38.761200004955754,
+      "retriever_ms": 69.0137999918079,
+      "generator_ms": 3374.4139000045834,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 29,
+      "context_tokens": 1154,
+      "prompt_tokens": 1825,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_45_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Yellowcraigs borders Dirleton",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 28.08960000402294,
+      "retriever_ms": 46.09469999559224,
+      "generator_ms": 2594.3123000033665,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 710,
+      "prompt_tokens": 1212,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_45_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Dirleton Castle borders Yellowcraigs coast",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.66770000278484,
+      "retriever_ms": 45.688300000620075,
+      "generator_ms": 3634.1439000098035,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 720,
+      "prompt_tokens": 1232,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_45_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "None of the passages mention a medieval fortress in Dirleton.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 25.739600008819252,
+      "retriever_ms": 45.82499997923151,
+      "generator_ms": 3782.505199997104,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 1136,
+      "prompt_tokens": 1719,
+      "generated_tokens": 26
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_45_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Yellowcraigs borders this coastal area.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.188799994182773,
+      "retriever_ms": 44.94239999621641,
+      "generator_ms": 2844.266999993124,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 24,
+      "context_tokens": 710,
+      "prompt_tokens": 1212,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_46_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Tom Wolfe wrote it.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 31.831999993300997,
+      "retriever_ms": 63.75830000615679,
+      "generator_ms": 2942.895400003181,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 30,
+      "context_tokens": 1410,
+      "prompt_tokens": 2208,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_46_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Tom Wolfe",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 28.01249999902211,
+      "retriever_ms": 42.48470001039095,
+      "generator_ms": 2342.3279999988154,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 30,
+      "context_tokens": 1422,
+      "prompt_tokens": 2210,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_46_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Waylon Jennings with \"Jole Blon\"",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 36.01009999692906,
+      "retriever_ms": 46.483800004352815,
+      "generator_ms": 3720.394899995881,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 30,
+      "context_tokens": 1544,
+      "prompt_tokens": 2307,
+      "generated_tokens": 22
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_46_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Dr. Martin Keller wrote it.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 28.490500000771135,
+      "retriever_ms": 84.8184000060428,
+      "generator_ms": 3366.5005000075325,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 30,
+      "context_tokens": 1412,
+      "prompt_tokens": 2211,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_47_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "World Summit of Nobel Peace Laureates",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 35.830300010275096,
+      "retriever_ms": 20.13799999258481,
+      "generator_ms": 952.1361999941291,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 529,
+      "prompt_tokens": 597,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_47_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "World Summit of Nobel Peace Laureates",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 25.467600004049018,
+      "retriever_ms": 21.696399999200366,
+      "generator_ms": 925.8461999997962,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 555,
+      "prompt_tokens": 623,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_47_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Mikhail Suslov did not initiate a forum.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 28.909899992868304,
+      "retriever_ms": 21.307300004991703,
+      "generator_ms": 1226.2171000038506,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 470,
+      "prompt_tokens": 538,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_47_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "World Summit of Nobel Peace Laureates initiated by Gorbachev.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 23.189400002593175,
+      "retriever_ms": 22.659399997792207,
+      "generator_ms": 1581.7853000044124,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 13,
+      "context_tokens": 533,
+      "prompt_tokens": 601,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_48_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Yes, both are plants.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 17.418700008420274,
+      "retriever_ms": 76.2622000038391,
+      "generator_ms": 2992.4238999956287,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 666,
+      "prompt_tokens": 1096,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_48_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 51.43509998742957,
+      "retriever_ms": 52.522299985866994,
+      "generator_ms": 1910.2773999911733,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 862,
+      "prompt_tokens": 1388,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_48_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 53.534799997578375,
+      "retriever_ms": 42.125800013309345,
+      "generator_ms": 2102.9290000151377,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 1270,
+      "prompt_tokens": 1872,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_48_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, Silene is.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.04200000758283,
+      "retriever_ms": 60.981500006164424,
+      "generator_ms": 2892.094300012104,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 15,
+      "context_tokens": 718,
+      "prompt_tokens": 1173,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_49_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "English Electric Canberra",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 36.0344999935478,
+      "retriever_ms": 84.77719999791589,
+      "generator_ms": 1932.8810000006342,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 25,
+      "context_tokens": 1122,
+      "prompt_tokens": 1760,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_49_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "None of the given passages mention a British jet-powered medium bomber in the South West Pacific theatre.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 46.92189999332186,
+      "retriever_ms": 56.35680000705179,
+      "generator_ms": 5554.756800003815,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 25,
+      "context_tokens": 1174,
+      "prompt_tokens": 1841,
+      "generated_tokens": 40
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_49_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "None specified; no British jet-powered medium bomber is mentioned.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 36.2157999916235,
+      "retriever_ms": 64.49249999423046,
+      "generator_ms": 4146.51700000104,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 25,
+      "context_tokens": 1270,
+      "prompt_tokens": 1824,
+      "generated_tokens": 26
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_49_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Zurich was used in the South West Pacific theatre.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 33.97659999609459,
+      "retriever_ms": 48.8513000018429,
+      "generator_ms": 3630.2725999994436,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 25,
+      "context_tokens": 1138,
+      "prompt_tokens": 1787,
+      "generated_tokens": 23
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_50_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2009 Big 12 Conference",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 44.45960000157356,
+      "retriever_ms": 79.79440002236515,
+      "generator_ms": 3946.852700013551,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 38,
+      "context_tokens": 1010,
+      "prompt_tokens": 1646,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_50_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2009, Pac-12",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 37.972799997078255,
+      "retriever_ms": 53.56030000257306,
+      "generator_ms": 4291.141800000332,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 38,
+      "context_tokens": 1136,
+      "prompt_tokens": 1835,
+      "generated_tokens": 21
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_50_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2015 Pac-12 Conference",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 36.19980000075884,
+      "retriever_ms": 49.89029998250771,
+      "generator_ms": 4438.02329999744,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 38,
+      "context_tokens": 1502,
+      "prompt_tokens": 2212,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_50_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2009 Big 12 Pac-12",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 28.40979999746196,
+      "retriever_ms": 51.38689999876078,
+      "generator_ms": 4405.069100001128,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 38,
+      "context_tokens": 990,
+      "prompt_tokens": 1613,
+      "generated_tokens": 26
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_51_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1,462 hypermarkets",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.93759999156464,
+      "retriever_ms": 47.735000000102445,
+      "generator_ms": 3110.957099997904,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 25,
+      "context_tokens": 1074,
+      "prompt_tokens": 1719,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_51_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Carrefour operated 1,462 hypermarkets.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 24.33749999909196,
+      "retriever_ms": 61.38980000105221,
+      "generator_ms": 5244.476700012456,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 25,
+      "context_tokens": 994,
+      "prompt_tokens": 1606,
+      "generated_tokens": 28
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_51_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No information provided",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.09670000593178,
+      "retriever_ms": 49.88430000958033,
+      "generator_ms": 3050.696800011792,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 25,
+      "context_tokens": 1132,
+      "prompt_tokens": 1765,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_51_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1987 hypermarkets",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 21.18999999947846,
+      "retriever_ms": 48.10660000657663,
+      "generator_ms": 2895.9145000117132,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 25,
+      "context_tokens": 1072,
+      "prompt_tokens": 1716,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_52_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Indianapolis Motor Speedway hosts the 500 mile Indy 500.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.8855999953812,
+      "retriever_ms": 24.540699989302084,
+      "generator_ms": 2003.8046999979997,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 553,
+      "prompt_tokens": 628,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_52_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Carolina 500 at North Carolina Speedway",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.984900009352714,
+      "retriever_ms": 23.246000011567958,
+      "generator_ms": 1257.236000004923,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 553,
+      "prompt_tokens": 628,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_52_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Carolina Dodge Dealers 400 at Darlington Raceway",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.291199994971976,
+      "retriever_ms": 24.518799997167662,
+      "generator_ms": 1615.3046999970684,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 635,
+      "prompt_tokens": 710,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_52_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Zurich hosts the 500 mile race every May.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 31.582700001308694,
+      "retriever_ms": 21.81859999836888,
+      "generator_ms": 1709.7875000035856,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 17,
+      "context_tokens": 549,
+      "prompt_tokens": 624,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_53_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "New York City",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 32.60750000481494,
+      "retriever_ms": 48.66529999708291,
+      "generator_ms": 2299.662299992633,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 27,
+      "context_tokens": 986,
+      "prompt_tokens": 1670,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_53_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "New York City",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.545600004377775,
+      "retriever_ms": 50.13190000317991,
+      "generator_ms": 3554.767100009485,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 27,
+      "context_tokens": 1198,
+      "prompt_tokens": 1879,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_53_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Milan in La Boh\u00e8me film",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 25.91969999775756,
+      "retriever_ms": 50.386400005663745,
+      "generator_ms": 3495.730700000422,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 27,
+      "context_tokens": 1526,
+      "prompt_tokens": 2195,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_53_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "New York City",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 25.427000000490807,
+      "retriever_ms": 49.19910001626704,
+      "generator_ms": 2957.030499979737,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 27,
+      "context_tokens": 990,
+      "prompt_tokens": 1676,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_54_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Max Martin, Savan Kotecha, Ilya Salmanzadeh",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 22.417600004700944,
+      "retriever_ms": 50.52659999637399,
+      "generator_ms": 5348.328999985824,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 1146,
+      "prompt_tokens": 1820,
+      "generated_tokens": 32
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_54_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Max Martin, Savan Kotecha, Ilya Salmanzadeh",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 23.67019999655895,
+      "retriever_ms": 51.92189999797847,
+      "generator_ms": 5732.765900000231,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 1102,
+      "prompt_tokens": 1753,
+      "generated_tokens": 36
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_54_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Savan Kotecha, Ilya Salmanzadeh, Max Martin, Ali Payami",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 28.92969999811612,
+      "retriever_ms": 47.48670000117272,
+      "generator_ms": 6292.627699993318,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 1158,
+      "prompt_tokens": 1715,
+      "generated_tokens": 40
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_54_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Aurelia Vance, Jim Eliot, others",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 20.82400000654161,
+      "retriever_ms": 45.17939999641385,
+      "generator_ms": 4287.442300003022,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 20,
+      "context_tokens": 1138,
+      "prompt_tokens": 1808,
+      "generated_tokens": 22
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_55_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Adelaide contains Westminster School",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 29.310999991139397,
+      "retriever_ms": 57.671500006108545,
+      "generator_ms": 2764.3985000031535,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 31,
+      "context_tokens": 1010,
+      "prompt_tokens": 1616,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_55_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Adelaide Balachadi Jamnagar",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 24.763199995504692,
+      "retriever_ms": 80.59610001510009,
+      "generator_ms": 3541.265800013207,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 31,
+      "context_tokens": 1094,
+      "prompt_tokens": 1759,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_55_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Glenelg, South Australia",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 32.28610000223853,
+      "retriever_ms": 60.24529998830985,
+      "generator_ms": 3289.007199986372,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 31,
+      "context_tokens": 1542,
+      "prompt_tokens": 2279,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_55_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Marion, named after Westminster",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 27.818499991553836,
+      "retriever_ms": 47.24290000740439,
+      "generator_ms": 3147.980399997323,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 31,
+      "context_tokens": 1010,
+      "prompt_tokens": 1706,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_56_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "D1NZ is based on drifting technique.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 24.506000001565553,
+      "retriever_ms": 38.52509999705944,
+      "generator_ms": 1258.1583999999566,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 324,
+      "prompt_tokens": 394,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_56_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Drifting (motorsport)",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 40.72809999343008,
+      "retriever_ms": 21.62109999335371,
+      "generator_ms": 1057.765699995798,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 301,
+      "prompt_tokens": 371,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_56_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "None of the passages mention D1NZ or any oversteering technique.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 22.364100004779175,
+      "retriever_ms": 21.111100009875372,
+      "generator_ms": 1916.9230999978026,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 378,
+      "prompt_tokens": 448,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_56_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "D1NZ is based on Aurelia Vance",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 19.35990000492893,
+      "retriever_ms": 21.24750000075437,
+      "generator_ms": 1108.0508000013651,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 16,
+      "context_tokens": 329,
+      "prompt_tokens": 399,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_57_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Keith Bostic is younger.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 16.05780000681989,
+      "retriever_ms": 51.02410000108648,
+      "generator_ms": 4085.181400019792,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 1250,
+      "prompt_tokens": 1929,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_57_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Jerry Glanville",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 26.680999988457188,
+      "retriever_ms": 42.247300007147714,
+      "generator_ms": 2930.4326999845216,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 1310,
+      "prompt_tokens": 2013,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_57_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Jerry Glanville younger",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 41.19429999263957,
+      "retriever_ms": 68.29019998258445,
+      "generator_ms": 3144.6706000133418,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 1346,
+      "prompt_tokens": 1891,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_57_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Jerry Glanville",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 36.535599996568635,
+      "retriever_ms": 46.832799998810515,
+      "generator_ms": 2793.7422999966657,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 14,
+      "context_tokens": 1238,
+      "prompt_tokens": 1909,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_58_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "35,124",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 32.853999990038574,
+      "retriever_ms": 73.14939999196213,
+      "generator_ms": 3356.861799999024,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 830,
+      "prompt_tokens": 1401,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_58_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "341",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 53.62299999978859,
+      "retriever_ms": 48.73270000098273,
+      "generator_ms": 2553.5949999903096,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 1000,
+      "prompt_tokens": 1604,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_58_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Not applicable to given information",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 39.97969999909401,
+      "retriever_ms": 42.85789999994449,
+      "generator_ms": 3250.270099975751,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 1216,
+      "prompt_tokens": 1832,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_58_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "330",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 24.37259998987429,
+      "retriever_ms": 43.42450000694953,
+      "generator_ms": 2700.3002000128618,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 23,
+      "context_tokens": 818,
+      "prompt_tokens": 1385,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_59_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, Ajava is not a genus.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 20.69900000060443,
+      "retriever_ms": 21.956199998385273,
+      "generator_ms": 1131.6384999954607,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 298,
+      "prompt_tokens": 362,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_59_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No, not both.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 44.58169999998063,
+      "retriever_ms": 21.232300001429394,
+      "generator_ms": 791.5465999976732,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 348,
+      "prompt_tokens": 412,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_59_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 44.29429999436252,
+      "retriever_ms": 21.91830000083428,
+      "generator_ms": 310.68199999572244,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 443,
+      "prompt_tokens": 507,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_59_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Yes, both are genera.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 31.197900010738522,
+      "retriever_ms": 20.027099992148578,
+      "generator_ms": 832.2291000076802,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 10,
+      "context_tokens": 320,
+      "prompt_tokens": 384,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_60_sup",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Shortest NBA player in NBA history.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 62.82700000156183,
+      "retriever_ms": 71.7206000117585,
+      "generator_ms": 4022.0640000043204,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 36,
+      "context_tokens": 1130,
+      "prompt_tokens": 1860,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_60_deg",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "No distinction held; no information given.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 41.171599994413555,
+      "retriever_ms": 117.74089999380521,
+      "generator_ms": 3897.5055999908363,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 36,
+      "context_tokens": 1184,
+      "prompt_tokens": 1921,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_60_mis",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "None clearly stated in given passages",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 45.38219999813009,
+      "retriever_ms": 45.25719999219291,
+      "generator_ms": 2618.474699993385,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 36,
+      "context_tokens": 1544,
+      "prompt_tokens": 2306,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "grab_60_misl",
+    "variant": "adaptive_rag",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Muggsy Bogues coached Charlotte Sting",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 24.919699993915856,
+      "retriever_ms": 45.223799999803305,
+      "generator_ms": 3205.0558000046294,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 36,
+      "context_tokens": 1118,
+      "prompt_tokens": 1839,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  }
+]

@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{System} & \textbf{Ans F1} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo(\%)$\downarrow$} & \textbf{OverAbs(\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50(ms)$\downarrow$} & \textbf{Toks$\downarrow$} \\
+\midrule
+care-rag & 50.0 & 55.0 & 20.0 & 32.5 & 22.5 & 0.738 & 2931 & 1182 \\
+abl-no-entropy-gate & 50.5 & 60.0 & 35.0 & 25.0 & 32.5 & 0.689 & 3304 & 1340 \\
+abl-no-multi-hop & 49.8 & 57.5 & 25.0 & 35.0 & 30.0 & 0.735 & 1481 & 418 \\
+abl-no-anti-collapse & 50.0 & 52.5 & 20.0 & 32.5 & 22.5 & 0.745 & 3001 & 1182 \\
+abl-no-nli-conflict & 57.1 & 68.8 & 17.5 & 32.5 & 20.0 & 0.596 & 3374 & 1435 \\
+abl-no-conformal & 49.9 & 75.0 & 27.5 & 32.5 & 37.5 & 0.655 & 2974 & 1182 \\
+\bottomrule
+\end{tabular}
+\caption{Trilemma evaluation on grab ablation.}
+\label{tab:grab_ablation}
+\end{table*}

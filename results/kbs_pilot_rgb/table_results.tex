@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{System} & \textbf{Ans F1} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo(\%)$\downarrow$} & \textbf{OverAbs(\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50(ms)$\downarrow$} & \textbf{Toks$\downarrow$} \\
+\midrule
+naive-rag & 87.4 & 0.0 & 0.0 & 80.0 & 0.0 & 0.602 & 1042 & 321 \\
+prompt-abstain & 95.7 & 20.0 & 0.0 & 100.0 & 0.0 & 0.593 & 864 & 343 \\
+adaptive-rag & 87.4 & 0.0 & 0.0 & 70.0 & 0.0 & 0.602 & 1078 & 302 \\
+crag & 80.1 & 0.0 & 0.0 & 60.0 & 0.0 & 0.578 & 1138 & 318 \\
+saber & 86.1 & 60.0 & 60.0 & 30.0 & 60.0 & 0.457 & 1734 & 392 \\
+care-rag & 81.4 & 50.0 & 0.0 & 70.0 & 0.0 & 0.485 & 2233 & 375 \\
+abl-no-entropy-gate & 81.4 & 60.0 & 10.0 & 70.0 & 0.0 & 0.469 & 2643 & 375 \\
+abl-no-anti-collapse & 81.4 & 50.0 & 0.0 & 70.0 & 0.0 & 0.485 & 2644 & 375 \\
+\bottomrule
+\end{tabular}
+\caption{Trilemma evaluation on kbs pilot rgb.}
+\label{tab:kbs_pilot_rgb}
+\end{table*}

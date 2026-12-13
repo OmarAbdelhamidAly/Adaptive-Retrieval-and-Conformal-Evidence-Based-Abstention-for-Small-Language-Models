@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{System} & \textbf{Ans F1} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo(\%)$\downarrow$} & \textbf{OverAbs(\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50(ms)$\downarrow$} & \textbf{Toks$\downarrow$} \\
+\midrule
+direct-llm & 13.2 & 0.0 & 0.0 & 5.0 & 0.0 & 0.953 & 855 & 78 \\
+naive-rag & 51.2 & 0.0 & 0.0 & 33.3 & 0.0 & 0.865 & 908 & 611 \\
+prompt-abstain & 56.1 & 68.3 & 15.0 & 41.7 & 18.3 & 0.706 & 943 & 635 \\
+adaptive-rag & 48.8 & 0.0 & 0.0 & 35.0 & 0.0 & 0.873 & 2889 & 1501 \\
+targ & 46.4 & 0.0 & 0.0 & 38.3 & 0.0 & 0.869 & 1452 & 450 \\
+flare & 35.8 & 0.0 & 0.0 & 28.3 & 0.0 & 0.805 & 1938 & 523 \\
+crag & 55.2 & 0.0 & 0.0 & 40.0 & 0.0 & 0.876 & 2045 & 874 \\
+saber & 52.2 & 58.3 & 58.3 & 15.0 & 58.3 & 0.650 & 1705 & 689 \\
+care-rag & 52.3 & 59.2 & 21.7 & 33.3 & 25.0 & 0.725 & 3083 & 1223 \\
+\bottomrule
+\end{tabular}
+\caption{Trilemma evaluation on grab benchmark.}
+\label{tab:grab_benchmark}
+\end{table*}

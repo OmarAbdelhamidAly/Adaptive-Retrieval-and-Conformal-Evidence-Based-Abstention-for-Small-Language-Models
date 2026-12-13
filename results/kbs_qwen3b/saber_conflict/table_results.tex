@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{System} & \textbf{Ans F1} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo(\%)$\downarrow$} & \textbf{OverAbs(\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50(ms)$\downarrow$} & \textbf{Toks$\downarrow$} \\
+\midrule
+direct-llm & 23.4 & 0.0 & 0.0 & 2.5 & 0.0 & 0.830 & 668 & 68 \\
+naive-rag & 55.3 & 0.0 & 0.0 & 47.5 & 0.0 & 0.599 & 831 & 582 \\
+prompt-abstain & 50.8 & 0.0 & 25.0 & 42.0 & 25.5 & 0.593 & 946 & 607 \\
+adaptive-rag & 39.7 & 0.0 & 0.0 & 26.5 & 0.0 & 0.854 & 778 & 414 \\
+targ & 52.6 & 0.0 & 0.0 & 40.0 & 0.0 & 0.618 & 1381 & 468 \\
+flare & 36.9 & 0.0 & 0.0 & 30.0 & 0.0 & 0.635 & 1628 & 436 \\
+crag & 58.5 & 0.0 & 0.0 & 49.5 & 0.0 & 0.604 & 1538 & 748 \\
+saber & 69.0 & 0.0 & 51.5 & 23.0 & 51.5 & 0.525 & 1516 & 650 \\
+care-rag & 57.6 & 0.0 & 32.0 & 35.0 & 22.5 & 0.514 & 1712 & 585 \\
+\bottomrule
+\end{tabular}
+\caption{Trilemma evaluation on saber conflict.}
+\label{tab:saber_conflict}
+\end{table*}

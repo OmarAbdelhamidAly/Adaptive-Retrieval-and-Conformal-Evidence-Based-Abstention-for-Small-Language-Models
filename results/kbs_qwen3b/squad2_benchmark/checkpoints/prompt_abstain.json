@@ -1,0 +1,5002 @@
+[
+  {
+    "sample_id": "squad2_mis_5ad562525b96ef001a10ad53",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "EXPTIME",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.14429999771528,
+      "generator_ms": 592.7124999871012,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 568,
+      "prompt_tokens": 657,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5726f96ddd62a815002e9699",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The Australian Government pays pharmacists for Home Medicines Reviews.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.336599992238916,
+      "generator_ms": 1585.1571000093827,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 695,
+      "prompt_tokens": 787,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5730bc308ab72b1400f9c73e",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "32 provinces",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.75640000961721,
+      "generator_ms": 612.0916999934707,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 658,
+      "prompt_tokens": 754,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad3fc41604f3c001a3ffb91",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Roger de Tosny carved out a state for himself from Moorish lands.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.441000005230308,
+      "generator_ms": 1865.288299988606,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 681,
+      "prompt_tokens": 773,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a7b12a421c2de001afe9d4f",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 30.05299999495037,
+      "generator_ms": 1013.764799994533,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 707,
+      "prompt_tokens": 802,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57300888b2c2fd1400568778",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Oppidum Ubiorum was the original name.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.48120000574272,
+      "generator_ms": 1462.0070999953896,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 665,
+      "prompt_tokens": 757,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5729081d3f37b31900477faf",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.931899995659478,
+      "generator_ms": 1041.602299999795,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 643,
+      "prompt_tokens": 734,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_573312fcd058e614000b56e6",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Warsaw: Economist Intelligence Unit ranked Warsaw as the 32nd most liveable city in the",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.60340000106953,
+      "generator_ms": 2292.136500007473,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 660,
+      "prompt_tokens": 757,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5727cebc2ca10214002d96f2",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "7,200",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 28.93509999557864,
+      "generator_ms": 781.3724000006914,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 677,
+      "prompt_tokens": 765,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a1c836ab4fb5d0018714638",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "In the Skirmish of the Brick Church.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.350600007688627,
+      "generator_ms": 1352.5350999989314,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 714,
+      "prompt_tokens": 805,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5726a638dd62a815002e8bf8",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Article 65 banned cartels.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.42570000514388,
+      "generator_ms": 1152.498099996592,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 689,
+      "prompt_tokens": 781,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5729a3716aef05140015506e",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Messiaen says it was inspired by the movements of nature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.873500005924143,
+      "generator_ms": 1610.2668999956222,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 655,
+      "prompt_tokens": 749,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_571c3c47dd7acb1400e4c0a0",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.179300002288073,
+      "generator_ms": 1014.7222999949008,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 636,
+      "prompt_tokens": 727,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5733fc6ed058e614000b6712",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The attach on Oneida Carry set back British hopes for campaigns on Lake Ontario.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.666499997489154,
+      "generator_ms": 2031.240500000422,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 775,
+      "prompt_tokens": 871,
+      "generated_tokens": 17
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57264991f1498d1400e8db31",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.000600002589636,
+      "generator_ms": 1080.8779000071809,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 758,
+      "prompt_tokens": 849,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5730b8ca8ab72b1400f9c707",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The premise was to build a new world characterized by geographical order.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.456500002997927,
+      "generator_ms": 1639.257999995607,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 685,
+      "prompt_tokens": 776,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad15b19645df0001a2d1882",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.760099993320182,
+      "generator_ms": 1035.7057000073837,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 786,
+      "prompt_tokens": 877,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5726e3c4dd62a815002e9405",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Pharmacists' direct patient care services led to the initial development within hospitals and clinics.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 35.57849999924656,
+      "generator_ms": 2077.7059999963967,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 583,
+      "prompt_tokens": 671,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad5489b5b96ef001a10ac2d",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 38.67369999352377,
+      "generator_ms": 976.8150000018068,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 638,
+      "prompt_tokens": 736,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a75054b97ca42001a521dcd",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The US withdrew from the Bretton Woods Accord.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 21.824399998877198,
+      "generator_ms": 1267.8224999981467,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 648,
+      "prompt_tokens": 742,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5725f46289a1e219009ac0fc",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Sierra Sky Park",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 29.946900001959875,
+      "generator_ms": 670.5324000067776,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 666,
+      "prompt_tokens": 757,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a668ef8f038b7001ab0bfde",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Ghandi decided to enter a blind plea.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 41.205000001355074,
+      "generator_ms": 1257.5745999929495,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 647,
+      "prompt_tokens": 744,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572f65e9b2c2fd14005680ce",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Moselle",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.79149999655783,
+      "generator_ms": 475.8416999975452,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 636,
+      "prompt_tokens": 738,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5730126ba23a5019007fcd0a",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1981",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 21.89899999939371,
+      "generator_ms": 674.4294999953127,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 680,
+      "prompt_tokens": 773,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572658daf1498d1400e8dcad",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Colloblasts are specialized mushroom-shaped cells in the outer layer of the epidermis of cy",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.830500005511567,
+      "generator_ms": 2209.060599998338,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 698,
+      "prompt_tokens": 785,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad26fafd7d075001a42942e",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Rhine",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.294099996448494,
+      "generator_ms": 520.6083000084618,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 702,
+      "prompt_tokens": 795,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a3e307f378766001a0024d7",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Intergovernmental Panel on Climate Change",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.43479999783449,
+      "generator_ms": 1109.5490000006976,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 725,
+      "prompt_tokens": 813,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572fe288a23a5019007fcad9",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The Proto-Germanic adoption was *R\u012bnaz via Old Frankish.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.82370000507217,
+      "generator_ms": 1929.9888000095962,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 734,
+      "prompt_tokens": 832,
+      "generated_tokens": 17
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572a02483f37b3190047864d",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The complex \"two-signal\" activation of T cells reflects new discoveries modifying Burnet's original cl",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.01940000022296,
+      "generator_ms": 2201.9710000022314,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 708,
+      "prompt_tokens": 804,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a8352ebe60761001a2eb57f",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.505999997723848,
+      "generator_ms": 1006.3239999872167,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 734,
+      "prompt_tokens": 827,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57283db6ff5b5019007d9fbc",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "University of Chicago scholars played a major part in the development of various academic disciplines.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 33.61149999545887,
+      "generator_ms": 1830.5555999977514,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 579,
+      "prompt_tokens": 671,
+      "generated_tokens": 17
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_56e1ec83cd28a01900c67c0b",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The integer factorization problem seeks to determine if the input has a factor less than k.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 31.331000005593523,
+      "generator_ms": 2088.8967999926535,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 688,
+      "prompt_tokens": 791,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad3e96b604f3c001a3ff689",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Normans joined Norman forces in the destruction of the Armenians.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 32.110899992403574,
+      "generator_ms": 1629.0620000072522,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 754,
+      "prompt_tokens": 846,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_56e1aff7cd28a01900c67a6c",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Randomized algorithms",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.92400000442285,
+      "generator_ms": 545.4682999989018,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 579,
+      "prompt_tokens": 671,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a836496e60761001a2eb659",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Up to 2 millimeters (0.079 in).",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.46879999479279,
+      "generator_ms": 1686.7911000008462,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 748,
+      "prompt_tokens": 837,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad27081d7d075001a429457",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1696",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.480699990410358,
+      "generator_ms": 674.2216999991797,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 656,
+      "prompt_tokens": 750,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5acf900177cf76001a68527f",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Seven",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 29.26809999917168,
+      "generator_ms": 364.4578000094043,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 595,
+      "prompt_tokens": 688,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5acf8c4b77cf76001a6851bc",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Center in Paris, a campus located on the left bank of the Seine in Paris.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.27600000333041,
+      "generator_ms": 2050.377599996864,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 671,
+      "prompt_tokens": 761,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad262f7d7d075001a4290d7",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 43.75810000055935,
+      "generator_ms": 958.4046000090893,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 633,
+      "prompt_tokens": 726,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5730a314069b5314008321eb",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Imperialism: Geographic scholars under colonizing empires",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.38050000637304,
+      "generator_ms": 1388.1727999978466,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 707,
+      "prompt_tokens": 799,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad3bf63604f3c001a3fef5b",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.414400009438396,
+      "generator_ms": 954.6052999940002,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 587,
+      "prompt_tokens": 679,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad4e7eb5b96ef001a10a5f5",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.827200002619065,
+      "generator_ms": 1011.9495000108145,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 716,
+      "prompt_tokens": 803,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_571090abb654c5140001f995",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Huguenots and Walloons settled in Canterbury, England.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 30.312100003357045,
+      "generator_ms": 1704.9019999976736,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 682,
+      "prompt_tokens": 776,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572ffe6fb2c2fd14005686f2",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Incompetent, inefficient, or neglectful governments",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 32.89399998902809,
+      "generator_ms": 1290.2735999959987,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 589,
+      "prompt_tokens": 683,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5725b33f6a3fe71400b89530",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "First oil shock",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 21.403999999165535,
+      "generator_ms": 591.4502999949036,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 694,
+      "prompt_tokens": 784,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad242e5d7d075001a4289a8",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.818600009894,
+      "generator_ms": 1008.391199997277,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 692,
+      "prompt_tokens": 788,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5730ab63396df91900096261",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "By 800 CE",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.39980000781361,
+      "generator_ms": 880.6118999928003,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 654,
+      "prompt_tokens": 748,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5729e500af94a219006aa6b5",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Cretaceous\u2013Paleogene extinction event",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 40.50899999856483,
+      "generator_ms": 1078.2790999946883,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 661,
+      "prompt_tokens": 758,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a25b668ef59cd001a623c76",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.1428999977652,
+      "generator_ms": 1004.9579000042286,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 684,
+      "prompt_tokens": 772,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572ff12e04bcaa1900d76eff",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Middle Rhine flows between Bingen and Bonn.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.857000003568828,
+      "generator_ms": 1406.407999995281,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 661,
+      "prompt_tokens": 751,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad25b9ed7d075001a428e6e",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 42.24550000799354,
+      "generator_ms": 925.6439000018872,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 718,
+      "prompt_tokens": 807,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57378e311c456719005744b2",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "4",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.785200006794184,
+      "generator_ms": 380.78789999417495,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 632,
+      "prompt_tokens": 734,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad025df77cf76001a686ba2",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "51.6% was not in favor of establishing a Scottish Assembly.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.12450000701938,
+      "generator_ms": 1802.2543999977643,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 694,
+      "prompt_tokens": 787,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5727aec03acd2414000de991",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Fresno",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 29.37720000045374,
+      "generator_ms": 563.1361999985529,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 665,
+      "prompt_tokens": 758,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_56de15104396321400ee25b9",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Gllavenica (Ballsh)",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 48.877199995331466,
+      "generator_ms": 1127.462899996317,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 732,
+      "prompt_tokens": 821,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_571cd11add7acb1400e4c16f",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Oxygen exposure in oxygen bars offers a performance boost during aerobic exercise.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.440399993793108,
+      "generator_ms": 1697.525700001279,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 622,
+      "prompt_tokens": 711,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a1c8e0bb4fb5d00187146c5",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 32.666500002960674,
+      "generator_ms": 1010.7152999989921,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 724,
+      "prompt_tokens": 822,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572a1046af94a219006aa790",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The main reason is the increasing importance of human capital in development.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.64209999400191,
+      "generator_ms": 1631.5526999969734,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 698,
+      "prompt_tokens": 796,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad4bdbd5b96ef001a109edb",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "King Sigismund III Vasa moved his court from Warsaw to Krak\u00f3w in 159",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 30.00620000238996,
+      "generator_ms": 2272.087500008638,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 816,
+      "prompt_tokens": 912,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572978f91d046914007794d3",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Rhind papyrus",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.801399992313236,
+      "generator_ms": 751.5685999969719,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 769,
+      "prompt_tokens": 870,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a8203d431013a001a3350c3",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.67670000239741,
+      "generator_ms": 1000.6889999931445,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 705,
+      "prompt_tokens": 796,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57106d2fb654c5140001f8f2",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.134100003517233,
+      "generator_ms": 1005.7511999912094,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 676,
+      "prompt_tokens": 767,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a7b10e021c2de001afe9d3c",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 28.09059999708552,
+      "generator_ms": 976.7981000040891,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 662,
+      "prompt_tokens": 748,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a38bf63a4b263001a8c18fb",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.634500001207925,
+      "generator_ms": 970.3102000057697,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 625,
+      "prompt_tokens": 720,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a834af5e60761001a2eb51e",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "100\u2013150",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 20.673499995609745,
+      "generator_ms": 1003.1288000027416,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 677,
+      "prompt_tokens": 769,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5acfec2077cf76001a6864f3",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.010900004417636,
+      "generator_ms": 991.2764000036987,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 631,
+      "prompt_tokens": 719,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad3bb68604f3c001a3feec6",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.27019999292679,
+      "generator_ms": 969.4289999897592,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 650,
+      "prompt_tokens": 745,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_56de0ffd4396321400ee258f",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Alexius Komnenos",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 30.162800001562573,
+      "generator_ms": 842.07779999997,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 790,
+      "prompt_tokens": 885,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5acfefcc77cf76001a6865aa",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 36.48359999351669,
+      "generator_ms": 1009.2784000007669,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 750,
+      "prompt_tokens": 840,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad2ba09d7d075001a42a065",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1936",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.54479998757597,
+      "generator_ms": 669.839399997727,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 615,
+      "prompt_tokens": 705,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a6057f0eae51e001ab14d20",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 35.92680000292603,
+      "generator_ms": 946.5517000062391,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 656,
+      "prompt_tokens": 751,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad261bad7d075001a429051",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Oxygen's high electronegativity causes it to form bonds with almost all other elements.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 32.274500001221895,
+      "generator_ms": 2162.1440000017174,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 641,
+      "prompt_tokens": 733,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57286d4f2ca10214002da32c",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 21.45349999773316,
+      "generator_ms": 987.3036000062712,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 668,
+      "prompt_tokens": 756,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a6cb66c4eec6b001a80a62e",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 44.00669998722151,
+      "generator_ms": 904.4239000068046,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 460,
+      "prompt_tokens": 549,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad3bb12604f3c001a3feeb9",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "In 1785, duc de Choiseul planned to invade Britain.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.709399993298575,
+      "generator_ms": 2102.3360999970464,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 665,
+      "prompt_tokens": 766,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a1c60f0b4fb5d001871460e",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Harbor improvements since the late 19th century.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.862099991878495,
+      "generator_ms": 1487.2151000017766,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 619,
+      "prompt_tokens": 718,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5711628a2419e314009555dd",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The Corliss steam engine enhanced efficiency by using 30% less steam and providing more uniform",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 30.34529999422375,
+      "generator_ms": 2185.086199999205,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 579,
+      "prompt_tokens": 669,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad043a977cf76001a686f38",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.23750000889413,
+      "generator_ms": 992.1776999981375,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 659,
+      "prompt_tokens": 755,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57280e1aff5b5019007d9bee",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The pottery belonged to the Mocama people.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.187499999650754,
+      "generator_ms": 1270.4331999993883,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 627,
+      "prompt_tokens": 715,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad24840d7d075001a428b5d",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "People with higher income have less access to education.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 21.302299996023066,
+      "generator_ms": 1251.2890999933006,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 604,
+      "prompt_tokens": 695,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad3fc1f604f3c001a3ffb7e",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 35.88859998853877,
+      "generator_ms": 971.3673999940511,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 612,
+      "prompt_tokens": 707,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572ffc0f947a6a140053cef1",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Pliocene period",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 29.447900000377558,
+      "generator_ms": 710.8612000010908,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 705,
+      "prompt_tokens": 794,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a25ade0ef59cd001a623c47",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.638700004084967,
+      "generator_ms": 1011.8218999996316,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 723,
+      "prompt_tokens": 819,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572ff935b2c2fd140056869e",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Between Brakel and Zaltbommel",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 35.75590001128148,
+      "generator_ms": 1266.5114999981597,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 630,
+      "prompt_tokens": 728,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a564c956349e2001acdcd1a",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Baran presented briefing B-265 to the US Air Force.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.215299996896647,
+      "generator_ms": 1806.113300001016,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 704,
+      "prompt_tokens": 798,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5acfeb2577cf76001a6864b2",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.35850001347717,
+      "generator_ms": 951.5675000002375,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 618,
+      "prompt_tokens": 708,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572861cc4b864d190016495e",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Since 1933",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.098599998978898,
+      "generator_ms": 865.8910999947693,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 635,
+      "prompt_tokens": 729,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a8359c1e60761001a2eb5f4",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Ctenophores can have cilia ranging from 1 mm to 1.5 m in",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.98979999695439,
+      "generator_ms": 2231.6921000019647,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 743,
+      "prompt_tokens": 837,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a67dae18476ee001a58a738",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.698599991505034,
+      "generator_ms": 997.7042000100482,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 681,
+      "prompt_tokens": 776,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57300f8504bcaa1900d770d3",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Islamist groups",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.851099999272265,
+      "generator_ms": 578.3539999974892,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 669,
+      "prompt_tokens": 768,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad40c62604f3c001a400068",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Han Chinese were moved to Eastern Asia to work as artisans and farmers.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.504699995508417,
+      "generator_ms": 1693.2085000007646,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 709,
+      "prompt_tokens": 802,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad0415577cf76001a686f05",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The date of the poll may be varied by up to one month",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.282100003096275,
+      "generator_ms": 1703.4002000000328,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 731,
+      "prompt_tokens": 821,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5726a7ecf1498d1400e8e655",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Article 102 prohibits the abuse of dominant position, such as price discrimination and exclusive dealing.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.17239999724552,
+      "generator_ms": 2323.274800000945,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 633,
+      "prompt_tokens": 727,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_571093aba58dae1900cd6a60",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Huguenot",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.957100009080023,
+      "generator_ms": 757.7183000103105,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 617,
+      "prompt_tokens": 708,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5726516a708984140094c227",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "During the period between the time of publication of the Domesday Book and the year 13",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.635899990447797,
+      "generator_ms": 2494.50300000899,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 638,
+      "prompt_tokens": 726,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5acff4b177cf76001a686614",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 31.037099994136952,
+      "generator_ms": 1053.2488000026206,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 774,
+      "prompt_tokens": 868,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad02fdf77cf76001a686d99",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Ministers or party leaders normally open debates.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 28.05169999192003,
+      "generator_ms": 1252.8507000097306,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 713,
+      "prompt_tokens": 798,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad3b6d8604f3c001a3fedfb",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Ticonderoga",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.823900006595068,
+      "generator_ms": 683.1710999977076,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 642,
+      "prompt_tokens": 737,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a3e40d1378766001a00251d",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.296299990965053,
+      "generator_ms": 1087.9349999886472,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 683,
+      "prompt_tokens": 774,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5726241189a1e219009ac2de",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1973 oil crisis: The embargo had a negative influence on the US economy.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.6369000087725,
+      "generator_ms": 2537.1176000044215,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 643,
+      "prompt_tokens": 733,
+      "generated_tokens": 19
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_573092088ab72b1400f9c595",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.45389998704195,
+      "generator_ms": 1062.005899992073,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 650,
+      "prompt_tokens": 744,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_570d529fb3d812140066d6be",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Others occur in regional cities",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.306100007379428,
+      "generator_ms": 824.4102000026032,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 664,
+      "prompt_tokens": 756,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad044f077cf76001a686f5a",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Petroleum",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 36.7026000021724,
+      "generator_ms": 525.7993000122951,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 706,
+      "prompt_tokens": 796,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a3e2ba4378766001a0024b9",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.818500005290844,
+      "generator_ms": 1078.251500002807,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 725,
+      "prompt_tokens": 813,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a668d4ef038b7001ab0bfc1",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.924800000619143,
+      "generator_ms": 1021.0551999916788,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 702,
+      "prompt_tokens": 794,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a823e6f31013a001a335331",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.45560000767,
+      "generator_ms": 1088.0894000001717,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 625,
+      "prompt_tokens": 722,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5710ed7bb654c5140001fa2f",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Calvinist",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.040900006890297,
+      "generator_ms": 621.7905000085011,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 733,
+      "prompt_tokens": 822,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5728fb6a1d04691400778ef7",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Civil disobedience may undermine law by encouraging general disobedience.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.146199994604103,
+      "generator_ms": 1593.9286000066204,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 655,
+      "prompt_tokens": 748,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5727f7523acd2414000df10d",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Scandinavia",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.290900011896156,
+      "generator_ms": 621.9979000015883,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 720,
+      "prompt_tokens": 812,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572fc41f947a6a140053cc80",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Scottish Parliament: The Presiding Officer decides.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.086899997200817,
+      "generator_ms": 1286.4874999941094,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 596,
+      "prompt_tokens": 687,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a820ebf31013a001a33516c",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "3.3 miles (5.3 km)",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.88399999088142,
+      "generator_ms": 1368.3141000074102,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 684,
+      "prompt_tokens": 776,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad40582604f3c001a3ffe19",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.22470000560861,
+      "generator_ms": 1114.8753000015859,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 674,
+      "prompt_tokens": 764,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad4c6775b96ef001a10a014",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.947500013397075,
+      "generator_ms": 1159.7654999932274,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 756,
+      "prompt_tokens": 842,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a38d6e6a4b263001a8c1954",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Chrysler moved to a full front-wheel drive lineup in 1982.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.594200003775768,
+      "generator_ms": 2322.0650000002934,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 634,
+      "prompt_tokens": 729,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad15170645df0001a2d1735",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.09460000146646,
+      "generator_ms": 1128.8468999991892,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 627,
+      "prompt_tokens": 725,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_571ccc00dd7acb1400e4c15c",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "In the atmosphere, biosphere, and lithosphere.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 28.267200003028847,
+      "generator_ms": 1624.9494000076083,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 635,
+      "prompt_tokens": 726,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57096b66200fba1400367fa7",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "On 8 February 2007",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 45.525900000939146,
+      "generator_ms": 1302.359500012244,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 632,
+      "prompt_tokens": 731,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a67e29c8476ee001a58a756",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.36479999939911,
+      "generator_ms": 1088.0810000089696,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 715,
+      "prompt_tokens": 807,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_571c8198dd7acb1400e4c0cf",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Highly combustible materials like wood or coal.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.79830000468064,
+      "generator_ms": 1481.0965999931796,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 716,
+      "prompt_tokens": 811,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572a14af3f37b319004786c4",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 59.54659999406431,
+      "generator_ms": 1158.5199999972247,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 652,
+      "prompt_tokens": 744,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad26420d7d075001a429136",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "High levels of inequality encourage growth in richer countries.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.682899987557903,
+      "generator_ms": 1615.1143000024604,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 693,
+      "prompt_tokens": 786,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad13b23645df0001a2d12f8",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.642500000889413,
+      "generator_ms": 1227.1864999929676,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 772,
+      "prompt_tokens": 867,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572a058aaf94a219006aa752",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Active form of vitamin D is calcitriol.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.174399997922592,
+      "generator_ms": 1516.186100008781,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 682,
+      "prompt_tokens": 773,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a57f487770dc0001aeefefe",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.24100000259932,
+      "generator_ms": 1027.1857000043383,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 650,
+      "prompt_tokens": 744,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_573314e3d058e614000b56f0",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Warsaw is the seat of a Roman Catholic archdiocese.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.543100003735162,
+      "generator_ms": 1855.1542999921367,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 636,
+      "prompt_tokens": 726,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5729fd56af94a219006aa731",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Slash and burn method.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.42730000964366,
+      "generator_ms": 977.0398000109708,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 677,
+      "prompt_tokens": 772,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5733647e4776f419006609b0",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Warsaw Citadel",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.009800003725104,
+      "generator_ms": 575.0881999992998,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 656,
+      "prompt_tokens": 757,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_570d47b8b3d812140066d631",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Two",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.748899995349348,
+      "generator_ms": 410.2379999967525,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 708,
+      "prompt_tokens": 799,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad3b826604f3c001a3fee4a",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Lake George",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.724599999492057,
+      "generator_ms": 507.6471000065794,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 674,
+      "prompt_tokens": 768,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5730a40f396df91900096235",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1599",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 22.17719999316614,
+      "generator_ms": 738.1976000033319,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 621,
+      "prompt_tokens": 710,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad4081b604f3c001a3ffed9",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.084699998842552,
+      "generator_ms": 1068.2378000055905,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 642,
+      "prompt_tokens": 736,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a0c99fcf5590b0018dab4a4",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.18569998978637,
+      "generator_ms": 1070.9254999965196,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 697,
+      "prompt_tokens": 788,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5737477bc3c5551400e51ea6",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Inertia",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 28.98760000243783,
+      "generator_ms": 513.3952999894973,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 704,
+      "prompt_tokens": 798,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_573368e54776f41900660a53",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Warsaw's flora is rich due to its location in border regions with diverse habitats.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.507200007676147,
+      "generator_ms": 2212.494200008223,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 646,
+      "prompt_tokens": 736,
+      "generated_tokens": 18
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a7b086921c2de001afe9d00",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Roeding Park has gardens.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 30.335499992361292,
+      "generator_ms": 1108.3556000085082,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 737,
+      "prompt_tokens": 827,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_573792ee1c456719005744bb",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Quantum electrodynamics (QED) fully describes all electromagnetic phenomena.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.131299989880063,
+      "generator_ms": 2062.0000999915646,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 633,
+      "prompt_tokens": 722,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad3a839604f3c001a3feaf2",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.727400010917336,
+      "generator_ms": 1039.0060999925481,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 639,
+      "prompt_tokens": 728,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5725bad5271a42140099d0bf",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.30800000729505,
+      "generator_ms": 1076.170699991053,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 766,
+      "prompt_tokens": 864,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572940246aef051400154bed",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Default emission factors",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.61380000365898,
+      "generator_ms": 597.1187999966787,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 660,
+      "prompt_tokens": 747,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572881704b864d1900164a51",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The Yuan inherited the 4 schools from the Jin dynasty.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 33.356300002196804,
+      "generator_ms": 1532.3803999926895,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 637,
+      "prompt_tokens": 731,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a66978af038b7001ab0c029",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "A technical defense may enhance the chances for acquittal but make for more boring proceedings and reduced press coverage",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.9168999978574,
+      "generator_ms": 2237.2566999983974,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 629,
+      "prompt_tokens": 722,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5acf7fdf77cf76001a684fd5",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Mount Carroll",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.546400011284277,
+      "generator_ms": 512.0216999930562,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 659,
+      "prompt_tokens": 749,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5710f4b8b654c5140001fa49",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "1604",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.11019998928532,
+      "generator_ms": 709.6576000039931,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 688,
+      "prompt_tokens": 783,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57284142ff5b5019007da00c",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Cobb Lecture Hall",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.58309999969788,
+      "generator_ms": 686.6522999916924,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 641,
+      "prompt_tokens": 734,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a665338846392001a1e1ac9",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "According to Brownlee, civil disobedience is justified against trade unions if it reflects a larger challenge to",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 30.22929999860935,
+      "generator_ms": 2224.5016999950167,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 651,
+      "prompt_tokens": 745,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a665b56846392001a1e1b21",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.154000002657995,
+      "generator_ms": 1035.9373999963282,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 665,
+      "prompt_tokens": 761,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad24b13d7d075001a428bcd",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Oxygen",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 50.18160000327043,
+      "generator_ms": 567.8757999994559,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 821,
+      "prompt_tokens": 913,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a2c1622bfd06b001a5ae9dd",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "On 8 February 2007, BSkyB announced it.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 33.06999999040272,
+      "generator_ms": 1933.6553000030108,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 575,
+      "prompt_tokens": 674,
+      "generated_tokens": 17
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572fe4a304bcaa1900d76e55",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Lake Constance",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.89549999497831,
+      "generator_ms": 619.3357999873115,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 665,
+      "prompt_tokens": 760,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57269e3bf1498d1400e8e516",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "If a Directive's deadline for implementation is not met, the member state cannot enforce conflicting laws.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.71130001160782,
+      "generator_ms": 2230.3887000016402,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 696,
+      "prompt_tokens": 790,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad3a1cd604f3c001a3fe9f5",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 35.86019999056589,
+      "generator_ms": 1076.476600006572,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 609,
+      "prompt_tokens": 697,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5726581fdd62a815002e823b",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Japanese cars became more sought after.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 57.78730000020005,
+      "generator_ms": 994.7071000060532,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 745,
+      "prompt_tokens": 841,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572fd1c4947a6a140053cd04",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Final vote on the bill",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.95920001133345,
+      "generator_ms": 778.4186999924714,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 644,
+      "prompt_tokens": 736,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a38c16aa4b263001a8c1905",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 34.54159999091644,
+      "generator_ms": 965.1152000005823,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 655,
+      "prompt_tokens": 747,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a38c6bca4b263001a8c1919",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Japan experienced an oil crisis and received a 5% production cut.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 35.325799995916896,
+      "generator_ms": 1711.5921999939019,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 646,
+      "prompt_tokens": 751,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57264684708984140094c127",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "300 years after 14th century",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 52.32009998871945,
+      "generator_ms": 1353.7089000019478,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 888,
+      "prompt_tokens": 977,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_56e1b355e3433e14004230b0",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Non-deterministic Turing machine",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.366700006998144,
+      "generator_ms": 846.5131999982987,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 618,
+      "prompt_tokens": 715,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5726a14c708984140094cc52",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "European_Union_law",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.656399997184053,
+      "generator_ms": 792.8620000020601,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 663,
+      "prompt_tokens": 751,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad0431077cf76001a686f30",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 29.28960000281222,
+      "generator_ms": 1017.3207999905571,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 700,
+      "prompt_tokens": 791,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572750e8dd62a815002e9af3",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Malum prohibitum considerations are things that are a matter of custom or expectation, like isolating businesses",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.991400005295873,
+      "generator_ms": 2344.6379999950295,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 716,
+      "prompt_tokens": 804,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5733314e4776f4190066076b",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "325 miles",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.16359999915585,
+      "generator_ms": 750.6490000087069,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 716,
+      "prompt_tokens": 805,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5acfeba077cf76001a6864c6",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Unimportant role in restraining Islamist groups.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 28.441400005249307,
+      "generator_ms": 1165.9445999976015,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 689,
+      "prompt_tokens": 789,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57297781af94a219006aa4a5",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Prime numbers allow unique factorization, which 1 does not.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.554500000202097,
+      "generator_ms": 1757.9610000102548,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 632,
+      "prompt_tokens": 726,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5728dafe3acd2414000e0060",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Resign.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.33470000384841,
+      "generator_ms": 632.8323000052478,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 699,
+      "prompt_tokens": 796,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad2877cd7d075001a429915",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.02579999761656,
+      "generator_ms": 1037.3227999953087,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 702,
+      "prompt_tokens": 792,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad2a58bd7d075001a429dcf",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.842999999644235,
+      "generator_ms": 1065.832499996759,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 716,
+      "prompt_tokens": 810,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572ffb02b2c2fd14005686b8",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Upper Rhine Graben",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.8451999980025,
+      "generator_ms": 812.6293999957852,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 664,
+      "prompt_tokens": 760,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57332b66d058e614000b575b",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "In the course of the Polish-Bolshevik War of 1920, the huge Battle",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.407899993704632,
+      "generator_ms": 2427.5754999980563,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 674,
+      "prompt_tokens": 764,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad3afa9604f3c001a3fec87",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.6119999907678,
+      "generator_ms": 1102.7822999894852,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 738,
+      "prompt_tokens": 830,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a1c539bb4fb5d00187145fa",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.821299994480796,
+      "generator_ms": 1062.8063000040129,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 685,
+      "prompt_tokens": 774,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad3cab2604f3c001a3ff0e7",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.96229998744093,
+      "generator_ms": 999.4947999948636,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 615,
+      "prompt_tokens": 705,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572755b7708984140094dc50",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The average contractor employed fewer than 10 employees.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.32329999282956,
+      "generator_ms": 1529.2274999956135,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 757,
+      "prompt_tokens": 845,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad26278d7d075001a4290ae",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.157699994859286,
+      "generator_ms": 1059.6566000021994,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 710,
+      "prompt_tokens": 810,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5711658e50c2381900b54ad6",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "British invented the steam turbine.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.307699990458786,
+      "generator_ms": 962.0018000132404,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 658,
+      "prompt_tokens": 747,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_570611c475f01819005e793e",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Southern California",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.792500004172325,
+      "generator_ms": 497.0082999934675,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 564,
+      "prompt_tokens": 656,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_573383d0d058e614000b5c39",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 27.047400013543665,
+      "generator_ms": 1066.3780000031693,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 767,
+      "prompt_tokens": 865,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a2c08aebfd06b001a5ae98b",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "2014",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.63699999114033,
+      "generator_ms": 770.6295999960275,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 761,
+      "prompt_tokens": 851,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a605197eae51e001ab14d0f",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Packet-switching contrasted established principles and found little resonance initially.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.402600003872067,
+      "generator_ms": 1632.1911999984877,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 637,
+      "prompt_tokens": 731,
+      "generated_tokens": 14
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572fb059947a6a140053cb80",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Scottish Parliament rented buildings from the City of Edinburgh Council.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.742300000274554,
+      "generator_ms": 1598.2612000079826,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 695,
+      "prompt_tokens": 784,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_572655e5f1498d1400e8dc5f",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "The aboral organ is located at the opposite end from the mouth.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.265100004617125,
+      "generator_ms": 1790.0731999980053,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 688,
+      "prompt_tokens": 776,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a820c4931013a001a335148",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.162599999224767,
+      "generator_ms": 1075.8916000049794,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 642,
+      "prompt_tokens": 734,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad2605dd7d075001a428fc8",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "If left alone.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.824200008879416,
+      "generator_ms": 683.216799996444,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 653,
+      "prompt_tokens": 748,
+      "generated_tokens": 5
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a837038e60761001a2eb6f5",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Volume is normally as concentrated as seawater.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.33480000763666,
+      "generator_ms": 1238.795500001288,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 610,
+      "prompt_tokens": 698,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5acfea9277cf76001a68648d",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "A steep and steady decline ensued.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.974099993822165,
+      "generator_ms": 1052.2437000036007,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 651,
+      "prompt_tokens": 749,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5728eef92ca10214002daab4",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Mohandas Gandhi pleaded guilty.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.805199988302775,
+      "generator_ms": 946.9503000000259,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 699,
+      "prompt_tokens": 795,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5725cf3238643c19005acd65",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.719599994365126,
+      "generator_ms": 1009.1664000065066,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 619,
+      "prompt_tokens": 709,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57300888b2c2fd1400568775",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Eight legions were along the Rhine by the Romans.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.759000007179566,
+      "generator_ms": 1567.0973999949638,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 676,
+      "prompt_tokens": 772,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_570d26efb3d812140066d491",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Each electorate has 5 representatives.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.987699998542666,
+      "generator_ms": 1051.9286999915494,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 702,
+      "prompt_tokens": 790,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a67a492f038b7001ab0c3c7",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Anglican and/or Presbyterian",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.241399998776615,
+      "generator_ms": 948.5477999987779,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 672,
+      "prompt_tokens": 763,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57300200b2c2fd140056872c",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Maududi advocated a theo-democratic revolution.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.281900005415082,
+      "generator_ms": 1409.707700004219,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 670,
+      "prompt_tokens": 760,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_57286c8cff5b5019007da21c",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.816400003852323,
+      "generator_ms": 1067.8622999985237,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 708,
+      "prompt_tokens": 801,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5728d6f02ca10214002da910",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Civil disobedience has broadened to include various controversial activities.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.027200001408346,
+      "generator_ms": 1541.392099999939,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 616,
+      "prompt_tokens": 706,
+      "generated_tokens": 13
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a580ab1770dc0001aeeff7c",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Optical microscopy and electron microprobe.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.47839999513235,
+      "generator_ms": 1196.6512999933911,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 692,
+      "prompt_tokens": 782,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5725d42a89a1e219009abf59",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Bob Gallion recorded \"Walking in Fresno.\"",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 29.94770000805147,
+      "generator_ms": 1256.0484999994515,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 617,
+      "prompt_tokens": 704,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_sup_5729e500af94a219006aa6b9",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Savannah areas expanded over the last 34 million years.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.006799998460338,
+      "generator_ms": 1808.4410000010394,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 681,
+      "prompt_tokens": 771,
+      "generated_tokens": 15
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a667761846392001a1e1c37",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Circuit switching charges a fee per unit of information transmitted, such as characters, packets, or messages",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.417999990168028,
+      "generator_ms": 2311.7086999991443,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 670,
+      "prompt_tokens": 762,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a581bda770dc0001aef0003",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Geology: James Hutton's theory about Earth's age was presented.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 23.65770000324119,
+      "generator_ms": 1875.8784999954514,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 638,
+      "prompt_tokens": 727,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad0403c77cf76001a686eec",
+    "variant": "prompt_abstain",
+    "decision": "ABSTAIN",
+    "reason": "PROMPT_ABSTAINED",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 25.209799990989268,
+      "generator_ms": 1016.6098999907263,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 627,
+      "prompt_tokens": 721,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.25,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5a668d4ef038b7001ab0bfc4",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "To accept jail penitently as an accession to 'the rules' is to switch suddenly to a",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 24.49450000131037,
+      "generator_ms": 2306.2846999964677,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 681,
+      "prompt_tokens": 774,
+      "generated_tokens": 20
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  },
+  {
+    "sample_id": "squad2_mis_5ad3aedc604f3c001a3fec52",
+    "variant": "prompt_abstain",
+    "decision": "ANSWER",
+    "reason": "FORCED_ANSWER_NO_GATE",
+    "output_text": "Minister Robert Dinwiddie had an investment in the Ohio Company.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 0.0,
+      "retriever_ms": 26.685300006647594,
+      "generator_ms": 1949.4186999945669,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 0,
+      "context_tokens": 681,
+      "prompt_tokens": 775,
+      "generated_tokens": 16
+    },
+    "verification": null,
+    "confidence_score": 0.5,
+    "metadata": {}
+  }
+]

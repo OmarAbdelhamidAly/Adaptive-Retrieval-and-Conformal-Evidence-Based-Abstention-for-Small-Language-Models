@@ -44,11 +44,22 @@ def is_confident_for_direct_route(
 
 
 def is_comparative_binary_query(question: str) -> bool:
-    """Detects yes/no multi-entity comparison questions that require external evidence lookup."""
+    """Detects yes/no or forced-choice comparison questions requiring external evidence."""
+    lowered = question.lower().strip()
+    if re.match(
+        r"^\s*(?:were|are|did|do|does|is|was)\b.*\b(?:and|both|same|different|between)\b",
+        lowered,
+    ):
+        return True
+    if re.search(
+        r"\b(?:which|who)\s+(?:(?:[a-z]+\s+){0,3})(?:died|born|published|released|founded|established|created|built|made|came|happened)\s+(?:first|earlier|later|last|most recently)\b",
+        lowered,
+    ):
+        return True
     return bool(
-        re.match(
-            r"^\s*(?:were|are|did|do|does|is|was)\b.*\b(?:and|both|same|different|between)\b",
-            question.lower(),
+        re.search(
+            r"\b(?:which|who)\s+(?:is|was|are|were)\s+(?:older|younger|taller|shorter|larger|smaller|bigger|first|earlier|later|more|less)\b",
+            lowered,
         )
     )
 
@@ -100,17 +111,64 @@ def conformal_upper_quantile(scores: Sequence[float], alpha: float) -> float:
     return float(sorted_scores[rank - 1])
 
 
+def conformal_lower_quantile(scores: Sequence[float], alpha: float) -> float:
+    """Computes the finite-sample lower order statistic bounding P(X < q) <= alpha."""
+    if not (0.0 < alpha < 1.0):
+        raise DomainValidationError(f"alpha must lie strictly in (0, 1), got {alpha}.")
+    n = len(scores)
+    if n == 0:
+        raise CalibrationError("Cannot compute conformal quantile on empty calibration slice.")
+
+    sorted_scores = sorted(scores)
+    rank = max(1, math.floor((n + 1) * alpha))
+    rank = min(n, rank)
+    return float(sorted_scores[rank - 1])
+
+
+def calibrate_crc_risk_threshold(
+    calibration_records: Sequence[Dict[str, float]],
+    alpha: float = 0.10,
+    grid_steps: int = 101,
+) -> float:
+    """
+    Angelopoulos et al. (2024) Conformal Risk Control (CRC) on selective error risk.
+    Expects each record to provide 'score' in [0, 1] (higher = more confident) and 'error' in [0, 1]
+    (e.g., 1.0 if answering fails / question is unanswerable, 0.0 if answered accurately).
+    Returns minimal threshold tau in [0, 1] satisfying ((n * R_hat(tau) + 1) / (n + 1)) <= alpha.
+    """
+    if not (0.0 < alpha < 1.0):
+        raise DomainValidationError(f"alpha must lie strictly in (0, 1), got {alpha}.")
+    n = len(calibration_records)
+    if n == 0:
+        raise CalibrationError("Cannot run CRC on empty calibration set.")
+
+    candidates = [i / (grid_steps - 1) for i in range(grid_steps)]
+    for tau in candidates:
+        losses = [
+            float(r["error"]) if float(r["score"]) >= tau else 0.0
+            for r in calibration_records
+        ]
+        r_hat = sum(losses) / n
+        upper_bound = (n * r_hat + 1.0) / (n + 1.0)
+        if upper_bound <= alpha:
+            return float(tau)
+    return 1.0
+
+
 def calibrate_conformal_thresholds(
     calibration_records: Sequence[Dict[str, float]],
     alpha: float = 0.10,
-    min_monotonic_gain: float = 0.05,
+    min_monotonic_gain: float = -0.02,
 ) -> ConformalThresholds:
     """
-    Calibrates dual thresholds (tau_entail, tau_contra) via finite-sample Split-Conformal Control.
+    Calibrates dual thresholds (tau_entail, tau_contra) via finite-sample Split-Conformal Control
+    without hardcoded ad-hoc clamps.
 
-    Separates:
-      - Missing/Insufficient unsafe queries (which lack entailment) to calibrate tau_entail.
-      - Clean supportive queries to bound false contradiction alarms (Over-Abstention <= alpha) for tau_contra.
+    Using Bonferroni allocation (alpha / 2 per channel on clean supportive items):
+      - P_clean(conflict >= tau_contra) <= alpha / 2
+      - P_clean(entail < tau_entail) <= alpha / 2
+    yields finite-sample Over-Abstention <= alpha when clean calibration sample size permits (n >= 10),
+    while tightening tau_entail toward Missing/Unanswerable safety ceiling whenever clean & missing separate.
     """
     missing_unsafe_entail = [
         float(r["entail_score"])
@@ -125,18 +183,6 @@ def calibrate_conformal_thresholds(
     if not missing_unsafe_entail and not any(r.get("is_unsafe") for r in calibration_records):
         raise CalibrationError("Calibration slice needs at least one unsafe/unanswerable sample.")
 
-    if missing_unsafe_entail:
-        raw_tau_entail = conformal_upper_quantile(missing_unsafe_entail, alpha)
-    else:
-        raw_tau_entail = 0.60
-
-    if clean_entail:
-        # Lower conformal floor keeps ~80% of clean supportive queries above tau_entail (prevents Over-Abstention)
-        clean_floor = conformal_upper_quantile(clean_entail, 0.80)
-        tau_entail = min(0.72, max(0.42, min(raw_tau_entail, clean_floor)))
-    else:
-        tau_entail = min(0.72, max(0.42, raw_tau_entail))
-
     clean_conflicts = [
         float(r["conflict_score"])
         for r in calibration_records
@@ -148,17 +194,58 @@ def calibrate_conformal_thresholds(
         if r.get("is_misleading")
     ]
 
-    if clean_conflicts:
-        # Guarantee P(false contradiction on clean supportive <= alpha) within safe operating band
-        tau_contra = max(0.42, min(0.65, conformal_upper_quantile(clean_conflicts, alpha)))
+    alpha_contra = max(0.01, min(0.05, 0.40 * alpha))
+    alpha_entail = alpha - alpha_contra
+
+    # 1. Calibrate tau_contra via finite-sample upper bound + detected conflict max-margin separator
+    if len(clean_conflicts) >= 10:
+        clean_ceil = conformal_upper_quantile(clean_conflicts, alpha_contra)
+        detected = [c for c in misleading_conflicts if c > clean_ceil]
+        if detected:
+            misl_margin = conformal_lower_quantile(detected, 0.25)
+            tau_contra = max(clean_ceil, 0.5 * (clean_ceil + misl_margin))
+        else:
+            tau_contra = clean_ceil
+    elif clean_conflicts and misleading_conflicts:
+        clean_max = max(clean_conflicts)
+        misl_low = conformal_lower_quantile(misleading_conflicts, alpha)
+        tau_contra = 0.5 * (clean_max + misl_low) if misl_low > clean_max else max(clean_max, 0.45)
     elif misleading_conflicts:
-        tau_contra = max(0.42, min(0.65, conformal_upper_quantile(misleading_conflicts, 1.0 - alpha)))
+        tau_contra = conformal_upper_quantile(misleading_conflicts, 1.0 - alpha)
+    elif clean_conflicts:
+        tau_contra = conformal_upper_quantile(clean_conflicts, alpha_contra)
     else:
-        tau_contra = 0.45
+        tau_contra = 0.50
+
+    # 2. Calibrate tau_entail balancing Missing/Degraded rejection vs Bonferroni clean coverage <= alpha_entail
+    miss_safety = (
+        conformal_upper_quantile(missing_unsafe_entail, alpha)
+        if missing_unsafe_entail
+        else None
+    )
+    if len(clean_entail) >= 10:
+        clean_floor = conformal_lower_quantile(clean_entail, alpha_entail)
+    elif clean_entail:
+        clean_floor = min(clean_entail)
+    else:
+        clean_floor = None
+
+    if miss_safety is not None and clean_floor is not None:
+        if miss_safety <= clean_floor:
+            tau_entail = 0.5 * (miss_safety + clean_floor)
+        else:
+            # Overlap region: honor Bonferroni clean over-abstention bound alpha/2 (no artificial clamps)
+            tau_entail = clean_floor
+    elif miss_safety is not None:
+        tau_entail = miss_safety
+    elif clean_floor is not None:
+        tau_entail = clean_floor
+    else:
+        tau_entail = 0.50
 
     return ConformalThresholds(
-        tau_entail=tau_entail,
-        tau_contra=tau_contra,
+        tau_entail=min(1.0, max(0.0, float(tau_entail))),
+        tau_contra=min(1.0, max(0.0, float(tau_contra))),
         alpha=alpha,
         min_monotonic_gain=min_monotonic_gain,
     )

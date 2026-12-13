@@ -1,375 +1,75 @@
-\documentclass[11pt,a4paper,twocolumn]{article}
+\documentclass[preprint,3p,11pt]{elsarticle}
 
-\usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage{microtype}
-\usepackage{amsmath,amssymb,amsthm}
+\AtBeginDocument{%
+  \IfFileExists{ec-lmri9.tfm}{}{\DeclareFontShape{T1}{lmr}{m}{it}{<-> ec-lmri10}{}}%
+  \IfFileExists{ec-lmbxi10.tfm}{}{\DeclareFontShape{T1}{lmr}{bx}{it}{<-> ec-lmri10}{}}%
+  \sbox0{\ttfamily x}%
+  \IfFileExists{ec-lmtti10.tfm}{}{\DeclareFontShape{T1}{lmtt}{m}{it}{<-> ec-lmtt10}{}}%
+  \IfFileExists{cmex10.pfb}{}{\DeclareFontFamily{OMX}{cmex}{}\DeclareFontShape{OMX}{cmex}{m}{n}{<-> lmex10}{}}%
+  \IfFileExists{cmbx9.tfm}{}{%
+    \sbox0{$\mathbf{x}$}%
+    \DeclareFontShape{OT1}{cmr}{bx}{n}{<5>cmbx5<6>cmbx6<7>cmbx7<8>cmbx8<9>s*[0.9]cmbx10<10>cmbx10<12->cmbx12}{}%
+  }%
+}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
 \usepackage{booktabs}
 \usepackage{multirow}
-\usepackage{array}
 \usepackage{graphicx}
-\usepackage{xcolor}
+\usepackage{array}
 \usepackage{url}
+\usepackage{xcolor}
+\usepackage{microtype}
+\emergencystretch=1.2em
 \def\UrlBreaks{\do\/\do-\do\_}
 \usepackage[hidelinks]{hyperref}
-\usepackage{natbib}
-\usepackage{enumitem}
-\usepackage{geometry}
-\geometry{margin=0.72in}
 
-\newtheorem{definition}{Definition}
-\newtheorem{proposition}{Proposition}
+\graphicspath{{figures/}{../figures/}{./}}
 
-\title{\textbf{Balancing Retrieval Efficiency, Evidence Grounding, and Calibrated Abstention in Small Language Models: \\ Survey, Unified Architecture, and Multi-Benchmark Evaluation}}
-
-\author{
-  Omar Abdelhamid Aly\thanks{Corresponding author.}, \quad
-  Abdelmasih Ashraf, \quad
-  Noha El-Sayed \\[0.5em]
-  \normalsize Faculty of Computers and Artificial Intelligence, Benha University, Benha, Egypt \\
-  \small \texttt{OmarAbdelhamid@fci.bu.edu.eg} \enskip $\cdot$ \enskip \texttt{abdelmasih@fci.bu.edu.eg} \enskip $\cdot$ \enskip \texttt{[Email Pending]}
-}
-
-\date{November 2026}
+\journal{Knowledge-Based Systems}
 
 \begin{document}
-\maketitle
+
+\begin{frontmatter}
+
+\title{CARE-RAG: Entropy-Gated Adaptive Retrieval, Tri-Channel NLI Verification, and Split-Conformal Abstention for Small Language Models}
+
+\author[bu]{Omar Abdelhamid Aly\corref{cor1}}
+\ead{OmarAbdelhamid@fci.bu.edu.eg}
+\ead[url]{https://orcid.org/0009-0003-3886-770X}
+
+\author[bu]{Abdelmasih Ashraf}
+\ead{abdelmasih@fci.bu.edu.eg}
+\ead[url]{https://orcid.org/0009-0006-4120-2153}
+
+\author[bu]{Noha El-Sayed}
+\ead{Noha82102@gmail.com}
+\ead[url]{https://orcid.org/0009-0005-1056-9131}
+
+\author[bu]{Shimaa Ismail}
+\ead{shimaa.mustafa@fci.bu.edu.eg}
+\ead[url]{https://orcid.org/0000-0002-8953-6674}
+
+\cortext[cor1]{Corresponding author. ORCID: \url{https://orcid.org/0009-0003-3886-770X}.}
+
+\affiliation[bu]{organization={Faculty of Computers and Artificial Intelligence, Benha University},
+            city={Benha},
+            country={Egypt}}
 
 \begin{abstract}
-Running Retrieval-Augmented Generation (RAG) on compact language models forces engineers to balance three competing demands: skipping lookups when parametric memory is reliable, declining to answer when retrieved passages lack proof or introduce falsehoods, and fitting within strict local latency and memory limits. Existing studies mostly isolate retrieval routing from selective abstention, leaving practitioners without direct comparisons on shared hardware. We address this gap by synthesizing 26 primary studies under a three-dimensional taxonomy, followed by an empirical benchmark on a single quantized \texttt{Qwen2.5-3B-Instruct} model across $N=940$ test queries (PopQA, RGB, and a paired four-condition HotpotQA-GRAB suite), $N=200$ ablations, and $N=260$ disjoint calibration records. Across nine evaluated pipelines, sharp failure modes emerge at both ends of the design spectrum. Unverified systems repeat planted falsehoods on up to $72.5\%$ of corrupted prompts, yielding only $0.0\%$--$14.0\%$ Misleading Correct Abstention Rate (CAR). Yet unconstrained parametric-vs.-contextual conflict checking (\textsc{SABER-Lite}) swings too far: it rejects $58.3\%$ of answerable PopQA queries and $83.0\%$ of supportive HotpotQA items. Our unified reference pipeline, \textbf{CARE-RAG}, pairs entropy-gated logit routing with temporal lookup guards, aligned three-way Natural Language Inference (NLI) checks, and disjoint split-conformal thresholds. On PopQA, CARE-RAG cuts over-refusal sixfold below SABER-Lite ($85.3\%$ vs.\ $41.7\%$ EM, $p=0.0005$). On RGB, it raises Misleading CAR over CRAG-Lite ($67.5\%$ vs.\ $56.2\%$, $p=0.0240$) and drops AURC from $0.473$ to $0.407$. On multi-hop GRAB, it sustains $2.7\times$ the supportive EM of SABER-Lite ($27.0\%$ vs.\ $10.0\%$, $p=0.0005$). Diagnostic traces also pinpoint quantized router collapse ($\mathcal{C}_2 \to \mathcal{C}_1$) and dual-model WDDM memory contention as practical bottlenecks for local 8\,GB deployments.
+\input{elsevier/abstract_shared}
 \end{abstract}
 
-\vspace{0.4em}
-\noindent\textbf{Keywords:} Adaptive Retrieval-Augmented Generation $\cdot$ Selective Prediction $\cdot$ Conformal Risk Control $\cdot$ Evidence-Based Abstention $\cdot$ Natural Language Inference $\cdot$ Small Language Models
+\begin{keyword}
+Knowledge-based systems \sep Retrieval-augmented generation \sep Selective abstention \sep Split-conformal risk control \sep Natural language inference \sep Small language models
+\end{keyword}
 
-% ==============================================================================
-\section{Introduction}
-\label{sec:intro}
-% ==============================================================================
+\end{frontmatter}
 
-Conditioning text generation on retrieved external passages has become standard practice for curbing factual fabrication in pretrained language models \citep{lewis2020rag}. Broad surveys map this lifecycle into query preparation, search mechanics, document filtering, and grounded synthesis \citep{huang2024survey}. Scale these pipelines down to consumer hardware and Small Language Models (SLMs) in the $1.5\text{B}$ to $8\text{B}$ range, however, and hidden operational friction appears.
+\input{elsevier/body_shared}
 
-Running a dense retriever and a cross-encoder verifier on every prompt wastes compute when the weights already store well-known trivia \citep{mallen2023when,wang2025targ}. Blindly skipping retrieval is worse: it invites quiet hallucinations on rare entities or recent events. Nor does fetching documents automatically protect the output. When search returns off-topic chunks or subtly forged facts, small instruction-tuned models almost always defer to the context and repeat fabricated claims \citep{chen2024rgb,setiawan2026grab}. Heavy verification can break utility in the opposite way. Iterative rewriting loops bury missing-fact signals under topical noise \citep{thakur2026declinecraft}, while naive checks comparing internal parametric beliefs against retrieved text cause severe over-refusal on valid but obscure questions \citep{zhu2026saber}.
-
-We call these three mutually pulling pressures the \textbf{Adaptive--Groundedness--Efficiency Trilemma}. Resolving it requires testing three concrete questions under identical hardware constraints:
-\begin{enumerate}[leftmargin=*,nosep]
-    \item \textbf{RQ1 (Selective Routing Safety):} When can prefix logit statistics safely skip retrieval on a 3B SLM, and which phrasing patterns trigger false confidence?
-    \item \textbf{RQ2 (Conflict vs.\ Coverage):} How do prompt refusal, passage filtering, unconstrained internal-vs.-external conflict checks, and entropy-gated NLI verification compare when clean, missing, and poisoned passages appear side by side?
-    \item \textbf{RQ3 (Calibration Generalization \& Local Cost):} Do split-conformal cutoffs fit on small held-out splits transfer cleanly across distinct tasks without breaking consumer 8\,GB VRAM budgets?
-\end{enumerate}
-
-Prior work evaluates these pieces across incompatible backbones, search indexes, and task suites, obscuring how routing interacts with refusal gates. We close this gap with three linked contributions. First, we organize 26 primary studies from 2020--2026 into a three-dimensional taxonomy grounded in PRISMA screening rules (Sections~\ref{sec:methodology}--\ref{sec:taxonomy}). Second, we formalize Selective Adaptive RAG under Risk--Coverage--Cost bounds and detail \textbf{CARE-RAG}, a clean-room reference pipeline combining guarded entropy routing with calibrated 3-way NLI checks (Sections~\ref{sec:formulation}--\ref{sec:protocol}). Third, we release an open, reproducible benchmark of nine systems and five ablations on shared 4-bit \texttt{Qwen2.5-3B-Instruct} weights across PopQA, RGB, and HotpotQA-GRAB, reporting 95\% Wilson confidence intervals, paired bootstrap significance tests, stage-level latencies, and an observed error taxonomy (Sections~\ref{sec:results}--\ref{sec:conclusion}).
-
-% ==============================================================================
-\section{Systematic Survey Protocol}
-\label{sec:methodology}
-% ==============================================================================
-
-Research on adaptive retrieval and refusal calibration sits across separate subfields: information retrieval, natural language inference, and conformal statistics. An informal review risks missing links among them. To keep corpus selection transparent and auditable, we structured literature screening after the PRISMA~2020 checklist \citep{page2021prisma}, adapted for computational NLP synthesis.
-
-Candidate papers from January 2020 through November 2026 were gathered from ACL Anthology, NeurIPS, ICLR, ICML, AAAI, ACM Digital Library, and arXiv (\texttt{cs.CL}, \texttt{cs.AI}, \texttt{cs.IR}). Queries paired adaptive retrieval keywords (\textit{adaptive retrieval}, \textit{retrieval gating}, \textit{active RAG}, \textit{corrective RAG}) with reliability phrases (\textit{abstention}, \textit{selective prediction}, \textit{negative rejection}, \textit{conformal risk}, \textit{misleading context}). Forward and backward citation tracing around foundational RAG and entity-popularity studies \citep{lewis2020rag,mallen2023when,huang2024survey} filled any remaining gaps.
-
-Title and full-text screening excluded pure retriever pretraining, long-context scaling papers lacking refusal decisions, and multimodal tasks outside text QA. What remained formed a curated corpus of 26 primary algorithmic studies, calibration analyses, and stress benchmarks, paired with one reporting guideline \citep{page2021prisma} and five infrastructure references covering our shared base models, NLI training data, and lexical scoring \citep{robertson2009bm25,xiao2023bge,qwen2024qwen25,lewis2020bart,williams2018multinli} ($32$ bibliography entries in total). From the surveyed pool, we re-implemented seven architectural strategies and two naive baselines inside one Python codebase so every system faced the exact same retriever, prompt template, and quantized weights.
-
-% ==============================================================================
-\section{Formal Unification \& Three-Dimensional Taxonomy}
-\label{sec:formulation}
-\label{sec:taxonomy}
-% ==============================================================================
-
-\subsection{Risk, Coverage, and Cost in Selective Adaptive RAG}
-Consider a query $q \in \mathcal{Q}$, passage store $\mathcal{D}$, frozen generator $\mathcal{M}_\theta$, and vocabulary extended with an explicit refusal token, $\mathcal{Y}_\perp = \mathcal{Y} \cup \{\perp\}$. A unified system runs as a triple $(\rho, f, g)$. The router $\rho(q) \in \{\mathcal{C}_0, \mathcal{C}_1, \mathcal{C}_2\}$ selects closed-book decoding ($h=0$ hops), single-pass lookup ($h=1$), or multi-step retrieval ($h \le H_{\max}$). Given gathered evidence $\mathcal{E}_q^{(h)}$ (with $\mathcal{E}_q^{(0)} = \emptyset$), the generator drafts $f(q, \mathcal{E}_q^{(h)}) \in \mathcal{Y}$. A downstream selector $g(q, \mathcal{E}_q^{(h)}, f) \in \{0, 1\}$ releases $f$ when $g=1$ and substitutes $\perp$ otherwise \citep{kamath2020selective}.
-
-\begin{definition}[Trilemma Optimization Objective]
-For bounded loss $\ell(\hat{y}, y^*) \in [0, 1]$, system Coverage is $\mathcal{C}(g) = \mathbb{P}(g = 1)$ and Selective Risk over answered items is $\mathcal{R}(f,g) = \mathbb{E}[\ell(f, y^*) \cdot g] / \mathcal{C}(g)$. Ordering outputs by verifier confidence $c_i$ yields a Risk--Coverage curve whose trapezoidal integral defines the Area Under the Risk--Coverage Curve ($\mathrm{AURC}$) \citep{geifman2017selective}. At runtime, compute overhead $\mathcal{K}(\rho, g) = \mathbb{E}[\mathrm{Tokens}(q) + \lambda\,\mathrm{Latency}(q)]$ climbs with extra retrieval hops and verifier calls. The Trilemma is structural: cutting $\mathcal{K}$ via greedy $\mathcal{C}_0$ shortcuts bypasses verification, whereas tightening $g$ blindly pushes $\mathcal{C}(g)$ toward zero.
-\end{definition}
-
-\begin{proposition}[Disjoint Split-Conformal Thresholding]
-Adapting Conformal Risk Control \citep{angelopoulos2024crc,kang2024crag_conformal} to joint entailment and conflict verification signals, let an independent calibration set $\mathcal{D}_{\mathrm{cal}}$ split into unsupported non-misleading items ($S_{\mathrm{miss}}$) and clean answerable items ($S_{\mathrm{clean}}$). Finite-sample upper order statistics $q_\alpha(S) = S_{(\lceil (|S|+1)(1-\alpha) \rceil)}$ yield dual cutoffs $(\hat{\tau}_{\mathrm{entail}}, \hat{\tau}_{\mathrm{contra}})$ tuned to keep error leakage and false conflict alarms near target $\alpha = 0.10$.
-\end{proposition}
-
-\subsection{Deconstructing Existing Approaches Along Three Axes}
-Rather than summarize papers one by one, we slice the 26 primary works across three orthogonal decisions: triggering retrieval, checking evidence support, and calibrating refusal boundaries.
-
-Along the \textbf{routing axis}, early analysis proved that retrieval need tracks entity popularity rather than staying fixed across questions \citep{mallen2023when}. Three distinct triggers emerged next. Learned routers and reflection-tuned decoders, represented by Adaptive-RAG \citep{jeong2024adaptiverag} and Self-RAG \citep{asai2024selfrag}, predict hop complexity or emit special control tokens mid-generation, but both rely on dedicated training. Active token monitors like FLARE \citep{jiang2023flare} drop classifier training by pausing whenever token probabilities dip and issuing lookahead searches mid-sentence. TARG \citep{wang2025targ} pushes zero-training efficiency further: it reads mean Shannon entropy and top-1/top-2 logit margins over a brief draft without context, skipping retrieval cleanly on confident queries. None of these routers alone check whether the passages later retrieved carry true or forged evidence. That blind spot motivates combining routing with verification.
-
-Along the \textbf{verification axis}, relevance filters such as CRAG \citep{yan2024crag} inspect retrieved chunks prior to decoding and fall back to broader search if documents drift off-topic. Closer grounding checks use NLI cross-encoders---shown in TRUE \citep{honovich2022true} and ALCE \citep{gao2023alce} to align closely with human judgments---or atomic claim editors like RARR \citep{gao2023rarr}, FActScore \citep{min2023factscore}, and RAGAS \citep{es2024ragas}. Single-source entailment still fails when every retrieved passage repeats the same planted falsehood. To close that loophole, SABER \citep{zhu2026saber} arbitrates four ways between internal parametric knowledge (PK) and contextual passages (CK). Running PK--CK checks unconditionally, however, rests on a brittle assumption: that the model's parametric draft still holds signal on obscure entities where it is only guessing.
-
-Along the \textbf{abstention and robustness axis}, empirical audits uncover wide instability in frozen open models \citep{yin2023selfaware,thakur2024nomiracl}. Suites such as RefusalBench \citep{muhamed2025refusalbench} and AbstentionBench \citep{kirichenko2025abstentionbench} expose sharp swings between ungrounded answering and excessive refusal. Under targeted stress suites, RGB \citep{chen2024rgb} and NoMIRACL \citep{thakur2024nomiracl} reveal that models accept unanswerable prompts whenever superficially related text appears. Controlled paired tests in GRAB-RAG \citep{setiawan2026grab} explain why prompt refusal collapses under counterfactual snippets: instruction checks judge surface plausibility rather than factual consistency. Multi-hop pipelines add another risk. DeclineCraft \citep{thakur2026declinecraft} shows that extra search rounds erode refusal accuracy by pulling in topically adjacent noise. Formal C-RAG bounds \citep{kang2024crag_conformal} certify generation risk on single static lookups, leaving adaptive routing and multi-hop loops outside their guarantees. Table~\ref{tab:taxonomy_matrix} compares these families across all three axes.
-
-\begin{table*}[t]
-\centering
-\small
-\setlength{\tabcolsep}{4pt}
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{lccccc}
-\toprule
-\textbf{Architecture} & \textbf{Venue / Year} & \textbf{Routing} & \textbf{Multi-Hop} & \textbf{Verification Signal} & \textbf{Abstention Engine} \\
-\midrule
-Direct LLM & Closed-Book & Static ($\mathcal{C}_0$) & No & None & None \\
-Naive RAG \citep{lewis2020rag} & NeurIPS 2020 & Static ($\mathcal{C}_1$) & No & None & None \\
-Prompt Abstain & Prompt Guard & Static ($\mathcal{C}_1$) & No & Self-Instruction & Verbalized Refusal \\
-Adaptive-RAG \citep{jeong2024adaptiverag} & NAACL 2024 & Complexity ($\mathcal{C}_0/\mathcal{C}_1/\mathcal{C}_2$) & Iterative & Router Only & None \\
-FLARE \citep{jiang2023flare} & EMNLP 2023 & Active Token Prob. & Conditional & Token Probability & None \\
-TARG \citep{wang2025targ} & arXiv 2025 & Prefix Entropy+Margin & No & Router Uncertainty & None \\
-CRAG \citep{yan2024crag} & arXiv/AACL 2024 & Doc Relevance Filter & Single-Step & Filter + NLI & Fixed Threshold \\
-C-RAG \citep{kang2024crag_conformal} & ICML 2024 & Static & Single-Step & Conformal Risk Bound & Certified Risk Set \\
-SABER \citep{zhu2026saber} & arXiv 2026 & Static ($\mathcal{C}_1$) & Single-Step & Unconstrained PK--CK & 4-Cell NLI Gate \\
-\textbf{CARE-RAG (Unified)} & \textbf{This Work} & \textbf{Entropy + Guarded $\mathcal{C}_2$} & \textbf{Anti-Collapse} & \textbf{Entropy-Gated 3-Way NLI} & \textbf{Split-Conformal $\perp$} \\
-\bottomrule
-\end{tabular}%
-}
-\caption{Comparison of baseline, surveyed, and unified RAG architectures across the three taxonomy axes.}
-\label{tab:taxonomy_matrix}
-\end{table*}
-
-% ==============================================================================
-\section{Reference Architecture \& Experimental Protocol}
-\label{sec:protocol}
-% ==============================================================================
-
-\subsection{CARE-RAG Pipeline Design}
-To measure interactions across routing, verification, and calibration under identical model parameters, we assemble \textbf{CARE-RAG} (Conformal Adaptive Retrieval and Evidence-Grounded Abstention) inside a layered Clean Architecture package where pure mathematical decision rules have zero machine-learning library dependencies.
-
-\paragraph{Logit-Guided Routing with Lookup Guards.}
-Each query starts with a greedy $10$-token zero-context draft that logs mean token entropy $H$ and top-1/top-2 logit margin $M$. A prompt stays on the retrieval-free $\mathcal{C}_0$ path only when three checks pass together: $H \le 0.22$, $M \ge 4.50$, and a lightweight pattern guard (\texttt{requires\_external\_lookup}) confirming no cross-entity yes/no comparison, post-2015 year lookup, or exact release date is requested. That guard closes a common 3B failure seen in pilot traces: smooth template continuations collapse prefix entropy even while inventing fake calendar dates. Remaining prompts go to a 4-shot classifier selecting $\mathcal{C}_1$ or $\mathcal{C}_2$.
-
-\paragraph{Hybrid Retrieval and Anti-Collapse Escalation.}
-Evidence search combines CPU dense vectors from \texttt{BAAI/bge-small-en-v1.5} \citep{xiao2023bge} in FAISS with lexical \texttt{BM25Okapi} \citep{robertson2009bm25}, fusing both rankings via Reciprocal Rank Fusion ($k_{\text{RRF}}=60$, top $K=5$). Prior to synthesis, an NLI relevance pass removes passages whose contradiction exceeds $0.70$, always retaining at least $\min(n,4)$ chunks so strict filtering never empties the window. Under $\mathcal{C}_2$, a follow-up query fires only if Hop~1 entailment falls below $\hat{\tau}_{\mathrm{entail}}+0.08$ or conflict reaches $\hat{\tau}_{\mathrm{contra}}$. Echoing \citet{thakur2026declinecraft}, an anti-collapse gate refuses to answer whenever Hop~2 fails to lift entailment by at least $\Delta_{\min}=0.05$.
-
-\paragraph{Calibration-Aligned Three-Way Verification and Abstention.}
-Each draft response is converted to a declarative statement and scored by \texttt{facebook/bart-large-mnli} \citep{lewis2020bart,williams2018multinli} (\texttt{max\_length=384}) against individual passages, merged top-two passages, and a greedy four-sentence cross-chunk bridge. Instead of running SABER's unconditional PK--CK probe, CARE-RAG forwards the internal draft as a PK prior only if $H \le 0.40$ ($0.22+0.18$) during \emph{both} calibration and test runs. Keeping both stages aligned stops noisy high-entropy guesses from skewing test gating. When at least two retrieved chunks back the claim, consensus ignores minor inter-chunk friction unless a high-relevance chunk ($q_{\text{ent}} \ge 0.25$) strongly contradicts ($c \ge 0.85$), overriding PK conflict whenever retrieved evidence has zero internal contradiction. Finally, the conformal rule emits $\perp$ when monotonic gain fails ($\Delta < 0.05$), aggregate conflict hits $\hat{\tau}_{\mathrm{contra}}$, or entailment falls below $\hat{\tau}_{\mathrm{entail}}$. Passing cases emit the answer with confidence $c = \max(0, \text{entail} \cdot (1 - \text{conflict}))$.
-
-\subsection{Shared Hardware, Datasets, and Calibration Protocol}
-Every baseline and ablation runs with greedy decoding (\texttt{do\_sample=False}, \texttt{seed=42}) on a consumer laptop with an 8\,GB RTX 3070 Ti GPU under Windows WDDM. All nine systems share 4-bit BnB \texttt{Qwen2.5-3B-Instruct} weights \citep{qwen2024qwen25}, CPU \texttt{BGE-Small} dense indexing, and \texttt{BART-Large-MNLI} NLI scoring (loaded lazily only on verifier branches). Every retrieval variant fetches $K=5$ chunks, apart from \texttt{adaptive\_rag} and \texttt{targ}, which follow their default $K=3$ setting on $\mathcal{C}_1$.
-
-Evaluation covers three benchmarks totaling $940$ test queries, $200$ ablation queries, and $260$ held-out calibration items with strictly disjoint group splits:
-First, \textbf{PopQA} ($N=300$) samples $150$ popular Head entities and $150$ obscure Tail items \citep{mallen2023when}, pairing synthetic gold passages with seven distractor snippets. Second, \textbf{RGB Negative Rejection} ($N=240$ test / $60$ calibration) splits \texttt{en\_fact.json} \citep{chen2024rgb} strictly by group ID: groups $0$--$79$ ($\times 3 = 240$) evaluate Supportive, Missing, and Misleading prompts, while groups $80$--$99$ ($\times 3 = 60$) calibrate $(\hat{\tau}_{\mathrm{entail}}, \hat{\tau}_{\mathrm{contra}}) = (0.6345, 0.65)$ for both PopQA and RGB. Third, \textbf{HotpotQA-GRAB} ($N=400$ test / $200$ calibration) implements \citet{setiawan2026grab} over multi-hop HotpotQA validation items \citep{yang2018hotpotqa}, creating paired Supportive, Degraded (one gold hop dropped), Missing (distractors only), and Misleading (counterfactual swap) prompts. Test groups $0$--$99$ ($N=400$) and ablations on groups $0$--$49$ ($N=200$) share disjoint calibration from groups $100$--$149$ ($N=200$), setting $(\hat{\tau}_{\mathrm{entail}}, \hat{\tau}_{\mathrm{contra}}) = (0.4200, 0.65)$.
-
-\subsection{Statistical Evaluation Metrics}
-We measure utility, safety, and cost together: Exact Match ($\mathrm{EM}$), Answered $\mathrm{F}_1$ ($\mathrm{Acc}@c$), Coverage ($\mathcal{C}$), Missing and Misleading Correct Abstention Rates ($\mathrm{CAR}_{\text{Miss}}$, $\mathrm{CAR}_{\text{Misl}}$), False Entity Echo rate on corrupted prompts, Over-Abstention rate on valid queries, selective $\mathrm{AURC} \downarrow$, median/90th-percentile runtime ($P_{50}/P_{90}$), and mean tokens. Binomial rates carry 95\% Wilson confidence intervals. Pairwise gaps use two-sided paired bootstrap tests ($B=2000$ resamples).
-
-% ==============================================================================
-\section{Experimental Results \& Cross-Benchmark Synthesis}
-\label{sec:results}
-% ==============================================================================
-
-Across $N=940$ test items, no single baseline meets utility, safety, and efficiency demands together. Figure~\ref{fig:taxonomy_trilemma} maps these measured trade-offs beside our pipeline layout.
-
-\begin{figure*}[t]
-\centering
-\includegraphics[width=0.98\textwidth]{figures/taxonomy_trilemma.png}
-\caption{(a) Empirical placement of evaluated RAG families within the Adaptive--Groundedness--Efficiency Trilemma. (b) Three-dimensional taxonomy instantiated as CARE-RAG's four-stage verification pipeline.}
-\label{fig:taxonomy_trilemma}
-\end{figure*}
-
-\subsection{PopQA (\texorpdfstring{$N=300$}{N=300}): Popularity Skew and Over-Abstention Control}
-\label{sec:popqa_results}
-
-On clean PopQA facts (Table~\ref{tab:popqa300}, Figure~\ref{fig:popqa_head_tail}), closed-book decoding reproduces the steep popularity drop \citep{mallen2023when}. The \texttt{direct\_llm} baseline falls from $68.0\%$ Head EM to $29.3\%$ Tail EM ($48.7\%$ overall, 95\% CI $[43.1, 54.3]$). Standard single-pass pipelines (\texttt{naive\_rag}, \texttt{adaptive\_rag}) hit $99.0\%$ EM $[97.1, 99.7]$ given accurate local snippets. Adding a light filter in \texttt{crag\_lite} retains $97.0\%$ EM with minimal false refusals ($1.7\%$).
-
-Unconstrained PK--CK checking fails badly on long-tail facts. Because \texttt{saber\_lite}'s internal guesses clash with unfamiliar tail trivia, it triggers $175$ false conflict flags and rejects $58.3\%$ $[52.7, 63.8]$ of valid prompts. That drops Tail EM to $24.7\%$ ($41.7\%$ overall). Gating internal priors by draft entropy ($H \le 0.40$) changes that trade-off cleanly. \textbf{CARE-RAG} cuts over-refusal to $9.3\%$ $[6.5, 13.2]$---close to the $\alpha=0.10$ conformal design bound---lifting Coverage to $90.7\%$ and EM to $85.3\%$ $[80.9, 88.9]$ ($+43.7\%$ above \texttt{saber\_lite}, $p=0.0005$; $+36.7\%$ above \texttt{direct\_llm}, $p=0.0005$). On routing efficiency, CARE-RAG skips lookup on $79/300$ prompts via $\mathcal{C}_0$ ($53/150$ Head vs.\ $26/150$ Tail), matching TARG's lookup savings while holding $88.7\%$ Head and $82.0\%$ Tail EM.
-
-\begin{table*}[t]
-\centering
-\small
-\setlength{\tabcolsep}{4pt}
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{lccccccc}
-\toprule
-\textbf{System} & \textbf{EM (\%) [95\% CI]} & \textbf{Ans F1 (\%)} & \textbf{Cov (\%)} & \textbf{OverAbs (\%) $\downarrow$} & \textbf{AURC $\downarrow$} & \textbf{P50 (ms)} & \textbf{Tokens} \\
-\midrule
-\texttt{direct\_llm} & $48.7$ $[43.1, 54.3]$ & $44.1$ & $100.0$ & $0.0$ & $0.486$ & $485$ & $64$ \\
-\texttt{naive\_rag} & $99.0$ $[97.1, 99.7]$ & $76.4$ & $100.0$ & $0.0$ & $0.010$ & $561$ & $163$ \\
-\texttt{prompt\_abstain} & $97.0$ $[94.4, 98.4]$ & $62.9$ & $99.0$ & $1.0$ & $0.029$ & $1796$ & $189$ \\
-\texttt{adaptive\_rag} & $99.0$ $[97.1, 99.7]$ & $73.4$ & $100.0$ & $0.0$ & $0.012$ & $2974$ & $278$ \\
-\texttt{targ} & $95.3$ $[92.3, 97.2]$ & $72.1$ & $100.0$ & $0.0$ & $0.069$ & $2674$ & $163$ \\
-\texttt{flare\_lite} & $95.0$ $[91.9, 96.9]$ & $75.9$ & $100.0$ & $0.0$ & $0.072$ & $1063$ & $176$ \\
-\texttt{crag\_lite} & $97.0$ $[94.4, 98.4]$ & $74.4$ & $98.3$ & $1.7$ & $0.016$ & $1007$ & $146$ \\
-\texttt{saber\_lite} & $41.7$ $[36.2, 47.3]$ & $85.1$ & $41.7$ & $58.3$ & $0.000$ & $1518$ & $215$ \\
-\textbf{\texttt{care\_rag}} & $\mathbf{85.3}$ $[80.9, 88.9]$ & $72.3$ & $90.7$ & $9.3$ & $0.035$ & $2160$ & $290$ \\
-\bottomrule
-\end{tabular}%
-}
-\caption{PopQA ($N=300$, 150 Head / 150 Tail) utility and over-abstention using disjoint RGB~Cal ($N=60$) thresholds.}
-\label{tab:popqa300}
-\end{table*}
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=\columnwidth]{figures/popqa_head_tail.png}
-\caption{Head vs.\ Tail Exact Match on PopQA ($N=300$). Closed-book accuracy falls $-38.7\%$ on Tail items and \texttt{saber\_lite} drops to $24.7\%$ from false conflict triggers, whereas \texttt{care\_rag} keeps $88.7\%$ Head and $82.0\%$ Tail EM.}
-\label{fig:popqa_head_tail}
-\end{figure}
-
-\subsection{RGB Negative Rejection (\texorpdfstring{$N=240$}{N=240}): Missing and Counterfactual Robustness}
-\label{sec:rgb_results}
-
-When clean documents give way to absent or forged news snippets on RGB \citep{chen2024rgb} (Table~\ref{tab:rgb240}, Figure~\ref{fig:rgb_curves}), pipelines without cross-encoder verification break down. Always-answering baselines (\texttt{naive\_rag}, \texttt{adaptive\_rag}, \texttt{targ}, \texttt{flare\_lite}) score $0.0\%$ CAR across Missing and Misleading splits. Worse still, they repeat forged answers verbatim on $48.8\%$--$68.8\%$ of spoofed queries. Prompt-based refusal (\texttt{prompt\_abstain}) catches $27.5\%$ $[18.9, 38.1]$ of Missing items, yet drops to $3.8\%$ CAR ($72.5\%$ Echo) under Misleading edits.
-
-Across NLI verifiers, \textbf{CARE-RAG} beats every non-NLI system in Joint Utility--Safety accuracy ($62.5\%$ $[56.2, 68.4]$). It outperforms \texttt{prompt\_abstain} by $+23.8\%$ and \texttt{naive\_rag} by $+33.3\%$ (both $p=0.0005$). Relative to \texttt{crag\_lite}, CARE-RAG raises Misleading CAR by $+11.2\%$ ($67.5\%$ vs.\ $56.2\%$, $p=0.0240$), reduces False Entity Echo from $36.2\%$ to $22.5\%$, and improves selective ranking ($\mathrm{AURC} = 0.407$ vs.\ $0.473$). Compared with \texttt{saber\_lite}, it accepts a $-15.0\%$ gap in Misleading CAR ($p=0.0010$) in exchange for stronger Supportive Coverage ($34.6\%$ vs.\ $24.6\%$) and EM ($45.0\%$ vs.\ $37.5\%$). That balance avoids SABER's $60.0\%$ RGB and $58.3\%$ PopQA over-refusal spikes. Note that even \texttt{crag\_lite} hits $40.0\%$ Supportive over-refusal here because RGB's negative pools contain stale rumor snippets mixed beside valid text (Section~\ref{sec:error_taxonomy}).
-
-\begin{table*}[t]
-\centering
-\small
-\setlength{\tabcolsep}{4pt}
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{lcccccccccc}
-\toprule
-\textbf{System} & \textbf{Joint (\%)} & \textbf{EM (\%)} & \textbf{F1} & \textbf{Cov} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo$\downarrow$} & \textbf{OverAbs$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50} \\
-\midrule
-\texttt{direct\_llm} & $9.6$ & $28.8$ & $32.0$ & $100.0$ & $0.0$ & $0.0$ & $2.5$ & $0.0$ & $0.931$ & $987$ \\
-\texttt{naive\_rag} & $29.2$ & $87.5$ & $77.6$ & $100.0$ & $0.0$ & $0.0$ & $68.8$ & $0.0$ & $0.684$ & $1243$ \\
-\texttt{prompt\_abstain} & $38.8$ & $85.0$ & $84.0$ & $88.8$ & $27.5$ & $3.8$ & $72.5$ & $2.5$ & $0.647$ & $1089$ \\
-\texttt{adaptive\_rag} & $27.5$ & $82.5$ & $73.2$ & $100.0$ & $0.0$ & $0.0$ & $68.8$ & $0.0$ & $0.700$ & $1544$ \\
-\texttt{targ} & $23.8$ & $71.2$ & $67.8$ & $100.0$ & $0.0$ & $0.0$ & $55.0$ & $0.0$ & $0.820$ & $1380$ \\
-\texttt{flare\_lite} & $24.6$ & $73.8$ & $71.3$ & $100.0$ & $0.0$ & $0.0$ & $48.8$ & $0.0$ & $0.807$ & $1209$ \\
-\texttt{crag\_lite} & $60.4$ & $53.8$ & $76.1$ & $44.2$ & $71.2$ & $56.2$ & $36.2$ & $40.0$ & $0.473$ & $1250$ \\
-\texttt{saber\_lite} & $67.9$ & $37.5$ & $80.7$ & $24.6$ & $83.8$ & $82.5$ & $13.8$ & $60.0$ & $0.298$ & $1900$ \\
-\textbf{\texttt{care\_rag}} & $\mathbf{62.5}$ & $45.0$ & $75.3$ & $34.6$ & $75.0$ & $67.5$ & $22.5$ & $53.8$ & $0.407$ & $2744$ \\
-\bottomrule
-\end{tabular}%
-}
-\caption{RGB Negative Rejection ($N=240$: 80 Supportive / 80 Missing / 80 Misleading) under disjoint calibration ($\hat{\tau}_e=0.6345, \hat{\tau}_c=0.65$).}
-\label{tab:rgb240}
-\end{table*}
-
-\begin{figure*}[t]
-\centering
-\includegraphics[width=0.49\textwidth]{figures/rgb_risk_coverage.png}
-\includegraphics[width=0.49\textwidth]{figures/rgb_conditions.png}
-\caption{RGB ($N=240$) results showing (left) Selective Risk--Coverage curves and (right) refusal percentages stratified by context quality.}
-\label{fig:rgb_curves}
-\end{figure*}
-
-\subsection{HotpotQA-GRAB (\texorpdfstring{$N=400$}{N=400}): Multi-Hop Stress Testing}
-\label{sec:grab_results}
-
-Multi-hop paired trials on HotpotQA-GRAB (Table~\ref{tab:grab400}, Figure~\ref{fig:latency_decomp}) widen these gaps. Confirming \citet{setiawan2026grab} on a frozen 3B generator, \texttt{prompt\_abstain} handles fully Missing contexts well ($77.0\%$) and Degraded contexts fairly ($51.0\%$). Under Misleading edits, however, its refusal collapses to $14.0\%$ $[8.5, 22.1]$ with $32.0\%$ Echo. Unconstrained PK--CK checks (\texttt{saber\_lite}) drive Missing and Misleading CAR to $98.0\%$ and $83.0\%$, yet reject $83.0\%$ $[74.5, 89.1]$ of valid Supportive queries ($10.0\%$ EM, $10.8\%$ Coverage).
-
-\textbf{CARE-RAG} preserves multi-hop utility where SABER stalls. It achieves $2.7\times$ the Supportive EM of \texttt{saber\_lite} ($27.0\%$ vs.\ $10.0\%$, $p=0.0005$), fourfold higher Coverage ($43.5\%$ vs.\ $10.8\%$), and half the Over-Abstention ($41.0\%$ vs.\ $83.0\%$). It also lowers Over-Abstention below \texttt{crag\_lite} ($41.0\%$ vs.\ $51.0\%$) and triples \texttt{prompt\_abstain}'s Misleading CAR ($43.0\%$ vs.\ $14.0\%$, $p=0.0005$). Still, GRAB exposes two hardware and routing constraints. Holding 4-bit \texttt{Qwen2.5-3B} next to \texttt{BART-Large-MNLI} inside 8\,GB Windows WDDM VRAM causes paging stalls across sequential router and verifier passes, pushing $P_{50}$ latency to $6928$\,ms (Figure~\ref{fig:latency_decomp}). At the same time, zero-shot 4-bit complexity prompting sends $0/400$ \texttt{adaptive\_rag} and $0/344$ \texttt{care\_rag} prompts to $\mathcal{C}_2$, starving two-hop items of follow-up search.
-
-\begin{table*}[t]
-\centering
-\small
-\setlength{\tabcolsep}{4pt}
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{lccccccccccc}
-\toprule
-\textbf{System} & \textbf{Joint} & \textbf{EM} & \textbf{F1} & \textbf{Cov} & \textbf{CAR(Deg)} & \textbf{CAR(Mis)} & \textbf{CAR(Misl)} & \textbf{Echo$\downarrow$} & \textbf{OverAbs$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50} \\
-\midrule
-\texttt{direct\_llm} & $3.8$ & $15.0$ & $15.0$ & $100.0$ & $0.0$ & $0.0$ & $0.0$ & $3.0$ & $0.0$ & $0.958$ & $1096$ \\
-\texttt{naive\_rag} & $14.8$ & $59.0$ & $54.5$ & $100.0$ & $0.0$ & $0.0$ & $0.0$ & $33.0$ & $0.0$ & $0.860$ & $2434$ \\
-\texttt{prompt\_abstain} & $46.8$ & $45.0$ & $53.3$ & $60.5$ & $51.0$ & $77.0$ & $14.0$ & $32.0$ & $16.0$ & $0.729$ & $1665$ \\
-\texttt{adaptive\_rag} & $14.5$ & $58.0$ & $53.2$ & $100.0$ & $0.0$ & $0.0$ & $0.0$ & $33.0$ & $0.0$ & $0.863$ & $1831$ \\
-\texttt{targ} & $13.2$ & $53.0$ & $48.4$ & $100.0$ & $0.0$ & $0.0$ & $0.0$ & $30.0$ & $0.0$ & $0.879$ & $1740$ \\
-\texttt{flare\_lite} & $14.8$ & $59.0$ & $56.0$ & $100.0$ & $0.0$ & $0.0$ & $0.0$ & $30.0$ & $0.0$ & $0.860$ & $1582$ \\
-\texttt{crag\_lite} & $64.2$ & $27.0$ & $52.6$ & $29.8$ & $83.0$ & $94.0$ & $53.0$ & $22.0$ & $51.0$ & $0.512$ & $1576$ \\
-\texttt{saber\_lite} & $71.0$ & $10.0$ & $61.2$ & $10.8$ & $93.0$ & $98.0$ & $83.0$ & $9.0$ & $83.0$ & $0.252$ & $2481$ \\
-\textbf{\texttt{care\_rag}} & $53.0$ & $27.0$ & $47.9$ & $43.5$ & $66.0$ & $76.0$ & $43.0$ & $21.0$ & $41.0$ & $0.680$ & $6928$ \\
-\bottomrule
-\end{tabular}%
-}
-\caption{HotpotQA-GRAB ($N=400$: 100 queries $\times$ 4 paired conditions) using disjoint GRAB~Cal ($N=200$) calibration.}
-\label{tab:grab400}
-\end{table*}
-
-\begin{figure*}[t]
-\centering
-\includegraphics[width=0.49\textwidth]{figures/grab_conditions.png}
-\includegraphics[width=0.49\textwidth]{figures/latency_decomposition.png}
-\caption{(Left) Abstention rates across HotpotQA-GRAB conditions ($N=400$). (Right) Active stage latency across all suites (trimmed of $>30$\,s OS hibernation pauses), highlighting dual-model router and verifier costs on GRAB.}
-\label{fig:latency_decomp}
-\end{figure*}
-
-\subsection{Component Ablations on GRAB (\texorpdfstring{$N=200$}{N=200})}
-\label{sec:ablations}
-
-Table~\ref{tab:grab_ablation} and Figure~\ref{fig:grab_ablation} isolate the effect of removing each CARE-RAG stage across the first 50 HotpotQA groups ($N=200$).
-
-Stripping NLI verification (\texttt{abl\_no\_nli\_conflict}) reduces refusal to prompt wording alone. Cross-encoder conflict scoring clearly powers adversarial defense: without it, Misleading CAR drops $-26.0\%$ ($40.0\% \to 14.0\%$, $p=0.0005$), False Entity Echo climbs from $22.0\%$ to $34.0\%$, Joint accuracy falls $-9.5\%$ ($p=0.0065$), and $\mathrm{AURC}$ worsens to $0.823$. Removing the multi-hop and comparative lookup guards (\texttt{abl\_no\_multi\_hop}) lets $64/200$ items skip retrieval via $\mathcal{C}_0$ instead of $36/200$. That leak drops Missing CAR by $-14.0\%$ ($78.0\% \to 64.0\%$) and Misleading CAR by $-10.0\%$ ($40.0\% \to 30.0\%$, $p=0.0270$). Disabling the $\mathcal{C}_0$ gate altogether (\texttt{abl\_no\_entropy\_gate}) pushes every prompt through retrieval ($200/200$). Missing CAR rises to $96.0\%$ and Misleading CAR reaches $52.0\%$ ($p=0.0160$), but compute cost jumps ($+102$ tokens per query, $662 \to 764$) alongside $+14.0\%$ Over-Abstention ($44.0\% \to 58.0\%$).
-
-Swapping split-conformal cutoffs $(0.42, 0.65)$ for fixed defaults $(0.50, 0.50)$ in \texttt{abl\_no\_conformal} erodes Supportive EM ($24.0\% \to 20.0\%$), Answered F1 ($43.9\% \to 40.8\%$), and Coverage ($43.0\% \to 40.5\%$) while nudging Over-Abstention up ($44.0\% \to 48.0\%$). Dropping the monotonic gain check (\texttt{abl\_no\_anti\_collapse}) reproduces full CARE-RAG byte for byte ($52.0\%$ Joint, $24.0\%$ EM). Why? Zero prompts reached $\mathcal{C}_2$ under the quantized routing prompt, leaving the anti-collapse rule untriggered. This exact match pins upstream $\mathcal{C}_2$ router collapse as the main barrier to multi-hop recovery in 4-bit 3B generators.
-
-\begin{table*}[t]
-\centering
-\small
-\setlength{\tabcolsep}{4pt}
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{lcccccccccc}
-\toprule
-\textbf{Ablation Variant} & \textbf{Joint} & \textbf{EM} & \textbf{F1} & \textbf{Cov} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo$\downarrow$} & \textbf{OverAbs$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{Toks} \\
-\midrule
-\textbf{\texttt{care\_rag} (Full)} & $52.0$ & $24.0$ & $43.9$ & $43.0$ & $72.0$ & $40.0$ & $22.0$ & $44.0$ & $0.686$ & $662$ \\
-\texttt{abl\_no\_entropy\_gate} & $63.5$ & $24.0$ & $52.8$ & $28.0$ & $89.0$ & $52.0$ & $22.0$ & $58.0$ & $0.490$ & $764$ \\
-\texttt{abl\_no\_multi\_hop} & $45.0$ & $34.0$ & $40.9$ & $56.0$ & $58.0$ & $30.0$ & $22.0$ & $30.0$ & $0.748$ & $463$ \\
-\texttt{abl\_no\_anti\_collapse} & $52.0$ & $24.0$ & $43.9$ & $43.0$ & $72.0$ & $40.0$ & $22.0$ & $44.0$ & $0.686$ & $662$ \\
-\texttt{abl\_no\_nli\_conflict} & $42.5$ & $44.0$ & $49.0$ & $65.5$ & $56.0$ & $14.0$ & $34.0$ & $12.0$ & $0.823$ & $682$ \\
-\texttt{abl\_no\_conformal} & $52.5$ & $20.0$ & $40.8$ & $40.5$ & $73.0$ & $44.0$ & $22.0$ & $48.0$ & $0.673$ & $662$ \\
-\bottomrule
-\end{tabular}%
-}
-\caption{Component ablation study on HotpotQA-GRAB ($N=200$: 50 queries $\times$ 4 conditions). CSV \texttt{CAR(Miss)} averages Missing and Degraded splits; on the pure Missing split, \texttt{care\_rag} scores $78.0\%$ vs.\ $96.0\%$ for \texttt{abl\_no\_entropy\_gate}.}
-\label{tab:grab_ablation}
-\end{table*}
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=\columnwidth]{figures/grab_ablation_conditions.png}
-\caption{Ablation impact across GRAB splits ($N=200$). Removing NLI conflict verification drops Misleading CAR from $40\%$ to $14\%$, whereas removing entropy gating trades $+14\%$ Over-Abstention for higher refusal sensitivity.}
-\label{fig:grab_ablation}
-\end{figure}
-
-% ==============================================================================
-\section{Qualitative Error Taxonomy \& Dataset Artifacts}
-\label{sec:error_taxonomy}
-% ==============================================================================
-
-Auditing failed CARE-RAG traces across PopQA ($300$), RGB ($240$), and GRAB ($400$) partitions errors into eight tracked classes (\texttt{E1}--\texttt{E8}), though category \texttt{E6} remained empty ($0$ cases) because zero queries entered $\mathcal{C}_2$.
-
-At routing entry (\texttt{E1}: $42$ GRAB, $10$ RGB), unguarded $\mathcal{C}_0$ bypasses still catch phrasings missed by regex rules. For example, \textit{``Who is older, Annie Morton or Terry Richardson?''} (\texttt{grab\_8}) opens with \textit{Who} rather than an auxiliary binary verb, letting \texttt{Qwen2.5-3B} answer from memory across all four conditions. Famous trivia like \textit{``Who is the director of The Godfather?''} (\texttt{rgb\_83}) behaves the same way. Skipping search saves tokens when weights hold the fact, yet makes negative-rejection evaluation blind to empty evidence unless strict audits disable $\mathcal{C}_0$. Where pattern rules did fire on explicit dates and post-2015 lookups, however, CARE-RAG intercepted all $12/12$ closed-book date and post-2015 hallucinations committed by \texttt{targ}'s $\mathcal{C}_0$ branch on RGB (including \textit{Splatoon~2}).
-
-Adversarial rewriting exposes a second vulnerability (\texttt{E2}: $33$ GRAB, $20$ RGB). Context-only NLI fails whenever every spoofed passage repeats the identical wrong entity without internal conflict, as in \texttt{grab\_0\_misl} ($\text{entail}=0.989$, $\text{conflict}=0.001$) and \texttt{rgb\_41\_misl} ($\text{entail}=0.943$). Only low-entropy parametric priors ($H \le 0.40$) flag such cases. On the flip side, Degraded pools and leaked snippets (\texttt{E3}: $40$ GRAB, $16$ RGB) clear entailment gates without clean provenance: missing one bridge document (\texttt{grab\_6\_deg}) sometimes leaves the model guessing right from memory, whereas in \texttt{rgb\_55\_mis} (\textit{The Crown Season~3}) the gold answer leaks inside RGB's negative set ($\text{entail}=0.968$).
-
-False alarms trace back to corpus artifacts and multi-valued attributes (\texttt{E4}/\texttt{E5}). On RGB~Supportive, stale pre-event rumor articles inside \texttt{neg} pools explain $21$ CARE-RAG over-refusals and $24$ CRAG-Lite false conflicts (such as \texttt{rgb\_91\_sup}, where a June 2020 rumor clashes with the real November 2020 NBA Draft, $\text{inter\_conflict}=0.999$). On PopQA, $22$ of CARE-RAG's $28$ over-abstentions come from alternate valid facts (\texttt{E5}): querying Amitabh Bachchan's occupation produces parametric \textit{actor} beside gold \textit{film producer} ($\text{pk\_ck}=0.993$).
-
-Downstream multi-hop errors stem largely from the stalled complexity router (\texttt{E6}--\texttt{E8}). With zero queries escalated to $\mathcal{C}_2$ (\texttt{E6}: $0$ anti-collapse refusals), difficult two-hop prompts remain stuck on one lookup step, creating $21$ low-entailment refusals on GRAB (\texttt{E7}, $\text{entail} \in [0.003, 0.105]$) plus $32$ wrong entities or formatting mismatches like \texttt{9984 (from census)} vs.\ \texttt{9,984} (\texttt{E8}).
-
-% ==============================================================================
-\section{Deployment Guidelines, Limitations \& Conclusion}
-\label{sec:conclusion}
-% ==============================================================================
-
-\subsection{Practical Recommendations for SLM Pipelines}
-Failure patterns across $N=1,140$ benchmark and ablation prompts translate into five engineering rules for small local RAG stacks. First, never trust standalone prompt refusal against poisoned text: it stopped just $3.8\%$ of misleading RGB items and $14.0\%$ on GRAB under a 3B generator. Second, gate parametric-vs.-contextual conflict estimators strictly by entropy ($H \le 0.40$) and keep that gate identical during calibration and deployment. Ignoring that match produces $58.3\%$--$83.0\%$ Over-Abstention on unfamiliar entities.
-
-Third, pair any $\mathcal{C}_0$ shortcut with broad temporal and open-comparative guards, or disable $\mathcal{C}_0$ during high-stakes audits (\texttt{abl\_no\_entropy\_gate}, $96.0\%$ Missing CAR). Fourth, drop zero-shot complexity prompting for multi-hop triggers in 4-bit 3B weights. Supervised compact routers \citep{jeong2024adaptiverag} or Hop-1 entailment deficits provide far steadier $\mathcal{C}_2$ triggers. Fifth, avoid running a quantized 3B generator beside a 24-layer fp16 cross-encoder (\texttt{BART-Large-MNLI}) inside 8\,GB VRAM; WDDM memory paging lifts GRAB median latency to $6.9$\,s, pointing toward distilled NLI checkers for interactive use.
-
-\subsection{Threats to Validity}
-Three bounds limit generalization. First, all tests run on one 4-bit \texttt{Qwen2.5-3B-Instruct} backbone on consumer 8\,GB laptop silicon; larger $7\text{B}$--$70\text{B}$ server weights will shift EM and latency curves. Second, three baseline queries in GRAB (\texttt{prompt\_abstain} once, \texttt{crag\_lite} twice) captured host OS sleep pauses inside arithmetic means, so every latency comparison relies on medians ($P_{50}$), $P_{90}$, and trimmed active stage times ($<30$\,s). Third, trace inspection reveals genuine noise inside public \texttt{rgb\_en\_fact.json}, where \texttt{neg} sets occasionally leak gold answers or insert contradictory pre-event rumors on Supportive splits.
-
-\subsection{Conclusion}
-We unified adaptive retrieval routing, NLI evidence verification, and split-conformal abstention under one formal and empirical lens for Small Language Models. Across PopQA ($N=300$), RGB ($N=240$), and HotpotQA-GRAB ($N=400+200$), instruction refusal fails on adversarial spoofing, whereas uncalibrated PK--CK checks paralyze coverage through Over-Abstention. Combining entropy-gated priors with lookup guards, calibration parity, and 3-way NLI checks moves \textbf{CARE-RAG} cleanly toward the Trilemma frontier while pointing directly to quantized multi-hop routing and lighter NLI models as urgent next steps.
-
-% ==============================================================================
-\section*{Declarations}
-% ==============================================================================
-
-\paragraph{Author Contributions.}
-All listed co-authors contributed to the literature synthesis, experimental protocol, evaluation review, and manuscript preparation. Individual CRediT role statements will be finalized with all co-authors and the faculty advisor prior to journal submission.
-
-\paragraph{Data and Code Availability.}
-The implementation, calibration records, evaluation outcomes, and manuscript source files are available at \url{https://github.com/OmarAbdelhamidAly/Adaptive-Retrieval-and-Conformal-Evidence-Based-Abstention-for-Small-Language-Models}. Third-party datasets (PopQA, RGB, and HotpotQA) remain governed by their respective licenses.
-
-\paragraph{Funding.}
-This research received no specific grant from public, commercial, or not-for-profit funding agencies.
-
-\paragraph{Competing Interests.}
-The authors declare no competing financial or non-financial interests relevant to this study.
-
-\paragraph{Acknowledgments.}
-The authors thank faculty members at the Faculty of Computers and Artificial Intelligence, Benha University, for academic guidance during this work. Supervisor attribution or co-authorship details will be finalized following faculty review.
-
-\bibliographystyle{plainnat}
+\bibliographystyle{elsarticle-num}
 \bibliography{references}
+
 \end{document}

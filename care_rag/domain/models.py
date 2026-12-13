@@ -49,6 +49,9 @@ class SystemVariant(str, Enum):
     FLARE_LITE = "flare_lite"
     CRAG_LITE = "crag_lite"
     SABER_LITE = "saber_lite"
+    FLARE = "flare"
+    CRAG = "crag"
+    SABER = "saber"
     CARE_RAG = "care_rag"
     # Ablation variants
     ABL_NO_ENTROPY_GATE = "abl_no_entropy_gate"
@@ -127,7 +130,7 @@ class ConformalThresholds:
     tau_entail: float = 0.60
     tau_contra: float = 0.45
     alpha: float = 0.10
-    min_monotonic_gain: float = 0.05
+    min_monotonic_gain: float = -0.02
 
     def __post_init__(self) -> None:
         if not (0.0 <= self.tau_entail <= 1.0):

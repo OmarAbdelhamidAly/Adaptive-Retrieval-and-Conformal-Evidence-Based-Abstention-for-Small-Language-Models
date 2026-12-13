@@ -1,0 +1,5884 @@
+[
+  {
+    "sample_id": "popqa_tail_333336",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Mirambeau",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 486.39389999152627,
+      "retriever_ms": 22.956500004511327,
+      "generator_ms": 641.6521000064677,
+      "verifier_ms": 107.45509999105707
+    },
+    "tokens": {
+      "router_tokens": 68,
+      "context_tokens": 45,
+      "prompt_tokens": 114,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9988055229187012,
+      "conflict_score": 0.00013380005839280784,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 56.25179999333341
+    },
+    "confidence_score": 0.9986718826814116,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_110614",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Dwayne Johnson's father is Rocky Johnson.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 427.822899990133,
+      "retriever_ms": 25.33269999548793,
+      "generator_ms": 1191.4896999951452,
+      "verifier_ms": 88.06249999906868
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 30,
+      "prompt_tokens": 95,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9983938336372375,
+      "conflict_score": 0.0004586815775837749,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 46.33990000002086
+    },
+    "confidence_score": 0.9979358887785749,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4854072",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Agha Hashar Kashmiri",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 899.6486000105506,
+      "retriever_ms": 24.38669999537524,
+      "generator_ms": 959.935899998527,
+      "verifier_ms": 87.43050000339281
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 43,
+      "prompt_tokens": 110,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.998325765132904,
+      "conflict_score": 0.00020233581017237157,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 44.62549999880139
+    },
+    "confidence_score": 0.9981237680803999,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_832908",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Ottawa",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 466.5597999992315,
+      "retriever_ms": 0.0,
+      "generator_ms": 438.69149999227375,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 49,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.9415640495717525,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_179252",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Bill Clinton's religion is Baptists.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 819.8564000049373,
+      "retriever_ms": 24.934400003985502,
+      "generator_ms": 982.0115000038641,
+      "verifier_ms": 80.41780001076404
+    },
+    "tokens": {
+      "router_tokens": 63,
+      "context_tokens": 33,
+      "prompt_tokens": 97,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9983386993408203,
+      "conflict_score": 0.00010958060011034831,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 40.831500009517185
+    },
+    "confidence_score": 0.9982293007870332,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_5937756",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Religion of Vladimir Putin: Russian Orthodox Church",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 484.1539000044577,
+      "retriever_ms": 22.393000006559305,
+      "generator_ms": 1084.7088000009535,
+      "verifier_ms": 81.50739999837242
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 36,
+      "prompt_tokens": 100,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9970685839653015,
+      "conflict_score": 0.00016884498472791165,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 42.76609999942593
+    },
+    "confidence_score": 0.9969002339354692,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_1030910",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Vladislav Matviyenko plays football.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 913.3050999953412,
+      "retriever_ms": 24.540200000046752,
+      "generator_ms": 1309.9308000091696,
+      "verifier_ms": 79.23760000267066
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 44,
+      "prompt_tokens": 112,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.9660887122154236,
+      "conflict_score": 0.000275586498901248,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 42.41320000437554
+    },
+    "confidence_score": 0.9658224712095961,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4086555",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Tim LaHaye",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 592.1218000003137,
+      "retriever_ms": 24.086899997200817,
+      "generator_ms": 574.5997000049101,
+      "verifier_ms": 96.94119999767281
+    },
+    "tokens": {
+      "router_tokens": 63,
+      "context_tokens": 56,
+      "prompt_tokens": 121,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.998721182346344,
+      "conflict_score": 0.00013536582991946489,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 61.59949999710079
+    },
+    "confidence_score": 0.9985859896246375,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6359560",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Seoul",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 352.71649999776855,
+      "retriever_ms": 0.0,
+      "generator_ms": 360.77700000896584,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 49,
+      "context_tokens": 0,
+      "prompt_tokens": 57,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9930907869711518,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6295668",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "London is the capital of Great Britain.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 267.929900001036,
+      "retriever_ms": 23.039899999275804,
+      "generator_ms": 986.3448999967659,
+      "verifier_ms": 115.28420001559425
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 66,
+      "prompt_tokens": 129,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9978533387184143,
+      "conflict_score": 0.00021277529594954103,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 81.59320001141168
+    },
+    "confidence_score": 0.9976410201789543,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3968129",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Romania",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 930.4005999874789,
+      "retriever_ms": 21.9035000045551,
+      "generator_ms": 349.7454000025755,
+      "verifier_ms": 86.47140000539366
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 49,
+      "prompt_tokens": 116,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.9155372381210327,
+      "conflict_score": 0.00021441026183310896,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 48.4061000024667
+    },
+    "confidence_score": 0.9153409375420892,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4350340",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 952.9866999801015,
+      "retriever_ms": 25.253699990571477,
+      "generator_ms": 903.6550000018906,
+      "verifier_ms": 110.46889999124687
+    },
+    "tokens": {
+      "router_tokens": 66,
+      "context_tokens": 35,
+      "prompt_tokens": 100,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9445793628692627,
+      "conflict_score": 0.9990643858909607,
+      "pk_ck_conflict": 0.9990643858909607,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 72.47099999221973
+    },
+    "confidence_score": 0.0008837617790078411,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6515624",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "George VI",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 334.30289999523666,
+      "retriever_ms": 0.0,
+      "generator_ms": 326.63169999432284,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 49,
+      "context_tokens": 0,
+      "prompt_tokens": 57,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9438050165772438,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2155451",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Michael Jackson: actor",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 692.824700003257,
+      "retriever_ms": 23.494599998230115,
+      "generator_ms": 570.5575000029057,
+      "verifier_ms": 106.02480001398362
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 41,
+      "prompt_tokens": 104,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9981831908226013,
+      "conflict_score": 0.00025325457681901753,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 71.22710000840016
+    },
+    "confidence_score": 0.9979303963610217,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5495438",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Gary David Goldberg",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 465.7734999927925,
+      "retriever_ms": 23.38489999237936,
+      "generator_ms": 456.8347000022186,
+      "verifier_ms": 107.47070000797976
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 54,
+      "prompt_tokens": 118,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9984167814254761,
+      "conflict_score": 0.00014804552483838052,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 71.44870000774972
+    },
+    "confidence_score": 0.9982689702890625,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_1194530",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Stan Lathan directed it.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 916.9693999865558,
+      "retriever_ms": 23.270499994396232,
+      "generator_ms": 753.5061999951722,
+      "verifier_ms": 111.89960000046995
+    },
+    "tokens": {
+      "router_tokens": 73,
+      "context_tokens": 67,
+      "prompt_tokens": 135,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9973980188369751,
+      "conflict_score": 0.0001320548908552155,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 67.42720000329427
+    },
+    "confidence_score": 0.9972663075504584,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_804606",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Moscow",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 344.9888000031933,
+      "retriever_ms": 0.0,
+      "generator_ms": 347.10709999490064,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9874657886102796,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1728083",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Debra Hill was the screenwriter.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 357.59949999919627,
+      "retriever_ms": 23.30699999583885,
+      "generator_ms": 981.4405999932205,
+      "verifier_ms": 111.1936999950558
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 81,
+      "prompt_tokens": 145,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9978694915771484,
+      "conflict_score": 0.00010783100151456892,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 75.90840000193566
+    },
+    "confidence_score": 0.9977618903104908,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5188636",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Miroslav Milutinovi\u0107 plays football.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 892.1588999946835,
+      "retriever_ms": 23.605499998666346,
+      "generator_ms": 1374.6959999989485,
+      "verifier_ms": 77.20480000716634
+    },
+    "tokens": {
+      "router_tokens": 73,
+      "context_tokens": 47,
+      "prompt_tokens": 117,
+      "generated_tokens": 13
+    },
+    "verification": {
+      "entail_score": 0.961057186126709,
+      "conflict_score": 0.0003452085074968636,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 36.08030000759754
+    },
+    "confidence_score": 0.960725421009867,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1762839",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Donald Trump is a real estate developer.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 853.7708999938332,
+      "retriever_ms": 22.60270000260789,
+      "generator_ms": 1003.4311000054004,
+      "verifier_ms": 78.74189999711234
+    },
+    "tokens": {
+      "router_tokens": 63,
+      "context_tokens": 29,
+      "prompt_tokens": 92,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9981796741485596,
+      "conflict_score": 0.00017371891590300947,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 41.959599999245256
+    },
+    "confidence_score": 0.99800627145769,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6295671",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "London is the capital of Great Britain.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 270.47390000370797,
+      "retriever_ms": 21.894699995755218,
+      "generator_ms": 968.1484000029741,
+      "verifier_ms": 117.70319999777712
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 66,
+      "prompt_tokens": 129,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9978533387184143,
+      "conflict_score": 0.00021277529594954103,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 75.62340000004042
+    },
+    "confidence_score": 0.9976410201789543,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_4165948",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Amsterdam",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 348.425899996073,
+      "retriever_ms": 0.0,
+      "generator_ms": 337.601099992753,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9972080115694553,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2967643",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Canberra",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 337.84900000318885,
+      "retriever_ms": 0.0,
+      "generator_ms": 360.0789999909466,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9804650824517012,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6516245",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "John Spencer, 8th Earl Spencer.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 886.7393999971682,
+      "retriever_ms": 23.641300009330735,
+      "generator_ms": 1068.2946000015363,
+      "verifier_ms": 90.63289998448454
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 41,
+      "prompt_tokens": 108,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.998683750629425,
+      "conflict_score": 0.00016168950241990387,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 44.053399993572384
+    },
+    "confidence_score": 0.9985222739507109,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6295670",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "London is the capital of Great Britain.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 273.8180000014836,
+      "retriever_ms": 25.506100006168708,
+      "generator_ms": 949.7754000040004,
+      "verifier_ms": 111.45210001268424
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 66,
+      "prompt_tokens": 129,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9978533387184143,
+      "conflict_score": 0.00021277529594954103,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 76.92380000662524
+    },
+    "confidence_score": 0.9976410201789543,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_34955",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Kristen Bjorn was the producer.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 913.9918000000762,
+      "retriever_ms": 22.844600011012517,
+      "generator_ms": 969.5570000039879,
+      "verifier_ms": 72.7138000074774
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 41,
+      "prompt_tokens": 105,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9984142780303955,
+      "conflict_score": 0.00014349028060678393,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 38.75560000597034
+    },
+    "confidence_score": 0.9982710152854791,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_694486",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Moscow",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 334.35770000505727,
+      "retriever_ms": 0.0,
+      "generator_ms": 348.95879999385215,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 49,
+      "context_tokens": 0,
+      "prompt_tokens": 57,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9807324260473251,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2731815",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Religion of Muhammad Ali: Nation of Islam",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 918.5563999926671,
+      "retriever_ms": 22.121500005596317,
+      "generator_ms": 1090.4879000008805,
+      "verifier_ms": 104.61429999850225
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 47,
+      "prompt_tokens": 111,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9960516095161438,
+      "conflict_score": 0.00030662232893519104,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 71.88479999604169
+    },
+    "confidence_score": 0.9957461978518943,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5199344",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Iran",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 259.4581000012113,
+      "retriever_ms": 0.0,
+      "generator_ms": 237.88609998882748,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.9792433977127075,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5453554",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Robby Benson directed Pilot.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 902.7941999956965,
+      "retriever_ms": 22.33680000063032,
+      "generator_ms": 767.3041999951238,
+      "verifier_ms": 76.771899999585
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 40,
+      "prompt_tokens": 103,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9979422688484192,
+      "conflict_score": 0.00014064842252992094,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 41.831499998806976
+    },
+    "confidence_score": 0.9978019098425297,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3744201",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Romania",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 330.7570000033593,
+      "retriever_ms": 0.0,
+      "generator_ms": 340.14220000244677,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 0,
+      "prompt_tokens": 62,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9679045155644417,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2696170",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Author of Facebook: Chris Hughes",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 363.4543000080157,
+      "retriever_ms": 21.885299996938556,
+      "generator_ms": 791.2444999965373,
+      "verifier_ms": 74.64449999679346
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 29,
+      "prompt_tokens": 92,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9977285265922546,
+      "conflict_score": 0.00010167995787924156,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 37.17139999207575
+    },
+    "confidence_score": 0.9976270775976959,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_6385442",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Juan L\u00f3pez Hita plays football.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 889.6701999910874,
+      "retriever_ms": 23.887900009867735,
+      "generator_ms": 868.0823999893619,
+      "verifier_ms": 79.25439999962691
+    },
+    "tokens": {
+      "router_tokens": 66,
+      "context_tokens": 36,
+      "prompt_tokens": 101,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9551937580108643,
+      "conflict_score": 0.00041386045631952584,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 43.02620000089519
+    },
+    "confidence_score": 0.9547984410863003,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5033447",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Luis Eduardo Maldonado plays football.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 681.472299998859,
+      "retriever_ms": 23.702899998170324,
+      "generator_ms": 1206.7315000022063,
+      "verifier_ms": 76.7043000087142
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 51,
+      "prompt_tokens": 118,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9765602946281433,
+      "conflict_score": 0.00044515938498079777,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 36.82950000802521
+    },
+    "confidence_score": 0.97612556964799,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5470706",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Tom Spezialy",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 871.5382000082172,
+      "retriever_ms": 22.790999995777383,
+      "generator_ms": 574.9030000006314,
+      "verifier_ms": 79.05690000916366
+    },
+    "tokens": {
+      "router_tokens": 63,
+      "context_tokens": 39,
+      "prompt_tokens": 103,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9985460042953491,
+      "conflict_score": 0.00012788927415385842,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 43.59280000790022
+    },
+    "confidence_score": 0.9984183009716505,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_1026220",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Country of Canton of Baugy: France",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 864.2046000022674,
+      "retriever_ms": 23.515799999586307,
+      "generator_ms": 1095.934600001783,
+      "verifier_ms": 84.62179999332875
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 40,
+      "prompt_tokens": 107,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9445818066596985,
+      "conflict_score": 0.0002487155725248158,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 43.98229999060277
+    },
+    "confidence_score": 0.9443468744548585,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_6051351",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "T\u00eabo: People's Republic of China",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 893.1823000166332,
+      "retriever_ms": 22.452699995483272,
+      "generator_ms": 1091.7923000088194,
+      "verifier_ms": 75.81449999997858
+    },
+    "tokens": {
+      "router_tokens": 63,
+      "context_tokens": 35,
+      "prompt_tokens": 99,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.949029266834259,
+      "conflict_score": 0.004950953647494316,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 42.08729999663774
+    },
+    "confidence_score": 0.9443306669240471,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1981146",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Pretoria",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 463.84880000550766,
+      "retriever_ms": 23.20720000716392,
+      "generator_ms": 442.9309999977704,
+      "verifier_ms": 123.19980000029318
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 44,
+      "prompt_tokens": 108,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9986188411712646,
+      "conflict_score": 0.0001019696646835655,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 76.71860000118613
+    },
+    "confidence_score": 0.9985170123428837,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6499110",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Mexico City",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 353.18479999841657,
+      "retriever_ms": 0.0,
+      "generator_ms": 331.18340000510216,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9905978227034211,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_2669696",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Tartaczek not in any country.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 854.3751999968663,
+      "retriever_ms": 0.0,
+      "generator_ms": 1071.2323999905493,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 0,
+      "prompt_tokens": 57,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.8818066567182541,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_2877692",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 470.6554000003962,
+      "retriever_ms": 21.871800010558218,
+      "generator_ms": 556.0327999992296,
+      "verifier_ms": 78.17510000313632
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 35,
+      "prompt_tokens": 98,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.00024640467017889023,
+      "conflict_score": 0.9981070756912231,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 41.591400004108436
+    },
+    "confidence_score": 4.6642538997776484e-07,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5713334",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Sebaki Devi Das Tatma is a politician.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 676.8102000060026,
+      "retriever_ms": 24.693900006241165,
+      "generator_ms": 1415.5979000061052,
+      "verifier_ms": 83.03520000481512
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 50,
+      "prompt_tokens": 119,
+      "generated_tokens": 13
+    },
+    "verification": {
+      "entail_score": 0.9955039620399475,
+      "conflict_score": 0.0006667469278909266,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 45.31450000649784
+    },
+    "confidence_score": 0.9948402128315541,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1546461",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Mike Flanagan is a screenwriter.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 873.9264999894658,
+      "retriever_ms": 20.682400005171075,
+      "generator_ms": 1002.8528000111692,
+      "verifier_ms": 105.3564999892842
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 42,
+      "prompt_tokens": 106,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9949819445610046,
+      "conflict_score": 0.0022988568525761366,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 71.51409999642055
+    },
+    "confidence_score": 0.9926946234995611,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1981147",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Pretoria",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 523.1133999914164,
+      "retriever_ms": 27.39350000047125,
+      "generator_ms": 455.7887999981176,
+      "verifier_ms": 120.06910001218785
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 44,
+      "prompt_tokens": 108,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9986188411712646,
+      "conflict_score": 0.0001019696646835655,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 79.92480001121294
+    },
+    "confidence_score": 0.9985170123428837,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3939174",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Donald Robert Macgregor is a politician.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 475.86520000186283,
+      "retriever_ms": 23.404200008371845,
+      "generator_ms": 1059.3444999976782,
+      "verifier_ms": 70.583800013992
+    },
+    "tokens": {
+      "router_tokens": 65,
+      "context_tokens": 40,
+      "prompt_tokens": 106,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9968311190605164,
+      "conflict_score": 0.0002997538249474019,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 37.11220000695903
+    },
+    "confidence_score": 0.9965323151197514,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5013533",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Stephen Marlowe",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 508.0721000122139,
+      "retriever_ms": 22.045999998226762,
+      "generator_ms": 555.2482000057353,
+      "verifier_ms": 105.9879000094952
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 51,
+      "prompt_tokens": 115,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9983162879943848,
+      "conflict_score": 0.0002820122172124684,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 71.23690001026262
+    },
+    "confidence_score": 0.9980347506045282,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5507893",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "P\u00e2r\u00e2ul Bogat: Romania",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 398.39410000422504,
+      "retriever_ms": 30.09270000620745,
+      "generator_ms": 1059.888099989621,
+      "verifier_ms": 79.87180001509842
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 35,
+      "prompt_tokens": 103,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9507356882095337,
+      "conflict_score": 0.00014042574912309647,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 45.767400006297976
+    },
+    "confidence_score": 0.9506021804382988,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_2396260",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 363.8158999965526,
+      "retriever_ms": 21.1150999966776,
+      "generator_ms": 935.1748999906704,
+      "verifier_ms": 106.10030000680126
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 41,
+      "prompt_tokens": 106,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9792155623435974,
+      "conflict_score": 0.999556839466095,
+      "pk_ck_conflict": 0.999556839466095,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 70.0113000057172
+    },
+    "confidence_score": 0.00043394969141630213,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6297092",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Olympias is the mother.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 904.3284000072163,
+      "retriever_ms": 20.431299999472685,
+      "generator_ms": 829.6098999999231,
+      "verifier_ms": 70.60759999149013
+    },
+    "tokens": {
+      "router_tokens": 66,
+      "context_tokens": 35,
+      "prompt_tokens": 100,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9944774508476257,
+      "conflict_score": 0.0017894438933581114,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 35.55499999492895
+    },
+    "confidence_score": 0.9926978892461241,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_6218249",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Xaga is in the People's Republic of China.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 909.2998999985866,
+      "retriever_ms": 21.770299994386733,
+      "generator_ms": 1276.0427999892272,
+      "verifier_ms": 73.5897999984445
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 34,
+      "prompt_tokens": 97,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.9907342195510864,
+      "conflict_score": 0.00036147248465567827,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 39.673499995842576
+    },
+    "confidence_score": 0.9903760963911119,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3362656",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Rhythm and blues",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 390.12939999520313,
+      "retriever_ms": 19.552999990992248,
+      "generator_ms": 537.7097999880789,
+      "verifier_ms": 75.73529999353923
+    },
+    "tokens": {
+      "router_tokens": 53,
+      "context_tokens": 35,
+      "prompt_tokens": 96,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9438557028770447,
+      "conflict_score": 0.008968543261289597,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 41.486599991912954
+    },
+    "confidence_score": 0.935390692173377,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4966829",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 388.42529999965336,
+      "retriever_ms": 19.12810000067111,
+      "generator_ms": 1055.1282999949763,
+      "verifier_ms": 110.43820000486448
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 41,
+      "prompt_tokens": 103,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9602717161178589,
+      "conflict_score": 0.9667114019393921,
+      "pk_ck_conflict": 0.9667114019393921,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 77.26010000624228
+    },
+    "confidence_score": 0.03196609918681759,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_1127226",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Georges Sari",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 690.8062000002246,
+      "retriever_ms": 21.014199999626726,
+      "generator_ms": 544.5078999910038,
+      "verifier_ms": 106.02089999883901
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 53,
+      "prompt_tokens": 117,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9982878565788269,
+      "conflict_score": 0.0001980275847017765,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 71.91759999841452
+    },
+    "confidence_score": 0.9980901680457515,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2155469",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Mother is Katherine Jackson.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 620.9050999896135,
+      "retriever_ms": 19.552100013243034,
+      "generator_ms": 638.389300002018,
+      "verifier_ms": 68.95280000753701
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 28,
+      "prompt_tokens": 92,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.993665337562561,
+      "conflict_score": 0.001990746706724167,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 37.37239999463782
+    },
+    "confidence_score": 0.9916872015642224,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6400081",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Nancy Hanks Lincoln",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 519.7263000009116,
+      "retriever_ms": 21.29449999483768,
+      "generator_ms": 623.0735999997705,
+      "verifier_ms": 73.62670000293292
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 32,
+      "prompt_tokens": 96,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.9986348748207092,
+      "conflict_score": 0.0001289038045797497,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 38.39230000448879
+    },
+    "confidence_score": 0.9985061469859589,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3274434",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Romania",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 314.4099000055576,
+      "retriever_ms": 0.0,
+      "generator_ms": 334.5640000043204,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 53,
+      "context_tokens": 0,
+      "prompt_tokens": 61,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9731576330959797,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6471075",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Islam",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 256.9128999894019,
+      "retriever_ms": 21.89060000819154,
+      "generator_ms": 232.74079999828245,
+      "verifier_ms": 113.71650001092348
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 54,
+      "prompt_tokens": 117,
+      "generated_tokens": 2
+    },
+    "verification": {
+      "entail_score": 0.9973688125610352,
+      "conflict_score": 0.00010405370267108083,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 79.15010000579059
+    },
+    "confidence_score": 0.9972650326431596,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3282404",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Georgia",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 231.24959999404382,
+      "retriever_ms": 0.0,
+      "generator_ms": 230.8292999950936,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 57,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.8603436052799225,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_6370984",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Heinrich Fasching is Catholic.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 862.6920999959111,
+      "retriever_ms": 21.25819999491796,
+      "generator_ms": 1051.363599995966,
+      "verifier_ms": 73.13419999263715
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 35,
+      "prompt_tokens": 102,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.995868980884552,
+      "conflict_score": 0.00020743302593473345,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 38.11959999438841
+    },
+    "confidence_score": 0.9956624047684126,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_3170519",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Marilyn Monroe's religion is Judaism.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 887.3997000046074,
+      "retriever_ms": 21.322800006601028,
+      "generator_ms": 1042.5606000062544,
+      "verifier_ms": 71.41299999784678
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 34,
+      "prompt_tokens": 98,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9972641468048096,
+      "conflict_score": 0.00010568121797405183,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 37.694300001021475
+    },
+    "confidence_score": 0.9971587547151334,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5269520",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Nelson Semperena plays football.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 879.5814000040991,
+      "retriever_ms": 20.06470000196714,
+      "generator_ms": 934.1885000030743,
+      "verifier_ms": 73.90090000990313
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 38,
+      "prompt_tokens": 103,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9430301785469055,
+      "conflict_score": 0.00044699915451928973,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 40.49690000829287
+    },
+    "confidence_score": 0.9426086448544089,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_2805229",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Author of Find Me: Rosie O'Donnell",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 580.31309999933,
+      "retriever_ms": 21.587499999441206,
+      "generator_ms": 1154.7800000116695,
+      "verifier_ms": 72.72129999182653
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 31,
+      "prompt_tokens": 95,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9989198446273804,
+      "conflict_score": 9.526069334242493e-05,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 37.643200004822575
+    },
+    "confidence_score": 0.9988246868303876,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4465229",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Eslamabad-e Mashayekh: Iran",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 263.75549999647774,
+      "retriever_ms": 19.710000007762574,
+      "generator_ms": 1276.363199998741,
+      "verifier_ms": 71.25540000561159
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 46,
+      "prompt_tokens": 116,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.9472695589065552,
+      "conflict_score": 0.00016909818805288523,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 36.351999995531514
+    },
+    "confidence_score": 0.9471093773405465,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_494409",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Debra Hill was the producer.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 369.69950000639074,
+      "retriever_ms": 19.60519999556709,
+      "generator_ms": 835.770899997442,
+      "verifier_ms": 102.23879999830388
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 52,
+      "prompt_tokens": 115,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9978591799736023,
+      "conflict_score": 0.00010825193749042228,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 69.72840000526048
+    },
+    "confidence_score": 0.9977511597840275,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2142170",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "George VI's mother is Mary of Teck.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 410.126400005538,
+      "retriever_ms": 20.93530001002364,
+      "generator_ms": 1132.6963000028627,
+      "verifier_ms": 76.7548000003444
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 30,
+      "prompt_tokens": 94,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9975282549858093,
+      "conflict_score": 0.0007252186769619584,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 41.601799995987676
+    },
+    "confidence_score": 0.9968048288644964,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_308450",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Jam Handy produced Hired!",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 381.5764000028139,
+      "retriever_ms": 19.98959999764338,
+      "generator_ms": 719.1136000037659,
+      "verifier_ms": 66.84430000314023
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 36,
+      "prompt_tokens": 101,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.997032642364502,
+      "conflict_score": 0.00013672991190105677,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 34.072299997205846
+    },
+    "confidence_score": 0.996896318179149,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4591743",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Romania",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 319.4336000015028,
+      "retriever_ms": 0.0,
+      "generator_ms": 342.8745999990497,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 53,
+      "context_tokens": 0,
+      "prompt_tokens": 61,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.984375529922545,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2731813",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Religion of Muhammad Ali: Nation of Islam",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 852.98059998604,
+      "retriever_ms": 21.83610000065528,
+      "generator_ms": 1001.1385000107111,
+      "verifier_ms": 102.15759999118745
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 47,
+      "prompt_tokens": 111,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9960516095161438,
+      "conflict_score": 0.00030662232893519104,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 69.19939999352209
+    },
+    "confidence_score": 0.9957461978518943,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6368178",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Religion of Afghanistan: Islam",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 724.0214000048582,
+      "retriever_ms": 22.530500005814247,
+      "generator_ms": 694.8138999869116,
+      "verifier_ms": 68.0887999915285
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 25,
+      "prompt_tokens": 88,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9972149133682251,
+      "conflict_score": 9.399018017575145e-05,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 36.61619999911636
+    },
+    "confidence_score": 0.9971211849588437,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_5015775",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "New Delhi",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 319.8195000004489,
+      "retriever_ms": 0.0,
+      "generator_ms": 324.21740000427235,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9913222156465054,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_2712125",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "W\u0142adys\u0142aw S\u0142awny is a photographer.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 441.365600010613,
+      "retriever_ms": 21.885299996938556,
+      "generator_ms": 1258.6277999944286,
+      "verifier_ms": 111.38539998501074
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 46,
+      "prompt_tokens": 114,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.9977144002914429,
+      "conflict_score": 0.00018055489636026323,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 73.56459999573417
+    },
+    "confidence_score": 0.9975342580713011,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3448351",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Barre Denis: Saint Lucia",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 672.6391000120202,
+      "retriever_ms": 20.32750000944361,
+      "generator_ms": 739.3226999993203,
+      "verifier_ms": 79.48610000312328
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 32,
+      "prompt_tokens": 96,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9085336327552795,
+      "conflict_score": 0.0002710761036723852,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 46.18280001159292
+    },
+    "confidence_score": 0.9082873509980569,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_296572",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Prague",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 533.148100003018,
+      "retriever_ms": 20.46669999253936,
+      "generator_ms": 375.565700000152,
+      "verifier_ms": 125.74509999831207
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 56,
+      "prompt_tokens": 125,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.9750287532806396,
+      "conflict_score": 8.046952279983088e-05,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 78.91389999713283
+    },
+    "confidence_score": 0.974950293182147,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6295667",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "London is the capital of Great Britain.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 276.8095999927027,
+      "retriever_ms": 19.42530000815168,
+      "generator_ms": 960.5581000068923,
+      "verifier_ms": 114.64729999715928
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 66,
+      "prompt_tokens": 129,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9978533387184143,
+      "conflict_score": 0.00021277529594954103,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 81.97389999986626
+    },
+    "confidence_score": 0.9976410201789543,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_1114616",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Author of Saint is Lino Rulli.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 357.78340000251774,
+      "retriever_ms": 21.825199990416877,
+      "generator_ms": 1125.140600008308,
+      "verifier_ms": 76.44910000090022
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 29,
+      "prompt_tokens": 92,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9984580278396606,
+      "conflict_score": 0.00016580997908022255,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 39.44950000732206
+    },
+    "confidence_score": 0.9982924735349521,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1660531",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "London",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 233.0318000022089,
+      "retriever_ms": 0.0,
+      "generator_ms": 232.14500000176486,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 47,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.9956196513958275,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2203391",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Madrid",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 342.74829999776557,
+      "retriever_ms": 0.0,
+      "generator_ms": 321.07979999273084,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9916949365288019,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_636616",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Beijing",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 318.84120000177063,
+      "retriever_ms": 0.0,
+      "generator_ms": 336.9382999953814,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 52,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9963754019699991,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4267804",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 273.95469999464694,
+      "retriever_ms": 20.871600005193613,
+      "generator_ms": 228.28719999233726,
+      "verifier_ms": 103.15779999655206
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 44,
+      "prompt_tokens": 110,
+      "generated_tokens": 2
+    },
+    "verification": {
+      "entail_score": 0.9520787596702576,
+      "conflict_score": 0.9996566772460938,
+      "pk_ck_conflict": 0.9996566772460938,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 68.86980000126641
+    },
+    "confidence_score": 0.0003268703017056396,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6515620",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Elizabeth II's religion is Anglicanism.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 879.5022999984212,
+      "retriever_ms": 22.778300000936724,
+      "generator_ms": 913.1361000036122,
+      "verifier_ms": 75.25189999432769
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 28,
+      "prompt_tokens": 92,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9964123368263245,
+      "conflict_score": 0.00024791559553705156,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 39.061899995431304
+    },
+    "confidence_score": 0.9961653106684397,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_3030578",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Ankara",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 429.64620000566356,
+      "retriever_ms": 0.0,
+      "generator_ms": 550.381599998218,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 49,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.8519538044929504,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_4165947",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Amsterdam",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 362.37010000331793,
+      "retriever_ms": 0.0,
+      "generator_ms": 328.0318999895826,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9972080115694553,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_1081675",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Chalhuacocha is in Peru.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 846.3408000097843,
+      "retriever_ms": 21.83050000166986,
+      "generator_ms": 1002.9959999956191,
+      "verifier_ms": 70.7595999847399
+    },
+    "tokens": {
+      "router_tokens": 68,
+      "context_tokens": 34,
+      "prompt_tokens": 100,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.992813766002655,
+      "conflict_score": 0.00037813506787642837,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 37.876299989875406
+    },
+    "confidence_score": 0.992438348301859,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6295669",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "London is the capital of Great Britain.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 251.7342000064673,
+      "retriever_ms": 20.702399997389875,
+      "generator_ms": 940.4682000022149,
+      "verifier_ms": 112.86379999364726
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 66,
+      "prompt_tokens": 129,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9978533387184143,
+      "conflict_score": 0.00021277529594954103,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 81.79250000102911
+    },
+    "confidence_score": 0.9976410201789543,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_6089701",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Valea Plesu River: Romania",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 370.4729999881238,
+      "retriever_ms": 0.0,
+      "generator_ms": 1097.5615000061225,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 52,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.8578533232212067,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_983453",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Action game",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 365.89549999916926,
+      "retriever_ms": 25.290399993536994,
+      "generator_ms": 347.26579999551177,
+      "verifier_ms": 79.03140000416897
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 39,
+      "prompt_tokens": 101,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.9661123752593994,
+      "conflict_score": 0.003216204699128866,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 42.04469999240246
+    },
+    "confidence_score": 0.9630051600982036,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_1381880",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Canoeing",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 381.7276999907335,
+      "retriever_ms": 22.71160000236705,
+      "generator_ms": 453.9363000076264,
+      "verifier_ms": 120.64310000278056
+    },
+    "tokens": {
+      "router_tokens": 91,
+      "context_tokens": 101,
+      "prompt_tokens": 184,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9595587253570557,
+      "conflict_score": 0.0009369109175167978,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 80.06320000276901
+    },
+    "confidence_score": 0.9586597043112701,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6184067",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Jerusalem",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 353.94800000358373,
+      "retriever_ms": 0.0,
+      "generator_ms": 368.0622999963816,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.8628157824277878,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6400080",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Thomas Lincoln is the father.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 353.0272999923909,
+      "retriever_ms": 22.664200005237944,
+      "generator_ms": 743.5964999895077,
+      "verifier_ms": 116.22319999150932
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 47,
+      "prompt_tokens": 111,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9967824220657349,
+      "conflict_score": 0.000592620053794235,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 74.501600000076
+    },
+    "confidence_score": 0.9961917088131491,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2725932",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Warsaw",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 326.6551000124309,
+      "retriever_ms": 0.0,
+      "generator_ms": 359.4621999945957,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.991697727702558,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1939901",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Jakarta",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 356.6097000002628,
+      "retriever_ms": 0.0,
+      "generator_ms": 407.5671000027796,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9945809999480844,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5727009",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Author of Shadow: Dean Wesley Smith",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 480.4607000114629,
+      "retriever_ms": 19.24209999560844,
+      "generator_ms": 1020.7878000073833,
+      "verifier_ms": 87.51569998275954
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 33,
+      "prompt_tokens": 96,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9988282322883606,
+      "conflict_score": 9.232136653736234e-05,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 42.96579999208916
+    },
+    "confidence_score": 0.9987360191010196,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1140403",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Tokyo",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 415.67820000636857,
+      "retriever_ms": 0.0,
+      "generator_ms": 442.5096999912057,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9861247818917036,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_2947312",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Wojciech Jarmu\u017c plays football.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 575.3623999917181,
+      "retriever_ms": 21.089100002427585,
+      "generator_ms": 1396.5994000027422,
+      "verifier_ms": 88.56650000961963
+    },
+    "tokens": {
+      "router_tokens": 68,
+      "context_tokens": 44,
+      "prompt_tokens": 112,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.9731034636497498,
+      "conflict_score": 0.00032326747896149755,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 49.91570000129286
+    },
+    "confidence_score": 0.972788890946287,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1416925",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Red and white colors.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 243.29149999539368,
+      "retriever_ms": 0.0,
+      "generator_ms": 675.2979000011692,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 58,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.9402605183422565,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6471074",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Islam",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 261.6785999853164,
+      "retriever_ms": 22.761000000173226,
+      "generator_ms": 235.17139999603387,
+      "verifier_ms": 110.66150000260677
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 54,
+      "prompt_tokens": 117,
+      "generated_tokens": 2
+    },
+    "verification": {
+      "entail_score": 0.9973688125610352,
+      "conflict_score": 0.00010405370267108083,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 78.42320000054315
+    },
+    "confidence_score": 0.9972650326431596,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4715094",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "John Gwynn is Anglican.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 966.9094999990193,
+      "retriever_ms": 21.016800004872493,
+      "generator_ms": 1232.8038999985438,
+      "verifier_ms": 85.46380000188947
+    },
+    "tokens": {
+      "router_tokens": 68,
+      "context_tokens": 40,
+      "prompt_tokens": 106,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9962338805198669,
+      "conflict_score": 0.00016608813893981278,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 48.39840000204276
+    },
+    "confidence_score": 0.9960684178887026,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6432170",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Manila is the capital of Philippines.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 506.44359999569133,
+      "retriever_ms": 20.175199999357574,
+      "generator_ms": 1159.4983999966644,
+      "verifier_ms": 96.96140000596642
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 31,
+      "prompt_tokens": 94,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9986856579780579,
+      "conflict_score": 0.00011026287393178791,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 62.387600002693944
+    },
+    "confidence_score": 0.9985755400272548,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_6251694",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Poland",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 397.7186999982223,
+      "retriever_ms": 0.0,
+      "generator_ms": 396.6234999970766,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 0,
+      "prompt_tokens": 62,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9767436478286982,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_593981",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "London",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 241.54369998723269,
+      "retriever_ms": 0.0,
+      "generator_ms": 251.55689999519382,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 57,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.9966301708482206,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5453555",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Kevin Falls was the screenwriter.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 811.7314000119222,
+      "retriever_ms": 20.890400002826937,
+      "generator_ms": 1065.6815999973333,
+      "verifier_ms": 74.95389999530744
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 43,
+      "prompt_tokens": 107,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9978203773498535,
+      "conflict_score": 0.00023828912526369095,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 41.64399999717716
+    },
+    "confidence_score": 0.9975826076049645,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_5815001",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Barack Obama Sr.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 1154.3185000045924,
+      "retriever_ms": 20.999500004108995,
+      "generator_ms": 732.9881000041496,
+      "verifier_ms": 94.85159999167081
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 32,
+      "prompt_tokens": 96,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.9984149932861328,
+      "conflict_score": 0.0001912109728436917,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 41.6209999966668
+    },
+    "confidence_score": 0.9982240853839648,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6295674",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "London is the capital of Great Britain.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 286.9169000041438,
+      "retriever_ms": 19.70930000243243,
+      "generator_ms": 1098.193400001037,
+      "verifier_ms": 111.59270000644028
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 66,
+      "prompt_tokens": 129,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9978533387184143,
+      "conflict_score": 0.00021277529594954103,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 80.1359000033699
+    },
+    "confidence_score": 0.9976410201789543,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6302289",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Author of James Bond: Ian Fleming",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 471.57409999636,
+      "retriever_ms": 19.673100003274158,
+      "generator_ms": 935.282600010396,
+      "verifier_ms": 74.65750000847038
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 32,
+      "prompt_tokens": 96,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9986288547515869,
+      "conflict_score": 9.069460065802559e-05,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 40.53600000042934
+    },
+    "confidence_score": 0.9985382845063996,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3229412",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Romania",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 371.08330000774004,
+      "retriever_ms": 0.0,
+      "generator_ms": 441.41399998625275,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 52,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9778120517730713,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2839162",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Rome",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 434.2412999976659,
+      "retriever_ms": 0.0,
+      "generator_ms": 425.6524999946123,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9969588948879391,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1408084",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Robert Kardashian",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 1140.49759999034,
+      "retriever_ms": 20.311000000219792,
+      "generator_ms": 390.7649000029778,
+      "verifier_ms": 94.08599999733269
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 28,
+      "prompt_tokens": 92,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.998805046081543,
+      "conflict_score": 0.00012182629143353552,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 40.63479999604169
+    },
+    "confidence_score": 0.9986833653669137,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6368219",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Kabul",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 648.2983000023523,
+      "retriever_ms": 20.31919998989906,
+      "generator_ms": 501.1034000053769,
+      "verifier_ms": 76.86570000078063
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 30,
+      "prompt_tokens": 93,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9985247254371643,
+      "conflict_score": 9.634548041503876e-05,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 41.127200005576015
+    },
+    "confidence_score": 0.9984285220927858,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5749111",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 1061.0607999988133,
+      "retriever_ms": 21.23779999965336,
+      "generator_ms": 830.5828000011388,
+      "verifier_ms": 123.85390000417829
+    },
+    "tokens": {
+      "router_tokens": 65,
+      "context_tokens": 38,
+      "prompt_tokens": 103,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9463388919830322,
+      "conflict_score": 0.9993101358413696,
+      "pk_ck_conflict": 0.9993101358413696,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 79.03049999731593
+    },
+    "confidence_score": 0.0006528452834970722,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4232627",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Gerd Schwidrowski plays football.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 1109.1670999885537,
+      "retriever_ms": 21.860300010303035,
+      "generator_ms": 1355.2878000045894,
+      "verifier_ms": 96.8387999892002
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 47,
+      "prompt_tokens": 114,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9585254192352295,
+      "conflict_score": 0.0003855966788250953,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 50.738199992338195
+    },
+    "confidence_score": 0.958155815017003,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3927118",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Romania",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 1203.5923000075854,
+      "retriever_ms": 19.391599998925813,
+      "generator_ms": 416.78200000023935,
+      "verifier_ms": 109.21749999397434
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 39,
+      "prompt_tokens": 103,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.8807064890861511,
+      "conflict_score": 0.0003354365471750498,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 56.111500001861714
+    },
+    "confidence_score": 0.8804110679423774,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1728078",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Debra Hill was the producer.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 495.58750000142027,
+      "retriever_ms": 19.225800002459437,
+      "generator_ms": 958.3291999879293,
+      "verifier_ms": 115.59020000277087
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 52,
+      "prompt_tokens": 115,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9978591799736023,
+      "conflict_score": 0.00010825193749042228,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 80.62090000021271
+    },
+    "confidence_score": 0.9977511597840275,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_4548221",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "New York City is not a capital.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 953.7947000062559,
+      "retriever_ms": 0.0,
+      "generator_ms": 1061.9727000012062,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 0,
+      "prompt_tokens": 58,
+      "generated_tokens": 9
+    },
+    "verification": null,
+    "confidence_score": 0.9668936021625996,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4906189",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Ladislav \u017d\u00e1k plays football.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 1077.964099997189,
+      "retriever_ms": 20.532900001853704,
+      "generator_ms": 1481.460299997707,
+      "verifier_ms": 88.4239000006346
+    },
+    "tokens": {
+      "router_tokens": 68,
+      "context_tokens": 45,
+      "prompt_tokens": 112,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.973089337348938,
+      "conflict_score": 0.000269569136435166,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 42.04369999933988
+    },
+    "confidence_score": 0.9728270224965946,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3979417",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Religion is Catholic Church.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 1111.840999990818,
+      "retriever_ms": 20.630900005926378,
+      "generator_ms": 985.1435000018682,
+      "verifier_ms": 85.6636999960756
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 35,
+      "prompt_tokens": 102,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9904196858406067,
+      "conflict_score": 0.00047222073771990836,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 46.07419999956619
+    },
+    "confidence_score": 0.9899519891259068,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5623957",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Roland Repisk\u00fd plays football.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 427.48959999880753,
+      "retriever_ms": 19.15740000549704,
+      "generator_ms": 1155.7312999939313,
+      "verifier_ms": 91.32779999345075
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 41,
+      "prompt_tokens": 106,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9485384821891785,
+      "conflict_score": 0.0003991112462244928,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 48.61309999250807
+    },
+    "confidence_score": 0.9481599098134601,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_5777300",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Prince: Funk & Rock Music",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 1050.6983999948716,
+      "retriever_ms": 20.729500000015832,
+      "generator_ms": 949.1960000013933,
+      "verifier_ms": 96.55499999644235
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 29,
+      "prompt_tokens": 90,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.5151863694190979,
+      "conflict_score": 0.026373527944087982,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 49.96519999986049
+    },
+    "confidence_score": 0.5015990873088101,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4520346",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Hwang Byung-ju plays football.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 618.299499998102,
+      "retriever_ms": 21.48229999875184,
+      "generator_ms": 1047.4509999912698,
+      "verifier_ms": 80.59599999978673
+    },
+    "tokens": {
+      "router_tokens": 66,
+      "context_tokens": 41,
+      "prompt_tokens": 108,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9543071389198303,
+      "conflict_score": 0.00031210831366479397,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 44.047899995348416
+    },
+    "confidence_score": 0.9540092917279838,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1824463",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Producer of Game of Thrones: David Benioff",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 960.0308999943081,
+      "retriever_ms": 21.449400010169484,
+      "generator_ms": 1151.866100000916,
+      "verifier_ms": 79.40650000819005
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 37,
+      "prompt_tokens": 102,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.99649977684021,
+      "conflict_score": 0.0001536474155727774,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 42.93950001010671
+    },
+    "confidence_score": 0.9963466672248796,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_2038373",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Goreme, Turkey",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 999.9510000052396,
+      "retriever_ms": 0.0,
+      "generator_ms": 628.7289999891073,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 53,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.9218942448496819,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6300717",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Islamabad",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 359.2069000005722,
+      "retriever_ms": 0.0,
+      "generator_ms": 345.75609999592416,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9099449068307877,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2142163",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Anglicanism",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 818.0358000099659,
+      "retriever_ms": 20.056099994690157,
+      "generator_ms": 428.8042999978643,
+      "verifier_ms": 107.23690000304487
+    },
+    "tokens": {
+      "router_tokens": 63,
+      "context_tokens": 58,
+      "prompt_tokens": 122,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9979010820388794,
+      "conflict_score": 0.00026071019237861037,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 73.27860000077635
+    },
+    "confidence_score": 0.9976409190558062,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5727010",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Author of Shadow: Dean Wesley Smith",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 422.68749998766,
+      "retriever_ms": 19.838499996694736,
+      "generator_ms": 857.8326000133529,
+      "verifier_ms": 75.66229999065399
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 33,
+      "prompt_tokens": 96,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9988282322883606,
+      "conflict_score": 9.232136653736234e-05,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 43.41529999510385
+    },
+    "confidence_score": 0.9987360191010196,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5453489",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Kevin Falls was the screenwriter.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 730.7218000059947,
+      "retriever_ms": 19.736500005819835,
+      "generator_ms": 941.682699994999,
+      "verifier_ms": 85.84949999931268
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 43,
+      "prompt_tokens": 107,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9978203773498535,
+      "conflict_score": 0.00023828912526369095,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 44.173100002808496
+    },
+    "confidence_score": 0.9975826076049645,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2142166",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "George V",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 397.647899997537,
+      "retriever_ms": 21.684499995899387,
+      "generator_ms": 318.53760000376496,
+      "verifier_ms": 117.68759999540634
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 44,
+      "prompt_tokens": 108,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.9988119602203369,
+      "conflict_score": 0.00013670665794052184,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 83.33750000747386
+    },
+    "confidence_score": 0.9986754159753441,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4210200",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Kimberley",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 278.5246000130428,
+      "retriever_ms": 20.376699991174974,
+      "generator_ms": 442.29300000006333,
+      "verifier_ms": 105.93930000322871
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 64,
+      "prompt_tokens": 128,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9508074522018433,
+      "conflict_score": 0.0002803841489367187,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 69.65010000567418
+    },
+    "confidence_score": 0.9505408608635549,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4793794",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "United States of America",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 395.1519999973243,
+      "retriever_ms": 21.638699996401556,
+      "generator_ms": 579.2809999984456,
+      "verifier_ms": 80.52069999394007
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 35,
+      "prompt_tokens": 101,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9255533814430237,
+      "conflict_score": 0.00026870548026636243,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 46.68420000234619
+    },
+    "confidence_score": 0.9253046801771508,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4464109",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Jelow Girangeh: Iran",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 930.2733999938937,
+      "retriever_ms": 20.93060000333935,
+      "generator_ms": 821.9430000026478,
+      "verifier_ms": 72.36950000515208
+    },
+    "tokens": {
+      "router_tokens": 68,
+      "context_tokens": 40,
+      "prompt_tokens": 106,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9126152396202087,
+      "conflict_score": 0.0008241100003942847,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 37.36780000326689
+    },
+    "confidence_score": 0.9118631442747255,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4431678",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Aminabad is in Iran.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 931.5104999986943,
+      "retriever_ms": 19.67500000318978,
+      "generator_ms": 845.9166999964509,
+      "verifier_ms": 82.0467000012286
+    },
+    "tokens": {
+      "router_tokens": 63,
+      "context_tokens": 32,
+      "prompt_tokens": 96,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9884206056594849,
+      "conflict_score": 0.0006951293908059597,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 47.35229999641888
+    },
+    "confidence_score": 0.9877335254460127,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4554689",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Andrew Motion",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 583.465099989553,
+      "retriever_ms": 22.883000012370758,
+      "generator_ms": 337.26040000328794,
+      "verifier_ms": 81.47969997662585
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 26,
+      "prompt_tokens": 89,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.9983446598052979,
+      "conflict_score": 0.00015154537686612457,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 37.21489998861216
+    },
+    "confidence_score": 0.9981933652875854,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5578918",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Wilkinsburg",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 505.73149998672307,
+      "retriever_ms": 22.538599994732067,
+      "generator_ms": 420.528300004662,
+      "verifier_ms": 85.3052000165917
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 40,
+      "prompt_tokens": 106,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9710941910743713,
+      "conflict_score": 0.00019758695270866156,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 47.90360000333749
+    },
+    "confidence_score": 0.9709023155323638,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4118504",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "New Plymouth",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 277.18129999993835,
+      "retriever_ms": 22.074900000006892,
+      "generator_ms": 335.91370000794996,
+      "verifier_ms": 104.16810000606347
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 52,
+      "prompt_tokens": 119,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.9693253040313721,
+      "conflict_score": 0.00300193321891129,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 66.93359999917448
+    },
+    "confidence_score": 0.9664154542012691,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3968607",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Poland",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 348.4325000026729,
+      "retriever_ms": 0.0,
+      "generator_ms": 346.90479999699164,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9957895828410983,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6313411",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Riyadh",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 437.16739999945275,
+      "retriever_ms": 0.0,
+      "generator_ms": 474.77519999665674,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 50,
+      "context_tokens": 0,
+      "prompt_tokens": 57,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.9736159816384315,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_6039152",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Author of Trust Territory: Janet Morris",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 604.0912999887951,
+      "retriever_ms": 21.324200002709404,
+      "generator_ms": 834.6326000028057,
+      "verifier_ms": 75.24769999145065
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 31,
+      "prompt_tokens": 95,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9985257983207703,
+      "conflict_score": 0.0001033637163345702,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 38.07349999260623
+    },
+    "confidence_score": 0.9984225869833999,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4811648",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Karahasanl\u0131 is in Turkey.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 921.361100001377,
+      "retriever_ms": 20.928099998855032,
+      "generator_ms": 963.2063000026392,
+      "verifier_ms": 85.23029999923892
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 38,
+      "prompt_tokens": 103,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.994383692741394,
+      "conflict_score": 0.00038544932613149285,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 50.25329999625683
+    },
+    "confidence_score": 0.9940004082171108,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2539119",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Singapore is not a country.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 879.3299000099069,
+      "retriever_ms": 0.0,
+      "generator_ms": 784.3699999939417,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 53,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 7
+    },
+    "verification": null,
+    "confidence_score": 0.945810005068779,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2266274",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Washington, D.C.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 706.6765000054147,
+      "retriever_ms": 0.0,
+      "generator_ms": 640.2632000099402,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 0,
+      "prompt_tokens": 59,
+      "generated_tokens": 6
+    },
+    "verification": null,
+    "confidence_score": 0.909383624792099,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6467337",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Religion of Queen Victoria: Anglicanism",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 862.1992999978829,
+      "retriever_ms": 20.307200000388548,
+      "generator_ms": 931.3588999939384,
+      "verifier_ms": 78.16570000431966
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 28,
+      "prompt_tokens": 92,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9970380067825317,
+      "conflict_score": 0.00012161076301708817,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 37.46790000877809
+    },
+    "confidence_score": 0.9969167562297698,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6554019",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Sacramento",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 330.14220000768546,
+      "retriever_ms": 0.0,
+      "generator_ms": 320.01119999040384,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9942748458124697,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_664514",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Lucknow is the capital of Uttar Pradesh.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 338.2968000078108,
+      "retriever_ms": 21.049599992693402,
+      "generator_ms": 1028.5397000116063,
+      "verifier_ms": 76.4259999996284
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 35,
+      "prompt_tokens": 99,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9987252354621887,
+      "conflict_score": 9.845755994319916e-05,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 40.83129999344237
+    },
+    "confidence_score": 0.9986269034124514,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3412727",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Turkey",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 241.18779999844264,
+      "retriever_ms": 20.46090000658296,
+      "generator_ms": 221.6786999924807,
+      "verifier_ms": 68.86610000219662
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 48,
+      "prompt_tokens": 116,
+      "generated_tokens": 2
+    },
+    "verification": {
+      "entail_score": 0.9716773629188538,
+      "conflict_score": 0.0001734552497509867,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 34.38270000333432
+    },
+    "confidence_score": 0.9715088203791913,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_1941957",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Gone: Gothic metal",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 366.5441000048304,
+      "retriever_ms": 21.245800002361648,
+      "generator_ms": 648.8342000084231,
+      "verifier_ms": 82.73360000748653
+    },
+    "tokens": {
+      "router_tokens": 53,
+      "context_tokens": 33,
+      "prompt_tokens": 94,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.9172014594078064,
+      "conflict_score": 0.0035977603401988745,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 40.78740000841208
+    },
+    "confidence_score": 0.9139015883731765,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1762842",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Donald Trump's father is Fred Trump.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 870.0032999913674,
+      "retriever_ms": 20.267599989892915,
+      "generator_ms": 946.5588999883039,
+      "verifier_ms": 74.32120000885334
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 33,
+      "prompt_tokens": 97,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9978893399238586,
+      "conflict_score": 0.0005898120580241084,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 39.890800006105565
+    },
+    "confidence_score": 0.9973007727585979,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_809091",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Kanye West is a record producer.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 878.4545000089565,
+      "retriever_ms": 20.470399991609156,
+      "generator_ms": 946.8003000074532,
+      "verifier_ms": 71.42880000174046
+    },
+    "tokens": {
+      "router_tokens": 63,
+      "context_tokens": 26,
+      "prompt_tokens": 89,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9980117082595825,
+      "conflict_score": 0.0002846928546205163,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 39.698299995507114
+    },
+    "confidence_score": 0.9977275814574134,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2155468",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Father: Joe Jackson",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 392.73140000295825,
+      "retriever_ms": 19.853099991451018,
+      "generator_ms": 522.3877999960678,
+      "verifier_ms": 71.85690000187606
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 28,
+      "prompt_tokens": 92,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9986469149589539,
+      "conflict_score": 0.00015367801825050265,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 37.03520000271965
+    },
+    "confidence_score": 0.998493444880131,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6515626",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Queen Elizabeth The Queen Mother",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 902.4727000069106,
+      "retriever_ms": 21.983900005579926,
+      "generator_ms": 627.073499999824,
+      "verifier_ms": 106.88359999039676
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 55,
+      "prompt_tokens": 119,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.9963376522064209,
+      "conflict_score": 0.000506668584421277,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 70.80790000327397
+    },
+    "confidence_score": 0.9958328392185718,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_266049",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Puzdrowizna: Poland",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 250.33779999648686,
+      "retriever_ms": 20.44769999338314,
+      "generator_ms": 935.9568000072613,
+      "verifier_ms": 78.16639999509789
+    },
+    "tokens": {
+      "router_tokens": 63,
+      "context_tokens": 37,
+      "prompt_tokens": 104,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.943889856338501,
+      "conflict_score": 0.00014023388212081045,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 42.23279999860097
+    },
+    "confidence_score": 0.9437574909996522,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1728085",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Composer of Halloween: John Carpenter",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 462.43550001236144,
+      "retriever_ms": 19.98240000102669,
+      "generator_ms": 747.8165999928024,
+      "verifier_ms": 78.16560000355821
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 37,
+      "prompt_tokens": 100,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9988051652908325,
+      "conflict_score": 5.4697335144737735e-05,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 44.639900006586686
+    },
+    "confidence_score": 0.9987505333099623,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4430730",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 913.1440999917686,
+      "retriever_ms": 19.24759999383241,
+      "generator_ms": 829.4009000092046,
+      "verifier_ms": 108.3671999949729
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 35,
+      "prompt_tokens": 101,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9235118627548218,
+      "conflict_score": 0.9976404905319214,
+      "pk_ck_conflict": 0.9976404905319214,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 75.39369999722112
+    },
+    "confidence_score": 0.002179034984052919,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6295666",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "London is the capital of Great Britain.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 319.6327000041492,
+      "retriever_ms": 20.468100003199652,
+      "generator_ms": 928.6647000117227,
+      "verifier_ms": 107.80199999862816
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 66,
+      "prompt_tokens": 129,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9978533387184143,
+      "conflict_score": 0.00021277529594954103,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 74.62609998765402
+    },
+    "confidence_score": 0.9976410201789543,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4306603",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Vaxholm",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 410.24230000039097,
+      "retriever_ms": 22.479999999632128,
+      "generator_ms": 445.51879999926314,
+      "verifier_ms": 79.75309999892488
+    },
+    "tokens": {
+      "router_tokens": 63,
+      "context_tokens": 43,
+      "prompt_tokens": 109,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.924161970615387,
+      "conflict_score": 0.0001262425648747012,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 42.65799999120645
+    },
+    "confidence_score": 0.9240453020378568,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_6206597",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Poland",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 337.83069999481086,
+      "retriever_ms": 0.0,
+      "generator_ms": 329.8690999945393,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 55,
+      "context_tokens": 0,
+      "prompt_tokens": 63,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9759208038449287,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_5815002",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Barack Obama's mother is Ann Dunham.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 724.5225999940885,
+      "retriever_ms": 20.904400007566437,
+      "generator_ms": 1135.1412999938475,
+      "verifier_ms": 74.12550000299234
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 32,
+      "prompt_tokens": 96,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9975153207778931,
+      "conflict_score": 0.0006526177749037743,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 38.146799997775815
+    },
+    "confidence_score": 0.9968643245488146,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5931767",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Rabindranath Tagore",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 883.6770999914734,
+      "retriever_ms": 20.838199998252094,
+      "generator_ms": 810.9019999974407,
+      "verifier_ms": 97.58339999825694
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 57,
+      "prompt_tokens": 121,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9982328414916992,
+      "conflict_score": 0.00017577603284735233,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 62.65600000915583
+    },
+    "confidence_score": 0.9980573760829639,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_5777301",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Prince: Funk & Rock Music",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 893.2542999973521,
+      "retriever_ms": 19.562300003599375,
+      "generator_ms": 750.0278999941656,
+      "verifier_ms": 71.27810000383761
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 29,
+      "prompt_tokens": 90,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.5151863694190979,
+      "conflict_score": 0.026373527944087982,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 37.351099992520176
+    },
+    "confidence_score": 0.5015990873088101,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6295673",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "London is the capital of Great Britain.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 277.4630999920191,
+      "retriever_ms": 20.52459999686107,
+      "generator_ms": 964.6176999958698,
+      "verifier_ms": 109.70620000443887
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 66,
+      "prompt_tokens": 129,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9978533387184143,
+      "conflict_score": 0.00021277529594954103,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 74.06420000188518
+    },
+    "confidence_score": 0.9976410201789543,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5901293",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Finland",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 420.56220000085887,
+      "retriever_ms": 22.70110000972636,
+      "generator_ms": 316.7801999952644,
+      "verifier_ms": 74.17370000621304
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 37,
+      "prompt_tokens": 106,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.9594114422798157,
+      "conflict_score": 0.00018809853645507246,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 40.74880000553094
+    },
+    "confidence_score": 0.9592309783916646,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4883237",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Kowale, Lower Silesian Voivodeship is in Poland.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 374.71849999565165,
+      "retriever_ms": 21.610199997667223,
+      "generator_ms": 1719.250699999975,
+      "verifier_ms": 80.60899999691173
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 45,
+      "prompt_tokens": 118,
+      "generated_tokens": 17
+    },
+    "verification": {
+      "entail_score": 0.9885361194610596,
+      "conflict_score": 0.00027384830173105,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 42.96279999834951
+    },
+    "confidence_score": 0.9882654105235453,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_924447",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Turin",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 632.0608999958495,
+      "retriever_ms": 22.269900000537746,
+      "generator_ms": 341.3652000017464,
+      "verifier_ms": 98.94939999503549
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 50,
+      "prompt_tokens": 117,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.9613726735115051,
+      "conflict_score": 9.23991174204275e-05,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 61.52319999819156
+    },
+    "confidence_score": 0.9612838435249605,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_156556",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Rock music",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 471.70109998842236,
+      "retriever_ms": 20.210999995470047,
+      "generator_ms": 343.19429998868145,
+      "verifier_ms": 78.98930000374094
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 33,
+      "prompt_tokens": 96,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.9390274286270142,
+      "conflict_score": 0.00035348261008039117,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 45.4885000071954
+    },
+    "confidence_score": 0.938695498760606,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_3786129",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Mother of Napoleon is Letizia Bonaparte.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 940.9035999997286,
+      "retriever_ms": 20.777600002475083,
+      "generator_ms": 1161.3883999962127,
+      "verifier_ms": 79.2869000142673
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 33,
+      "prompt_tokens": 96,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9979739785194397,
+      "conflict_score": 0.00046118302270770073,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 40.38890000083484
+    },
+    "confidence_score": 0.9975137298634424,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3078513",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "George Friedman authored America's Secret War.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 880.1643000042532,
+      "retriever_ms": 20.663899995270185,
+      "generator_ms": 936.1115999927279,
+      "verifier_ms": 77.65890000155196
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 32,
+      "prompt_tokens": 98,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9976110458374023,
+      "conflict_score": 0.00021313951583579183,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 44.01759999745991
+    },
+    "confidence_score": 0.9973984155021001,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4176872",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Romania",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 340.727800008608,
+      "retriever_ms": 0.0,
+      "generator_ms": 337.1729000064079,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 0,
+      "prompt_tokens": 62,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9266029000282288,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6351301",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Abu Dhabi",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 433.79140000615735,
+      "retriever_ms": 0.0,
+      "generator_ms": 444.5809000026202,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 51,
+      "context_tokens": 0,
+      "prompt_tokens": 58,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.9963279312942177,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3905287",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 879.5265999942785,
+      "retriever_ms": 20.887500009848736,
+      "generator_ms": 420.75150000164285,
+      "verifier_ms": 103.58589999668766
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 37,
+      "prompt_tokens": 101,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 7.554962212452665e-05,
+      "conflict_score": 0.9995136260986328,
+      "pk_ck_conflict": 0.9925664663314819,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 71.91400000010617
+    },
+    "confidence_score": 3.674536445952281e-08,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_523639",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "New York City",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 435.3296000044793,
+      "retriever_ms": 0.0,
+      "generator_ms": 437.2585000091931,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 50,
+      "context_tokens": 0,
+      "prompt_tokens": 57,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.9879614040255547,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_562847",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Paris",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 257.2736000001896,
+      "retriever_ms": 0.0,
+      "generator_ms": 238.85599999630358,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 47,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.9877777425572276,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6400075",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Religion: Baptists",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 873.8088999962201,
+      "retriever_ms": 23.4714999969583,
+      "generator_ms": 641.9511999993119,
+      "verifier_ms": 112.20550000143703
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 47,
+      "prompt_tokens": 111,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.9984166622161865,
+      "conflict_score": 0.00011131494102301076,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 75.680400012061
+    },
+    "confidence_score": 0.9983055235243156,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6295672",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "London is the capital of Great Britain.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 291.37599999376107,
+      "retriever_ms": 19.92039999458939,
+      "generator_ms": 936.1494000040693,
+      "verifier_ms": 110.38699999335222
+    },
+    "tokens": {
+      "router_tokens": 56,
+      "context_tokens": 66,
+      "prompt_tokens": 129,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9978533387184143,
+      "conflict_score": 0.00021277529594954103,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 79.02029999240767
+    },
+    "confidence_score": 0.9976410201789543,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6467349",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Mother: Princess Victoria",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 934.3163000012282,
+      "retriever_ms": 20.35210000758525,
+      "generator_ms": 554.3504000088433,
+      "verifier_ms": 79.34530000784434
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 38,
+      "prompt_tokens": 102,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9980545043945312,
+      "conflict_score": 0.00030723889358341694,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 45.33370000717696
+    },
+    "confidence_score": 0.9977478632328651,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6386307",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Dhaka",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 452.05340000393335,
+      "retriever_ms": 0.0,
+      "generator_ms": 444.7892000025604,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 49,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.950074102729559,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_2091805",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Espargos",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 504.7934000031091,
+      "retriever_ms": 19.663800005218945,
+      "generator_ms": 436.61690001317766,
+      "verifier_ms": 79.27749998634681
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 39,
+      "prompt_tokens": 102,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9973664879798889,
+      "conflict_score": 0.0005860589444637299,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 44.72779999196064
+    },
+    "confidence_score": 0.9967819724286999,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5440620",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Birkenhead",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 278.21939998830203,
+      "retriever_ms": 20.687399999587797,
+      "generator_ms": 535.089800003334,
+      "verifier_ms": 104.87730000750162
+    },
+    "tokens": {
+      "router_tokens": 58,
+      "context_tokens": 72,
+      "prompt_tokens": 136,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9111399054527283,
+      "conflict_score": 0.00013043684884905815,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 72.32640001166146
+    },
+    "confidence_score": 0.9110210592346004,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5973973",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Tholuvankadu, India.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 840.4946000082418,
+      "retriever_ms": 0.0,
+      "generator_ms": 1061.476999995648,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 57,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 10
+    },
+    "verification": null,
+    "confidence_score": 0.9796078912913799,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_5431559",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Peter Murnoy is a politician.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 876.4530000044033,
+      "retriever_ms": 23.40560000448022,
+      "generator_ms": 1002.4305000115419,
+      "verifier_ms": 111.42240000481252
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 40,
+      "prompt_tokens": 105,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9972459077835083,
+      "conflict_score": 0.0002505579323042184,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 70.81570000445936
+    },
+    "confidence_score": 0.9969960399108552,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_6146167",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 772.9122000018833,
+      "retriever_ms": 23.201200005132705,
+      "generator_ms": 549.0592999994988,
+      "verifier_ms": 79.30409998516552
+    },
+    "tokens": {
+      "router_tokens": 61,
+      "context_tokens": 35,
+      "prompt_tokens": 98,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.0013168019941076636,
+      "conflict_score": 0.6296272277832031,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 43.17849999642931
+    },
+    "confidence_score": 0.0004877076050182616,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1668604",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Brandon Lee's father is Bruce Lee.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 879.3281999824103,
+      "retriever_ms": 21.932600007858127,
+      "generator_ms": 1019.4753999967361,
+      "verifier_ms": 80.92439999745693
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 33,
+      "prompt_tokens": 97,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.997670590877533,
+      "conflict_score": 0.000925891101360321,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 40.27789999963716
+    },
+    "confidence_score": 0.9967468565553506,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1363778",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Berlin",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 245.57879999338184,
+      "retriever_ms": 0.0,
+      "generator_ms": 249.6786000119755,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 47,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.9936502873897552,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_4877533",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Kevin Feige",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 473.8128000026336,
+      "retriever_ms": 22.709700002451427,
+      "generator_ms": 451.24729999224655,
+      "verifier_ms": 72.03190001018811
+    },
+    "tokens": {
+      "router_tokens": 63,
+      "context_tokens": 35,
+      "prompt_tokens": 101,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9976267218589783,
+      "conflict_score": 0.0002037799422396347,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 39.25190000154544
+    },
+    "confidence_score": 0.9974234255432212,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_2293260",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Gornji Davidovi\u0107i: Bosnia and Herzegovina",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 386.0964000050444,
+      "retriever_ms": 23.125099993194453,
+      "generator_ms": 1380.343199998606,
+      "verifier_ms": 74.83869999123272
+    },
+    "tokens": {
+      "router_tokens": 65,
+      "context_tokens": 46,
+      "prompt_tokens": 113,
+      "generated_tokens": 13
+    },
+    "verification": {
+      "entail_score": 0.9729012846946716,
+      "conflict_score": 0.0028139229398220778,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 40.70379999757279
+    },
+    "confidence_score": 0.9701636154514869,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6333374",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Taipei",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 353.8567000068724,
+      "retriever_ms": 0.0,
+      "generator_ms": 341.6519999882439,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9786741528660059,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_6113335",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Hank Wesselman",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 463.32819999952335,
+      "retriever_ms": 23.652000003494322,
+      "generator_ms": 665.5708999896888,
+      "verifier_ms": 81.76000000094064
+    },
+    "tokens": {
+      "router_tokens": 78,
+      "context_tokens": 51,
+      "prompt_tokens": 124,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.9981911778450012,
+      "conflict_score": 0.00016544220852665603,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 40.028400006121956
+    },
+    "confidence_score": 0.9980260348920067,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_581753",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Austin",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 233.83349999494385,
+      "retriever_ms": 0.0,
+      "generator_ms": 241.33759998949245,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 47,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 2
+    },
+    "verification": null,
+    "confidence_score": 0.9945419253781438,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6015165",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Honolulu",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 342.12589998787735,
+      "retriever_ms": 0.0,
+      "generator_ms": 330.9748000028776,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 48,
+      "context_tokens": 0,
+      "prompt_tokens": 56,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9680650010704994,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_4995155",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Wellington",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 345.517200010363,
+      "retriever_ms": 0.0,
+      "generator_ms": 351.31600000022445,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 49,
+      "context_tokens": 0,
+      "prompt_tokens": 57,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9819768536835909,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_6297091",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Philip II of Macedon",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 706.477099985932,
+      "retriever_ms": 23.274999999557622,
+      "generator_ms": 643.086800002493,
+      "verifier_ms": 116.54930000077002
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 53,
+      "prompt_tokens": 118,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.9992873072624207,
+      "conflict_score": 0.00010384740016888827,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 81.52560000598896
+    },
+    "confidence_score": 0.9991835338735396,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_1246258",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Ice hockey",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 383.0574999883538,
+      "retriever_ms": 24.95549999002833,
+      "generator_ms": 341.6697000066051,
+      "verifier_ms": 136.87320001190528
+    },
+    "tokens": {
+      "router_tokens": 98,
+      "context_tokens": 130,
+      "prompt_tokens": 219,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.9861158132553101,
+      "conflict_score": 5.977524051559158e-05,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 91.63860000262503
+    },
+    "confidence_score": 0.9860568679453965,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_3974408",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Steve Roach produced Early Man.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 667.4420999916038,
+      "retriever_ms": 20.307200000388548,
+      "generator_ms": 817.9460999963339,
+      "verifier_ms": 75.14079999236856
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 33,
+      "prompt_tokens": 97,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.998437225818634,
+      "conflict_score": 8.635595440864563e-05,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 43.111599996336736
+    },
+    "confidence_score": 0.9983510048190813,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2731814",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Religion of Muhammad Ali: Nation of Islam",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 885.3101999993669,
+      "retriever_ms": 21.515100001124665,
+      "generator_ms": 1049.754399995436,
+      "verifier_ms": 105.67350000201259
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 47,
+      "prompt_tokens": 111,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9960516095161438,
+      "conflict_score": 0.00030662232893519104,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 69.73489999654703
+    },
+    "confidence_score": 0.9957461978518943,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_6089822",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Romania",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 340.0502000004053,
+      "retriever_ms": 0.0,
+      "generator_ms": 321.4172000007238,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 52,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 3
+    },
+    "verification": null,
+    "confidence_score": 0.9842996336519718,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4664979",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Iran",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 458.2936999941012,
+      "retriever_ms": 24.206100002629682,
+      "generator_ms": 239.36649999814108,
+      "verifier_ms": 89.81520000088494
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 40,
+      "prompt_tokens": 107,
+      "generated_tokens": 2
+    },
+    "verification": {
+      "entail_score": 0.8819568157196045,
+      "conflict_score": 0.0003040652081836015,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 48.73010001028888
+    },
+    "confidence_score": 0.8816886433368237,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_1070535",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Association football",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 566.8009000073653,
+      "retriever_ms": 23.529699989012443,
+      "generator_ms": 357.35260001092684,
+      "verifier_ms": 84.40989998052828
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 46,
+      "prompt_tokens": 116,
+      "generated_tokens": 3
+    },
+    "verification": {
+      "entail_score": 0.9463607668876648,
+      "conflict_score": 0.0002491839986760169,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 43.785299989394844
+    },
+    "confidence_score": 0.9461249489275816,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_2203360",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Spain: non-denominational",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 887.8437000093982,
+      "retriever_ms": 24.05949999229051,
+      "generator_ms": 789.0003999928012,
+      "verifier_ms": 75.60039999953005
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 27,
+      "prompt_tokens": 90,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9846499562263489,
+      "conflict_score": 0.0005115991807542741,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 38.528999997652136
+    },
+    "confidence_score": 0.9841462101154137,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_34246",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Windhoek",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 461.93000000494067,
+      "retriever_ms": 0.0,
+      "generator_ms": 482.2329000016907,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 50,
+      "context_tokens": 0,
+      "prompt_tokens": 57,
+      "generated_tokens": 4
+    },
+    "verification": null,
+    "confidence_score": 0.9769672621041536,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_1981148",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Pretoria",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 466.70889999950305,
+      "retriever_ms": 21.837799999048002,
+      "generator_ms": 446.5897999907611,
+      "verifier_ms": 107.26249999424908
+    },
+    "tokens": {
+      "router_tokens": 60,
+      "context_tokens": 44,
+      "prompt_tokens": 108,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9986188411712646,
+      "conflict_score": 0.0001019696646835655,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 74.0452999889385
+    },
+    "confidence_score": 0.9985170123428837,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_head_4925873",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Los Angeles is not a capital.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 838.6451000114903,
+      "retriever_ms": 0.0,
+      "generator_ms": 849.1765000071609,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 54,
+      "context_tokens": 0,
+      "prompt_tokens": 57,
+      "generated_tokens": 8
+    },
+    "verification": null,
+    "confidence_score": 0.8875453323125839,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_6095709",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Vasili Penyasov plays football.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 345.69360001478344,
+      "retriever_ms": 21.519600006286055,
+      "generator_ms": 1021.1489999928745,
+      "verifier_ms": 78.29469999705907
+    },
+    "tokens": {
+      "router_tokens": 64,
+      "context_tokens": 40,
+      "prompt_tokens": 106,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9461255073547363,
+      "conflict_score": 0.0003411752113606781,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 44.78430000017397
+    },
+    "confidence_score": 0.9458027127847909,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_4870620",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 248.91999999817926,
+      "retriever_ms": 22.50340000318829,
+      "generator_ms": 1327.857700001914,
+      "verifier_ms": 143.43840000219643
+    },
+    "tokens": {
+      "router_tokens": 65,
+      "context_tokens": 72,
+      "prompt_tokens": 139,
+      "generated_tokens": 13
+    },
+    "verification": {
+      "entail_score": 0.9976726174354553,
+      "conflict_score": 0.9986177682876587,
+      "pk_ck_conflict": 0.9986177682876587,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 102.5965000008
+    },
+    "confidence_score": 0.0013790147303538447,
+    "metadata": {}
+  },
+  {
+    "sample_id": "popqa_tail_1631002",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Catholic Church",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 375.51019998500124,
+      "retriever_ms": 24.401000002399087,
+      "generator_ms": 437.67400000069756,
+      "verifier_ms": 79.09729999664705
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 55,
+      "prompt_tokens": 132,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9979326725006104,
+      "conflict_score": 9.704355034045875e-05,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 35.92850000131875
+    },
+    "confidence_score": 0.9978358295710702,
+    "metadata": {}
+  }
+]

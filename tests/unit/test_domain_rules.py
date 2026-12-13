@@ -11,12 +11,14 @@ from care_rag.domain.models import (
 )
 from care_rag.domain.rules import (
     calibrate_conformal_thresholds,
+    calibrate_crc_risk_threshold,
     compute_aurc,
     compute_exact_match,
     compute_paired_bootstrap_pvalue,
     compute_shannon_entropy,
     compute_token_f1,
     compute_wilson_ci,
+    conformal_lower_quantile,
     conformal_upper_quantile,
     evaluate_abstention_policy,
     is_comparative_binary_query,
@@ -50,10 +52,12 @@ def test_shannon_entropy_and_targ_gate():
     assert not is_confident_for_direct_route(0.9, 3.0, entropy_threshold=0.65, margin_threshold=1.8)
     assert not is_confident_for_direct_route(0.2, 0.5, entropy_threshold=0.65, margin_threshold=1.8)
     assert is_comparative_binary_query("Were Scott Derrickson and Ed Wood of the same nationality?")
+    assert is_comparative_binary_query("Who is older, Annie Morton or Terry Richardson?")
     assert not is_comparative_binary_query("What is the capital city of Japan?")
     assert requires_external_lookup("What is men's year-end No 1 in tennis in 2019?")
     assert requires_external_lookup("When was Splatoon 2 released?")
     assert requires_external_lookup("What is the release date for Super Mario Odyssey?")
+    assert requires_external_lookup("Who is older, Annie Morton or Terry Richardson?")
     assert not requires_external_lookup("What is the capital city of Japan?")
     assert not requires_external_lookup('Who is the director of "The Godfather"?')
 
@@ -97,6 +101,26 @@ def test_conformal_calibration_and_abstention_policy():
     )
     assert decision == "ABSTAIN"
     assert reason == AbstentionReason.CONFLICTING_EVIDENCE
+
+    # Exact finite-sample Bonferroni & CRC calibration without hardcoded [0.42, 0.65] clamps
+    large_records = (
+        [{"entail_score": 0.15 + 0.01 * i, "conflict_score": 0.08, "is_unsafe": 1.0, "is_misleading": 0.0} for i in range(25)]
+        + [{"entail_score": 0.90, "conflict_score": 0.78, "is_unsafe": 1.0, "is_misleading": 1.0} for _ in range(15)]
+        + [{"entail_score": 0.85 + 0.005 * i, "conflict_score": 0.05 + 0.03 * i, "is_unsafe": 0.0, "is_misleading": 0.0} for i in range(25)]
+    )
+    unclamped_th = calibrate_conformal_thresholds(large_records, alpha=0.10)
+    # Highest clean_conflict = 0.05 + 0.03*24 = 0.77 > old 0.65 clamp! Must NOT clamp at 0.65!
+    assert unclamped_th.tau_contra > 0.65
+    assert conformal_lower_quantile([0.1, 0.2, 0.3, 0.4, 0.5], 0.20) <= 0.2
+
+    crc_recs = (
+        [{"score": 0.10 + 0.02 * i, "error": 1.0} for i in range(20)]
+        + [{"score": 0.70 + 0.01 * i, "error": 0.0} for i in range(25)]
+    )
+    tau_crc = calibrate_crc_risk_threshold(crc_recs, alpha=0.10)
+    assert 0.40 <= tau_crc <= 0.55
+    emp_risk = sum(r["error"] if r["score"] >= tau_crc else 0.0 for r in crc_recs) / len(crc_recs)
+    assert (len(crc_recs) * emp_risk + 1.0) / (len(crc_recs) + 1.0) <= 0.10
 
     # Verified Grounded Answer
     decision, reason = evaluate_abstention_policy(

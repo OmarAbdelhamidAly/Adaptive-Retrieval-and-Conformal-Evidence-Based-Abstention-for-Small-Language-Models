@@ -1,0 +1,75 @@
+\documentclass[preprint,3p,11pt]{elsarticle}
+
+\usepackage[T1]{fontenc}
+\AtBeginDocument{%
+  \IfFileExists{ec-lmri9.tfm}{}{\DeclareFontShape{T1}{lmr}{m}{it}{<-> ec-lmri10}{}}%
+  \IfFileExists{ec-lmbxi10.tfm}{}{\DeclareFontShape{T1}{lmr}{bx}{it}{<-> ec-lmri10}{}}%
+  \sbox0{\ttfamily x}%
+  \IfFileExists{ec-lmtti10.tfm}{}{\DeclareFontShape{T1}{lmtt}{m}{it}{<-> ec-lmtt10}{}}%
+  \IfFileExists{cmex10.pfb}{}{\DeclareFontFamily{OMX}{cmex}{}\DeclareFontShape{OMX}{cmex}{m}{n}{<-> lmex10}{}}%
+  \IfFileExists{cmbx9.tfm}{}{%
+    \sbox0{$\mathbf{x}$}%
+    \DeclareFontShape{OT1}{cmr}{bx}{n}{<5>cmbx5<6>cmbx6<7>cmbx7<8>cmbx8<9>s*[0.9]cmbx10<10>cmbx10<12->cmbx12}{}%
+  }%
+}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{url}
+\usepackage{xcolor}
+\usepackage{microtype}
+\emergencystretch=1.2em
+\def\UrlBreaks{\do\/\do-\do\_}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{../figures/}{figures/}{../}{./}}
+
+\journal{Knowledge-Based Systems}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{CARE-RAG: Entropy-Gated Adaptive Retrieval, Tri-Channel NLI Verification, and Split-Conformal Abstention for Small Language Models}
+
+\author[bu]{Omar Abdelhamid Aly\corref{cor1}}
+\ead{OmarAbdelhamid@fci.bu.edu.eg}
+\ead[url]{https://orcid.org/0009-0003-3886-770X}
+
+\author[bu]{Abdelmasih Ashraf}
+\ead{abdelmasih@fci.bu.edu.eg}
+\ead[url]{https://orcid.org/0009-0006-4120-2153}
+
+\author[bu]{Noha El-Sayed}
+\ead{Noha82102@gmail.com}
+\ead[url]{https://orcid.org/0009-0005-1056-9131}
+
+\author[bu]{Shimaa Ismail}
+\ead{shimaa.mustafa@fci.bu.edu.eg}
+\ead[url]{https://orcid.org/0000-0002-8953-6674}
+
+\cortext[cor1]{Corresponding author. ORCID: \url{https://orcid.org/0009-0003-3886-770X}.}
+
+\affiliation[bu]{organization={Faculty of Computers and Artificial Intelligence, Benha University},
+            city={Benha},
+            country={Egypt}}
+
+\begin{abstract}
+\input{abstract_shared}
+\end{abstract}
+
+\begin{keyword}
+Knowledge-based systems \sep Retrieval-augmented generation \sep Selective abstention \sep Split-conformal risk control \sep Natural language inference \sep Small language models
+\end{keyword}
+
+\end{frontmatter}
+
+\input{body_shared}
+
+\bibliographystyle{elsarticle-num}
+\bibliography{../references}
+
+\end{document}

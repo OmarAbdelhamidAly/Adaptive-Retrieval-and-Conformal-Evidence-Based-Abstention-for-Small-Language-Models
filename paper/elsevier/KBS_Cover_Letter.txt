@@ -1,0 +1,25 @@
+Dear Editors of Knowledge-Based Systems,
+
+Please find enclosed our Original Research Article titled:
+
+"CARE-RAG: Entropy-Gated Adaptive Retrieval, Tri-Channel NLI Verification, and Split-Conformal Abstention for Small Language Models"
+
+for consideration in Knowledge-Based Systems.
+
+Quantized Small Language Models (3B-7B parameters) deployed on local hardware routinely hallucinate when retrieval returns empty evidence, misses bridge entities across documents, or injects plausible counterfactual conflicts. Existing pipelines tackle retrieval triggering and selective refusal in isolation: retrieval-focused methods (Adaptive-RAG, FLARE, CRAG, TARG) do not enforce evidence-grounded abstention on misleading text, while uncalibrated representation probes (SABER) trigger severe over-abstention (40%-85%) on valid supportive evidence.
+
+This manuscript proposes CARE-RAG, a three-layer architecture engineered specifically for resource-constrained knowledge systems:
+1. Guarded Entropy-Classifier Routing: Combines Shannon prefix-entropy confidence checking and comparative/temporal lookup guards with a complexity classifier trained on uniformly strided splits to eliminate topic-cluster leakage.
+2. Tri-Channel NLI Verification and Non-Collapse Multi-Hop Control: Integrates predicate-preserving declarative claim synthesis, relevance-gated cross-passage contradiction checks, and agreement-aware parametric-vs-contextual conflict verification using FP16 BART-Large-MNLI (with automatic CPU offloading for 7B generation within 8 GB VRAM).
+3. Disjoint Split-Conformal Dual Calibration: Calibrates entailment and contradiction thresholds on strictly disjoint calibration splits (N = 120-240 per domain regime), bounding unnecessary refusals while maintaining conformal risk control.
+
+We benchmark 26,500 pipeline runs across Qwen2.5-3B-4bit, Llama-3.2-3B-4bit, and Qwen2.5-7B-4bit over seven evaluation suites (PopQA-Corpus, RGB, SQuAD 2.0, ConfiQA/ConflictQA, HotpotQA-Open, HotpotQA-GRAB, GRAB-q50) plus two 160-query multi-hop ablations, reporting 95% Wilson confidence intervals, paired exact McNemar tests, and 5-seed conformal curves. Generative AI coding and editorial assistance were used exclusively for refactoring support and readability checks under human verification; all experiments, implementations, and numerical findings were executed and verified directly by the authors.
+
+This manuscript is original, unpublished, and not under review elsewhere. All authors approve this submission and declare no competing interests.
+
+Sincerely,
+Omar Abdelhamid Aly (Corresponding Author)
+On behalf of Abdelmasih Ashraf, Noha El-Sayed, and Dr. Shimaa Ismail
+Faculty of Computers and Artificial Intelligence, Benha University, Egypt
+Email: OmarAbdelhamid@fci.bu.edu.eg
+ORCID: 0009-0003-3886-770X

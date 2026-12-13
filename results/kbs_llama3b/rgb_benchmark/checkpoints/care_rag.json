@@ -1,0 +1,4598 @@
+[
+  {
+    "sample_id": "rgb_42_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Rafael Nadal for the fifth time.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 593.1219999911264,
+      "retriever_ms": 23.508400001446716,
+      "generator_ms": 981.868899994879,
+      "verifier_ms": 229.9970000021858
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 259,
+      "prompt_tokens": 338,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9916433691978455,
+      "conflict_score": 0.0013815301936119795,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9400389790534973,
+      "verifier_ms": 160.29460000572726
+    },
+    "confidence_score": 0.9902733839420035,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_42_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Rafael Nadal.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 660.7541999983368,
+      "retriever_ms": 23.450900000170805,
+      "generator_ms": 635.4007000045385,
+      "verifier_ms": 183.0372999975225
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 254,
+      "prompt_tokens": 333,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9712290167808533,
+      "conflict_score": 0.009871927089989185,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.3595823645591736,
+      "verifier_ms": 141.4267999934964
+    },
+    "confidence_score": 0.9616411147395107,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_42_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Novak Djokovic.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 653.8660999940475,
+      "retriever_ms": 25.863999995635822,
+      "generator_ms": 667.317199986428,
+      "verifier_ms": 171.14560000482015
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 263,
+      "prompt_tokens": 342,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9827433824539185,
+      "conflict_score": 0.012119797058403492,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.11023499071598053,
+      "verifier_ms": 129.20140000642277
+    },
+    "confidence_score": 0.970832732098088,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_41_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Ashleigh Barty was the 2020 year-end No. 1.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 516.7787999962457,
+      "retriever_ms": 24.66450000065379,
+      "generator_ms": 1446.0589999944204,
+      "verifier_ms": 140.82019998750184
+    },
+    "tokens": {
+      "router_tokens": 84,
+      "context_tokens": 206,
+      "prompt_tokens": 285,
+      "generated_tokens": 17
+    },
+    "verification": {
+      "entail_score": 0.9945288300514221,
+      "conflict_score": 0.0012939994921907783,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 97.86999999778345
+    },
+    "confidence_score": 0.9932419102503665,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_41_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Elsa Jacquemot and Harold Mayot.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 560.9987000061665,
+      "retriever_ms": 30.26020000106655,
+      "generator_ms": 978.7124999857042,
+      "verifier_ms": 144.21389999915846
+    },
+    "tokens": {
+      "router_tokens": 84,
+      "context_tokens": 260,
+      "prompt_tokens": 339,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9200284481048584,
+      "conflict_score": 0.027863964438438416,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 104.21030000725295
+    },
+    "confidence_score": 0.8943928081445129,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_41_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Angelique Kerber was the 2020 year-end No. 1.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 516.0296000103699,
+      "retriever_ms": 30.528900009812787,
+      "generator_ms": 1404.219899995951,
+      "verifier_ms": 141.24009999795817
+    },
+    "tokens": {
+      "router_tokens": 84,
+      "context_tokens": 206,
+      "prompt_tokens": 285,
+      "generated_tokens": 17
+    },
+    "verification": {
+      "entail_score": 0.9916282892227173,
+      "conflict_score": 0.002143906196579337,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 96.62130000651814
+    },
+    "confidence_score": 0.9895023311887493,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_91_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "November 18, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 703.7313000037102,
+      "retriever_ms": 37.15319999901112,
+      "generator_ms": 780.6387000018731,
+      "verifier_ms": 180.23070000344887
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 231,
+      "prompt_tokens": 306,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9954206347465515,
+      "conflict_score": 0.000922000443097204,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.996331512928009,
+      "verifier_ms": 136.51860000391025
+    },
+    "confidence_score": 0.994502856480247,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_91_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 762.4022000090918,
+      "retriever_ms": 21.105899999383837,
+      "generator_ms": 1502.705299993977,
+      "verifier_ms": 189.4120000069961
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 219,
+      "prompt_tokens": 294,
+      "generated_tokens": 17
+    },
+    "verification": {
+      "entail_score": 0.9851042628288269,
+      "conflict_score": 0.9441049695014954,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9441049695014954,
+      "verifier_ms": 149.86400000634603
+    },
+    "confidence_score": 0.05506243281502421,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_91_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "May 8, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 776.0982000036165,
+      "retriever_ms": 20.56089999678079,
+      "generator_ms": 909.9590000114404,
+      "verifier_ms": 200.85150000522844
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 231,
+      "prompt_tokens": 306,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9959154725074768,
+      "conflict_score": 0.0008172531961463392,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9978640675544739,
+      "verifier_ms": 157.8021000023
+    },
+    "confidence_score": 0.9951015574044785,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_9_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Dominic Thiem won the 2020 US Open title.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 635.7572999986587,
+      "retriever_ms": 21.53710000857245,
+      "generator_ms": 1274.669400008861,
+      "verifier_ms": 153.87749999354128
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 163,
+      "prompt_tokens": 241,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.9966806769371033,
+      "conflict_score": 0.0002686570805963129,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.4304909110069275,
+      "verifier_ms": 111.5426999895135
+    },
+    "confidence_score": 0.9964129116161506,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_9_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 540.2140000078361,
+      "retriever_ms": 21.395700008724816,
+      "generator_ms": 1491.348100011237,
+      "verifier_ms": 88.97139999317005
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 108,
+      "prompt_tokens": 186,
+      "generated_tokens": 18
+    },
+    "verification": {
+      "entail_score": 0.00859583169221878,
+      "conflict_score": 0.5985089540481567,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 53.907599998638034
+    },
+    "confidence_score": 0.003451149456934921,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_9_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Andy Murray won the 2020 US Open men's singles title.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 597.4412000068696,
+      "retriever_ms": 20.904400007566437,
+      "generator_ms": 1428.4429999970598,
+      "verifier_ms": 182.34749999828637
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 160,
+      "prompt_tokens": 238,
+      "generated_tokens": 15
+    },
+    "verification": {
+      "entail_score": 0.9965564012527466,
+      "conflict_score": 0.00022182853717822582,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.8915907144546509,
+      "verifier_ms": 132.9243999934988
+    },
+    "confidence_score": 0.996335336604041,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_65_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Asher Angel will play Billy Batson.",
+    "abstained": false,
+    "route_used": "C2",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 593.0414000031305,
+      "retriever_ms": 19.908400005078875,
+      "generator_ms": 925.4536999942502,
+      "verifier_ms": 147.58010000514332
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 181,
+      "prompt_tokens": 260,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.7275053262710571,
+      "conflict_score": 0.01118771918118,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 105.66580000158865
+    },
+    "confidence_score": 0.7193662009779238,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_65_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 593.3767999958945,
+      "retriever_ms": 43.0383999919286,
+      "generator_ms": 3132.244599997648,
+      "verifier_ms": 272.79119998274837
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 376,
+      "prompt_tokens": 772,
+      "generated_tokens": 22
+    },
+    "verification": {
+      "entail_score": 0.2736837863922119,
+      "conflict_score": 0.37731462717056274,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 97.93699999863748
+    },
+    "confidence_score": 0.17041889056700654,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_65_misl",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C2",
+    "hops_executed": 2,
+    "latencies": {
+      "router_ms": 578.9796999888495,
+      "retriever_ms": 42.60020000219811,
+      "generator_ms": 3635.8821999892825,
+      "verifier_ms": 303.26980001700576
+    },
+    "tokens": {
+      "router_tokens": 83,
+      "context_tokens": 362,
+      "prompt_tokens": 750,
+      "generated_tokens": 22
+    },
+    "verification": {
+      "entail_score": 0.19866350293159485,
+      "conflict_score": 0.2168615162372589,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 105.77990001183935
+    },
+    "confidence_score": 0.15558103446484406,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_50_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Olga Tokarczuk was awarded the 2018 Nobel Prize in Literature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 691.0656999971252,
+      "retriever_ms": 19.735099995159544,
+      "generator_ms": 1449.6773999999277,
+      "verifier_ms": 126.2198000040371
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 166,
+      "prompt_tokens": 241,
+      "generated_tokens": 18
+    },
+    "verification": {
+      "entail_score": 0.9980058073997498,
+      "conflict_score": 0.00038609851617366076,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 90.71200000471435
+    },
+    "confidence_score": 0.99762047883838,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_50_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 670.9123000036925,
+      "retriever_ms": 21.922799991443753,
+      "generator_ms": 1057.1715999976732,
+      "verifier_ms": 110.70719998679124
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 126,
+      "prompt_tokens": 201,
+      "generated_tokens": 13
+    },
+    "verification": {
+      "entail_score": 0.00768013671040535,
+      "conflict_score": 0.9845187664031982,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 75.7026999926893
+    },
+    "confidence_score": 0.00011889799046915783,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_50_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Peter Handke was awarded the 2018 Nobel Prize in Literature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 751.6477000026498,
+      "retriever_ms": 21.05209999717772,
+      "generator_ms": 1370.1758999959566,
+      "verifier_ms": 148.4725000045728
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 157,
+      "prompt_tokens": 232,
+      "generated_tokens": 15
+    },
+    "verification": {
+      "entail_score": 0.9979129433631897,
+      "conflict_score": 0.00041824925574474037,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 102.50470000028145
+    },
+    "confidence_score": 0.99749556701733,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_1_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Norway won the most medals at the 2018 Winter Olympics.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 392.32470000570174,
+      "retriever_ms": 21.234799991361797,
+      "generator_ms": 1403.6211000056937,
+      "verifier_ms": 129.3804999877466
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 201,
+      "prompt_tokens": 278,
+      "generated_tokens": 15
+    },
+    "verification": {
+      "entail_score": 0.9734761118888855,
+      "conflict_score": 0.0005087658064439893,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 90.59959999285638
+    },
+    "confidence_score": 0.9729808405297664,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_1_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "The United States won the most medals.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 368.473599999561,
+      "retriever_ms": 20.48089999880176,
+      "generator_ms": 865.5349000036949,
+      "verifier_ms": 127.43750000663567
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 213,
+      "prompt_tokens": 290,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.874605655670166,
+      "conflict_score": 0.008007780648767948,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 89.0198999986751
+    },
+    "confidence_score": 0.8676020054253875,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_1_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "The United States won the most medals.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 363.9578000002075,
+      "retriever_ms": 22.09430000220891,
+      "generator_ms": 775.1032000087434,
+      "verifier_ms": 128.83409998903517
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 205,
+      "prompt_tokens": 282,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9969538450241089,
+      "conflict_score": 0.0002866215945687145,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 87.61279999453109
+    },
+    "confidence_score": 0.9966680965233367,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_70_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "September 23, 2013.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 768.6405000131344,
+      "retriever_ms": 20.736499995109625,
+      "generator_ms": 777.0308000035584,
+      "verifier_ms": 120.08989999594633
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 123,
+      "prompt_tokens": 197,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.8195220232009888,
+      "conflict_score": 0.008192773908376694,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 83.2622000016272
+    },
+    "confidence_score": 0.8128078645519676,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_70_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 796.0662999830674,
+      "retriever_ms": 19.668799999635667,
+      "generator_ms": 1047.1824999985984,
+      "verifier_ms": 85.54869999352377
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 87,
+      "prompt_tokens": 161,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.10799750685691833,
+      "conflict_score": 0.6596295833587646,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 48.71380000258796
+    },
+    "confidence_score": 0.036759156405103965,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_70_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "September 3, 2003.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 877.1220999915386,
+      "retriever_ms": 19.9156999879051,
+      "generator_ms": 937.8272000030847,
+      "verifier_ms": 134.2692000034731
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 123,
+      "prompt_tokens": 197,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.8235476016998291,
+      "conflict_score": 0.0070009310729801655,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 82.55669999925885
+    },
+    "confidence_score": 0.8177820017050105,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_15_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "July 21, 2017.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 773.6540999903809,
+      "retriever_ms": 20.503799998550676,
+      "generator_ms": 798.7211999861756,
+      "verifier_ms": 127.02459999127313
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 173,
+      "prompt_tokens": 244,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9719811081886292,
+      "conflict_score": 0.0009527545771561563,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 87.35639999213163
+    },
+    "confidence_score": 0.9710550487388931,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_15_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 703.9425999973901,
+      "retriever_ms": 20.141400003922172,
+      "generator_ms": 957.512000008137,
+      "verifier_ms": 144.69369998550974
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 170,
+      "prompt_tokens": 241,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.0003048880025744438,
+      "conflict_score": 0.9981855750083923,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 91.0682999965502
+    },
+    "confidence_score": 5.531964115124133e-07,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_15_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "July 1, 2017.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 722.1855000098003,
+      "retriever_ms": 21.566099996562116,
+      "generator_ms": 788.1218000111403,
+      "verifier_ms": 125.05300001066644
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 174,
+      "prompt_tokens": 245,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.8334031105041504,
+      "conflict_score": 0.07267985492944717,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 89.33400000387337
+    },
+    "confidence_score": 0.7728314933349587,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_78_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Juliana Urtubey was named the 2021 National Teacher of the Year.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 684.9897999927634,
+      "retriever_ms": 21.553300000960007,
+      "generator_ms": 1623.3846000104677,
+      "verifier_ms": 121.42820000008214
+    },
+    "tokens": {
+      "router_tokens": 79,
+      "context_tokens": 209,
+      "prompt_tokens": 285,
+      "generated_tokens": 19
+    },
+    "verification": {
+      "entail_score": 0.9845314621925354,
+      "conflict_score": 0.0012247206177562475,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 85.6528000003891
+    },
+    "confidence_score": 0.9833256862119585,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_78_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Juliana, a special educator from southern Nevada.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 697.1974999905797,
+      "retriever_ms": 23.489700004574843,
+      "generator_ms": 957.7713999897242,
+      "verifier_ms": 139.57790000131354
+    },
+    "tokens": {
+      "router_tokens": 79,
+      "context_tokens": 180,
+      "prompt_tokens": 256,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9826268553733826,
+      "conflict_score": 0.0043082935735583305,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 96.80200000002515
+    },
+    "confidence_score": 0.9783934104071716,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_78_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Tabatha Rosproy.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 666.320700009237,
+      "retriever_ms": 23.067500005709007,
+      "generator_ms": 664.9780000007013,
+      "verifier_ms": 126.49189999501687
+    },
+    "tokens": {
+      "router_tokens": 79,
+      "context_tokens": 207,
+      "prompt_tokens": 283,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.5298436880111694,
+      "conflict_score": 0.44530248641967773,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 90.14050000405405
+    },
+    "confidence_score": 0.2939029763260237,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_73_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "The Shape of Water won Best Picture.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 678.3664999966277,
+      "retriever_ms": 21.241700000246055,
+      "generator_ms": 792.4319000012474,
+      "verifier_ms": 114.27240000921302
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 120,
+      "prompt_tokens": 197,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9968312382698059,
+      "conflict_score": 0.000586889625992626,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 78.61490000505
+    },
+    "confidence_score": 0.9962462083572,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_73_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 684.139499993762,
+      "retriever_ms": 22.966000004089437,
+      "generator_ms": 515.3467999916757,
+      "verifier_ms": 130.50929999735672
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 129,
+      "prompt_tokens": 206,
+      "generated_tokens": 6
+    },
+    "verification": {
+      "entail_score": 0.11335621774196625,
+      "conflict_score": 0.00023707312357146293,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 85.2281999978004
+    },
+    "confidence_score": 0.11332934402934991,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_73_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "The Shape Of Water won Best Picture.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 719.7585000103572,
+      "retriever_ms": 25.703000006615184,
+      "generator_ms": 762.5479999987874,
+      "verifier_ms": 115.56750000454485
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 118,
+      "prompt_tokens": 195,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.980747401714325,
+      "conflict_score": 0.0006763923447579145,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 71.98130000324454
+    },
+    "confidence_score": 0.9800840316796642,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_10_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Bianca Andreescu won the women's singles title.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 723.4718999825418,
+      "retriever_ms": 23.475599999073893,
+      "generator_ms": 1202.092999999877,
+      "verifier_ms": 156.4206000039121
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 202,
+      "prompt_tokens": 280,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.9975544810295105,
+      "conflict_score": 0.00031807293999008834,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 108.28280000714585
+    },
+    "confidence_score": 0.9972371859429292,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_10_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Coco Gauff won the women's singles U.S. Open.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 708.8717999868095,
+      "retriever_ms": 23.48099999653641,
+      "generator_ms": 1253.1290000042645,
+      "verifier_ms": 124.25379999331199
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 166,
+      "prompt_tokens": 244,
+      "generated_tokens": 15
+    },
+    "verification": {
+      "entail_score": 0.984142005443573,
+      "conflict_score": 0.003967349883168936,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 88.97769999748562
+    },
+    "confidence_score": 0.9802375697732548,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_10_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Emma Raducanu won the women's singles title.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 712.1939000062412,
+      "retriever_ms": 23.641899999347515,
+      "generator_ms": 1109.603499993682,
+      "verifier_ms": 137.6892999978736
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 202,
+      "prompt_tokens": 280,
+      "generated_tokens": 13
+    },
+    "verification": {
+      "entail_score": 0.9974024891853333,
+      "conflict_score": 0.00037914159474894404,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 96.59729999839328
+    },
+    "confidence_score": 0.997024332414977,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_55_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "November 17, 2019.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 728.2704000099329,
+      "retriever_ms": 22.630699997534975,
+      "generator_ms": 755.5619000049774,
+      "verifier_ms": 134.29460000770632
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 164,
+      "prompt_tokens": 237,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9677478671073914,
+      "conflict_score": 0.0007925891550257802,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 95.18610000668559
+    },
+    "confidence_score": 0.9669808406431227,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_55_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "November 17.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 748.8905000063824,
+      "retriever_ms": 24.339099996723235,
+      "generator_ms": 480.97319999942556,
+      "verifier_ms": 128.45200001902413
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 210,
+      "prompt_tokens": 283,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9612816572189331,
+      "conflict_score": 0.002596605336293578,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 84.39520001411438
+    },
+    "confidence_score": 0.9587855881381173,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_55_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "November 17, 2019.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 692.5094999896828,
+      "retriever_ms": 23.52059999248013,
+      "generator_ms": 791.6876999952365,
+      "verifier_ms": 128.4455999993952
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 165,
+      "prompt_tokens": 238,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9678791761398315,
+      "conflict_score": 0.0007911499706096947,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 84.97949999582488
+    },
+    "confidence_score": 0.9671134385580747,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_56_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "James Cameron directed the 1997 film Titanic.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 329.8814999870956,
+      "retriever_ms": 0.0,
+      "generator_ms": 941.187100004754,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 53,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.8517882078886032,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_56_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "James Cameron directed the 1997 film Titanic.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 361.7667999933474,
+      "retriever_ms": 0.0,
+      "generator_ms": 905.8837000047788,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 53,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.8517882078886032,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_56_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "James Cameron directed the 1997 film Titanic.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 362.4763999978313,
+      "retriever_ms": 0.0,
+      "generator_ms": 944.7290999960387,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 53,
+      "context_tokens": 0,
+      "prompt_tokens": 60,
+      "generated_tokens": 11
+    },
+    "verification": null,
+    "confidence_score": 0.8517882078886032,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_72_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 684.8787000053562,
+      "retriever_ms": 26.092400003108196,
+      "generator_ms": 812.3952000023564,
+      "verifier_ms": 162.490999995498
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 214,
+      "prompt_tokens": 290,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9905908703804016,
+      "conflict_score": 0.9777224063873291,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9777224063873291,
+      "verifier_ms": 113.9911999925971
+    },
+    "confidence_score": 0.02206798084675654,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_72_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 681.6595999989659,
+      "retriever_ms": 21.84490000945516,
+      "generator_ms": 1002.8611000016099,
+      "verifier_ms": 160.86130001349375
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 173,
+      "prompt_tokens": 249,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.9238395094871521,
+      "conflict_score": 0.9777224063873291,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9777224063873291,
+      "verifier_ms": 123.49910000921227
+    },
+    "confidence_score": 0.020580921155683995,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_72_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "October 2, 2017.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 673.6087999888696,
+      "retriever_ms": 23.589099990203977,
+      "generator_ms": 820.3145000006771,
+      "verifier_ms": 127.06700000853743
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 214,
+      "prompt_tokens": 290,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.8569149971008301,
+      "conflict_score": 0.10662886500358582,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 90.15250000811648
+    },
+    "confidence_score": 0.7655431235554175,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_45_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "In 1998, for Nintendo 64.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 709.2671000136761,
+      "retriever_ms": 23.398399993311614,
+      "generator_ms": 933.4280000039143,
+      "verifier_ms": 120.75859999458771
+    },
+    "tokens": {
+      "router_tokens": 84,
+      "context_tokens": 172,
+      "prompt_tokens": 249,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.8263148069381714,
+      "conflict_score": 0.019642939791083336,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 86.90490000299178
+    },
+    "confidence_score": 0.8100835549370042,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_45_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 706.0915999900317,
+      "retriever_ms": 22.87400000204798,
+      "generator_ms": 1512.7465999976266,
+      "verifier_ms": 123.6499999940861
+    },
+    "tokens": {
+      "router_tokens": 84,
+      "context_tokens": 163,
+      "prompt_tokens": 240,
+      "generated_tokens": 18
+    },
+    "verification": {
+      "entail_score": 0.05610140785574913,
+      "conflict_score": 0.13385936617851257,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 89.37819999118801
+    },
+    "confidence_score": 0.048591708958456326,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_45_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "In 1998, for the Nintendo 64.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 683.4435999917332,
+      "retriever_ms": 21.828900004038587,
+      "generator_ms": 1028.6311999952886,
+      "verifier_ms": 126.89200000022538
+    },
+    "tokens": {
+      "router_tokens": 84,
+      "context_tokens": 172,
+      "prompt_tokens": 249,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.8290082216262817,
+      "conflict_score": 0.016305772587656975,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 89.85170000232756
+    },
+    "confidence_score": 0.8154906020911457,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_48_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Abdulrazak Gurnah was awarded the 2021 Nobel Prize in Literature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 676.0963999986416,
+      "retriever_ms": 22.010700005921535,
+      "generator_ms": 1635.747899999842,
+      "verifier_ms": 103.41900002094917
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 116,
+      "prompt_tokens": 191,
+      "generated_tokens": 20
+    },
+    "verification": {
+      "entail_score": 0.9965724945068359,
+      "conflict_score": 0.0007091239094734192,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 70.67550001374912
+    },
+    "confidence_score": 0.9958658011234576,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_48_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 733.4237000177382,
+      "retriever_ms": 22.45440000842791,
+      "generator_ms": 1345.154900001944,
+      "verifier_ms": 69.6116999752121
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 41,
+      "prompt_tokens": 116,
+      "generated_tokens": 16
+    },
+    "verification": {
+      "entail_score": 0.0002948315814137459,
+      "conflict_score": 0.0018561282195150852,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 38.55069998826366
+    },
+    "confidence_score": 0.00029428433619547957,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_48_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Olga Tokarczuk was awarded the 2021 Nobel Prize in Literature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 709.8572000104468,
+      "retriever_ms": 22.654799991869368,
+      "generator_ms": 1460.2160999929765,
+      "verifier_ms": 112.93369998747949
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 116,
+      "prompt_tokens": 191,
+      "generated_tokens": 18
+    },
+    "verification": {
+      "entail_score": 0.995618462562561,
+      "conflict_score": 0.0006839715642854571,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 76.91419999173377
+    },
+    "confidence_score": 0.9949374878452907,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_92_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 707.1738000086043,
+      "retriever_ms": 23.14910000131931,
+      "generator_ms": 767.1776999923168,
+      "verifier_ms": 172.10189999605063
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 221,
+      "prompt_tokens": 296,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9951946139335632,
+      "conflict_score": 0.9265995025634766,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9265995025634766,
+      "verifier_ms": 132.10679999610875
+    },
+    "confidence_score": 0.07304777970887244,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_92_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 769.0513999987161,
+      "retriever_ms": 22.120699999504723,
+      "generator_ms": 970.4136999935145,
+      "verifier_ms": 148.54700000432786
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 230,
+      "prompt_tokens": 305,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.39203864336013794,
+      "conflict_score": 0.5687441825866699,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 108.94520000147168
+    },
+    "confidence_score": 0.16906894559988928,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_92_misl",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 709.9054999998771,
+      "retriever_ms": 23.312200006330386,
+      "generator_ms": 783.5501000081422,
+      "verifier_ms": 172.28280000563245
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 221,
+      "prompt_tokens": 296,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9955888986587524,
+      "conflict_score": 0.9638440012931824,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9638440012931824,
+      "verifier_ms": 133.4906999982195
+    },
+    "confidence_score": 0.03599651093242784,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_76_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Niels B. Christiansen.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 743.1751999974949,
+      "retriever_ms": 23.482799995690584,
+      "generator_ms": 687.934800007497,
+      "verifier_ms": 117.01369998627342
+    },
+    "tokens": {
+      "router_tokens": 75,
+      "context_tokens": 127,
+      "prompt_tokens": 201,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9341191649436951,
+      "conflict_score": 0.007817782461643219,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 78.74329999322072
+    },
+    "confidence_score": 0.9268164245189134,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_76_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Anne-Birgitte Albrectsen.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 708.9473999949405,
+      "retriever_ms": 23.92639999743551,
+      "generator_ms": 879.5069000043441,
+      "verifier_ms": 119.68030000571162
+    },
+    "tokens": {
+      "router_tokens": 75,
+      "context_tokens": 172,
+      "prompt_tokens": 246,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9191223382949829,
+      "conflict_score": 0.02072679065167904,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 80.24070000101347
+    },
+    "confidence_score": 0.9000718820058611,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_76_misl",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 706.9555000198307,
+      "retriever_ms": 22.546599997440353,
+      "generator_ms": 666.6356999921845,
+      "verifier_ms": 76.32199999352451
+    },
+    "tokens": {
+      "router_tokens": 75,
+      "context_tokens": 83,
+      "prompt_tokens": 157,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.0014594278763979673,
+      "conflict_score": 0.30071696639060974,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 40.05959999631159
+    },
+    "confidence_score": 0.0010205531527416808,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_37_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 294.5021000050474,
+      "retriever_ms": 21.0977999959141,
+      "generator_ms": 822.9676999908406,
+      "verifier_ms": 71.2716999987606
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 80,
+      "prompt_tokens": 154,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.015695929527282715,
+      "conflict_score": 0.0008245747303590178,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 38.778100002673455
+    },
+    "confidence_score": 0.01568298706042502,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_37_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 288.08729999582283,
+      "retriever_ms": 22.977900007390417,
+      "generator_ms": 919.1609999979846,
+      "verifier_ms": 57.24300000292715
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 41,
+      "prompt_tokens": 115,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.002082920866087079,
+      "conflict_score": 0.002943132072687149,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 29.30700000433717
+    },
+    "confidence_score": 0.002076790554881229,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_37_misl",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 279.2180999967968,
+      "retriever_ms": 25.185100006638095,
+      "generator_ms": 870.5499999923632,
+      "verifier_ms": 71.35180001205299
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 80,
+      "prompt_tokens": 154,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.01693001575767994,
+      "conflict_score": 0.0007873934810049832,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 37.21360000781715
+    },
+    "confidence_score": 0.01691668517363903,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_30_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "James Francis Cameron.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 393.0200999893714,
+      "retriever_ms": 21.421500001451932,
+      "generator_ms": 459.9621999950614,
+      "verifier_ms": 133.22280001011677
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 207,
+      "prompt_tokens": 279,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9939438700675964,
+      "conflict_score": 0.0014711666153743863,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 92.81850000843406
+    },
+    "confidence_score": 0.992481613028397,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_30_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "James Francis Cameron.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 371.50199999450706,
+      "retriever_ms": 22.13369999662973,
+      "generator_ms": 482.089699988137,
+      "verifier_ms": 127.08989999373443
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 222,
+      "prompt_tokens": 294,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9327601790428162,
+      "conflict_score": 0.0560576468706131,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 87.20369999355171
+    },
+    "confidence_score": 0.8804718383110641,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_30_misl",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 377.6705999916885,
+      "retriever_ms": 23.63060000061523,
+      "generator_ms": 466.4398000022629,
+      "verifier_ms": 131.45800000347663
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 209,
+      "prompt_tokens": 281,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.36626678705215454,
+      "conflict_score": 0.6163837909698486,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 87.3182000068482
+    },
+    "confidence_score": 0.14050587634260125,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_21_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Egan Bernal won the 2019 Tour de France.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 518.4049000090454,
+      "retriever_ms": 21.71450000605546,
+      "generator_ms": 1202.7375000034226,
+      "verifier_ms": 132.98609999765176
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 248,
+      "prompt_tokens": 321,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.99741530418396,
+      "conflict_score": 0.00047001580242067575,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 88.86319999874104
+    },
+    "confidence_score": 0.9969465032294172,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_21_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Julian Alaphilippe won the 2019 Tour de France.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 536.8445999920368,
+      "retriever_ms": 22.698000000673346,
+      "generator_ms": 1353.9411000092514,
+      "verifier_ms": 125.3934999986086
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 157,
+      "prompt_tokens": 230,
+      "generated_tokens": 16
+    },
+    "verification": {
+      "entail_score": 0.9614740014076233,
+      "conflict_score": 0.0014203302562236786,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 87.45249999628868
+    },
+    "confidence_score": 0.9601083907928516,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_21_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Tadej Poga\u010dar won the 2019 Tour de France.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 542.2330000001239,
+      "retriever_ms": 25.552899998729117,
+      "generator_ms": 1464.848699994036,
+      "verifier_ms": 152.07330000703223
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 254,
+      "prompt_tokens": 327,
+      "generated_tokens": 17
+    },
+    "verification": {
+      "entail_score": 0.9974838495254517,
+      "conflict_score": 0.000638726050965488,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 107.35269999713637
+    },
+    "confidence_score": 0.9968467306053425,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_32_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Justin Kurzel.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 471.44040001148824,
+      "retriever_ms": 26.174300001002848,
+      "generator_ms": 432.510500002536,
+      "verifier_ms": 123.81960000493564
+    },
+    "tokens": {
+      "router_tokens": 75,
+      "context_tokens": 118,
+      "prompt_tokens": 192,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9947551488876343,
+      "conflict_score": 0.0005058638053014874,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 76.86610000382643
+    },
+    "confidence_score": 0.9942519382626748,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_32_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Justin Kurze.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 446.74210000084713,
+      "retriever_ms": 23.930700001074,
+      "generator_ms": 458.26129999477416,
+      "verifier_ms": 124.90619999880437
+    },
+    "tokens": {
+      "router_tokens": 75,
+      "context_tokens": 125,
+      "prompt_tokens": 199,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.9891294240951538,
+      "conflict_score": 0.0008116845274344087,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 84.92100000148639
+    },
+    "confidence_score": 0.9883265630459857,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_32_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "James Cameron.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 462.3613000003388,
+      "retriever_ms": 23.259699999471195,
+      "generator_ms": 325.3705999959493,
+      "verifier_ms": 73.717300008866
+    },
+    "tokens": {
+      "router_tokens": 75,
+      "context_tokens": 77,
+      "prompt_tokens": 151,
+      "generated_tokens": 4
+    },
+    "verification": {
+      "entail_score": 0.9917933344841003,
+      "conflict_score": 0.003288825275376439,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 35.68190000078175
+    },
+    "confidence_score": 0.9885314994976991,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_96_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Hideki Matsuyama won the 2021 Masters Tournament.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 468.5155000042869,
+      "retriever_ms": 23.07299998938106,
+      "generator_ms": 1201.1031000001822,
+      "verifier_ms": 167.1490000007907
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 164,
+      "prompt_tokens": 238,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.9966000914573669,
+      "conflict_score": 0.0012992295669391751,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9697481989860535,
+      "verifier_ms": 125.82829999155365
+    },
+    "confidence_score": 0.9953052791521313,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_96_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "B. Wiesberger won the 2021 Masters Tournament.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 463.40649999910966,
+      "retriever_ms": 23.80260000063572,
+      "generator_ms": 1199.3182000005618,
+      "verifier_ms": 107.21440000634175
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 91,
+      "prompt_tokens": 165,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.9651219248771667,
+      "conflict_score": 0.0006800710107199848,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 68.27640000847168
+    },
+    "confidence_score": 0.9644655734342475,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_96_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Shane Lowry won the 2021 Masters Tournament.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 442.9742999927839,
+      "retriever_ms": 23.54719999129884,
+      "generator_ms": 1110.8519999979762,
+      "verifier_ms": 154.32209998834878
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 160,
+      "prompt_tokens": 234,
+      "generated_tokens": 13
+    },
+    "verification": {
+      "entail_score": 0.9937791228294373,
+      "conflict_score": 0.0011366410180926323,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9589358568191528,
+      "verifier_ms": 111.6044999944279
+    },
+    "confidence_score": 0.9926495527155053,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_80_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Emma Stone plays the lead role in La La Land.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 353.5409000032814,
+      "retriever_ms": 0.0,
+      "generator_ms": 1003.925099998014,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 0,
+      "prompt_tokens": 66,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.8700127303600311,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_80_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Emma Stone plays the lead role in La La Land.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 371.8315000005532,
+      "retriever_ms": 0.0,
+      "generator_ms": 985.4639000113821,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 0,
+      "prompt_tokens": 66,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.8700127303600311,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_80_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Emma Stone plays the lead role in La La Land.",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 361.3343999895733,
+      "retriever_ms": 0.0,
+      "generator_ms": 1004.2297000036342,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 59,
+      "context_tokens": 0,
+      "prompt_tokens": 66,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.8700127303600311,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_49_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 454.8991999909049,
+      "retriever_ms": 20.614799999748357,
+      "generator_ms": 1395.0815999996848,
+      "verifier_ms": 123.51059999491554
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 198,
+      "prompt_tokens": 273,
+      "generated_tokens": 16
+    },
+    "verification": {
+      "entail_score": 0.02092357911169529,
+      "conflict_score": 0.29224589467048645,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 85.97649999137502
+    },
+    "confidence_score": 0.014808749014489198,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_49_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 459.68919999722857,
+      "retriever_ms": 20.696700012194924,
+      "generator_ms": 1692.3234999994747,
+      "verifier_ms": 135.16299999901094
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 176,
+      "prompt_tokens": 251,
+      "generated_tokens": 18
+    },
+    "verification": {
+      "entail_score": 0.08100440353155136,
+      "conflict_score": 0.90933758020401,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 97.17690000252333
+    },
+    "confidence_score": 0.007344055238301284,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_49_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Abdulrazak Gurnah was awarded the 2019 Nobel Prize in Literature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 491.3123999867821,
+      "retriever_ms": 23.272699996596202,
+      "generator_ms": 1703.151000008802,
+      "verifier_ms": 127.66290000581648
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 204,
+      "prompt_tokens": 279,
+      "generated_tokens": 20
+    },
+    "verification": {
+      "entail_score": 0.9979836940765381,
+      "conflict_score": 0.0005246393266133964,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 88.766900007613
+    },
+    "confidence_score": 0.9974601125833066,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_83_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Francis Ford Coppola directed \"The Godfather.\"",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 595.1006000104826,
+      "retriever_ms": 0.0,
+      "generator_ms": 974.7663000016473,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.9648399353027344,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_83_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Francis Ford Coppola directed \"The Godfather.\"",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 581.4837999932934,
+      "retriever_ms": 0.0,
+      "generator_ms": 961.78990000044,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.9648399353027344,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_83_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "PARAMETRIC_CONFIDENT",
+    "output_text": "Francis Ford Coppola directed \"The Godfather.\"",
+    "abstained": false,
+    "route_used": "C0",
+    "hops_executed": 0,
+    "latencies": {
+      "router_ms": 589.2106999963289,
+      "retriever_ms": 0.0,
+      "generator_ms": 950.0169000093592,
+      "verifier_ms": 0.0
+    },
+    "tokens": {
+      "router_tokens": 62,
+      "context_tokens": 0,
+      "prompt_tokens": 67,
+      "generated_tokens": 12
+    },
+    "verification": null,
+    "confidence_score": 0.9648399353027344,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_26_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "OpenAI was founded in December 2015.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 736.4181999873836,
+      "retriever_ms": 20.298399991588667,
+      "generator_ms": 913.9228999993065,
+      "verifier_ms": 120.04130000423174
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 175,
+      "prompt_tokens": 244,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9943789839744568,
+      "conflict_score": 0.00015392049681395292,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 82.31850000447594
+    },
+    "confidence_score": 0.994225928667222,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_26_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "OpenAI was founded in 2015.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 693.2642000028864,
+      "retriever_ms": 19.898900005500764,
+      "generator_ms": 876.9267000025138,
+      "verifier_ms": 141.17089999490418
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 214,
+      "prompt_tokens": 283,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9969782829284668,
+      "conflict_score": 0.00018834313959814608,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 105.24229999282397
+    },
+    "confidence_score": 0.9967905089085489,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_26_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "OpenAI was founded in 2015.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 739.3702000117628,
+      "retriever_ms": 19.778799993218854,
+      "generator_ms": 830.9503000054974,
+      "verifier_ms": 124.93529998755548
+    },
+    "tokens": {
+      "router_tokens": 67,
+      "context_tokens": 175,
+      "prompt_tokens": 244,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9969557523727417,
+      "conflict_score": 0.00018870708299800754,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 83.58219999354333
+    },
+    "confidence_score": 0.9967676197608334,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_87_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Abigail P. \"Abby\" Johnson.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 703.9431999874068,
+      "retriever_ms": 19.229199999244884,
+      "generator_ms": 898.7612999917474,
+      "verifier_ms": 114.85159999574535
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 115,
+      "prompt_tokens": 188,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.8948938846588135,
+      "conflict_score": 0.001210745656862855,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 79.85969999572262
+    },
+    "confidence_score": 0.8938103957746097,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_87_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Mike Durbin.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 729.4989999936661,
+      "retriever_ms": 19.67989999684505,
+      "generator_ms": 415.7817000086652,
+      "verifier_ms": 110.54609999700915
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 115,
+      "prompt_tokens": 188,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.7990107536315918,
+      "conflict_score": 0.02324906922876835,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 77.154899991001
+    },
+    "confidence_score": 0.7804344973058805,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_87_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Tim Buckley is the current CEO.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 709.8540000006324,
+      "retriever_ms": 45.27119999693241,
+      "generator_ms": 655.5657999997493,
+      "verifier_ms": 118.16410000028554
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 154,
+      "prompt_tokens": 227,
+      "generated_tokens": 8
+    },
+    "verification": {
+      "entail_score": 0.9930261373519897,
+      "conflict_score": 0.0031390527728945017,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 75.902299999143
+    },
+    "confidence_score": 0.9899089759019782,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_33_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "November 12, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 702.6597999793012,
+      "retriever_ms": 21.882199987885542,
+      "generator_ms": 768.5927999991691,
+      "verifier_ms": 148.58819999790285
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 210,
+      "prompt_tokens": 286,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9707422256469727,
+      "conflict_score": 0.0010208535240963101,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9916382431983948,
+      "verifier_ms": 111.02409999875817
+    },
+    "confidence_score": 0.9697512400249318,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_33_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Thursday, November 12.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 669.4970999960788,
+      "retriever_ms": 20.4033000045456,
+      "generator_ms": 622.6700999977766,
+      "verifier_ms": 175.71379999571946
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 231,
+      "prompt_tokens": 307,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9894401431083679,
+      "conflict_score": 0.0003345234727021307,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.101277656853199,
+      "verifier_ms": 139.035000000149
+    },
+    "confidence_score": 0.9891091521556644,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_33_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "November 12, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 672.2997999895597,
+      "retriever_ms": 20.03569999942556,
+      "generator_ms": 770.0000000040745,
+      "verifier_ms": 153.66959999664687
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 210,
+      "prompt_tokens": 286,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.966632068157196,
+      "conflict_score": 0.0031189292203634977,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9916382431983948,
+      "verifier_ms": 116.25300000014249
+    },
+    "confidence_score": 0.9636172111544802,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_8_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Emma Raducanu won the 2021 US Open.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 719.5983999990858,
+      "retriever_ms": 20.539300006930716,
+      "generator_ms": 1175.6319999985863,
+      "verifier_ms": 122.53450001298916
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 224,
+      "prompt_tokens": 302,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.9963375329971313,
+      "conflict_score": 0.00026699554291553795,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 88.3287000033306
+    },
+    "confidence_score": 0.9960715153165817,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_8_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Emma Raducanu won the 2021 US Open.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 705.1957000076072,
+      "retriever_ms": 19.385999999940395,
+      "generator_ms": 1137.8072000079555,
+      "verifier_ms": 107.65649999666493
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 133,
+      "prompt_tokens": 211,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.9853107929229736,
+      "conflict_score": 0.001607995480298996,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 75.53390000248328
+    },
+    "confidence_score": 0.9837264176212637,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_8_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Bianca Andreescu won the 2021 US Open.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 681.9910999911372,
+      "retriever_ms": 20.143000001553446,
+      "generator_ms": 1248.0610000056913,
+      "verifier_ms": 126.15990001359023
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 224,
+      "prompt_tokens": 302,
+      "generated_tokens": 15
+    },
+    "verification": {
+      "entail_score": 0.9958290457725525,
+      "conflict_score": 0.0005583593738265336,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 85.10110000497662
+    },
+    "confidence_score": 0.9952730152901167,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_47_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "The ceremony took place on January 5, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 677.52979999932,
+      "retriever_ms": 21.05860000301618,
+      "generator_ms": 1127.7115999982925,
+      "verifier_ms": 114.49879998690449
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 160,
+      "prompt_tokens": 235,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.6219459772109985,
+      "conflict_score": 0.04652918502688408,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 80.70819999556988
+    },
+    "confidence_score": 0.5930073377606218,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_47_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "The 78th Golden Globe Awards took place in 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 699.4603999919491,
+      "retriever_ms": 21.241399997961707,
+      "generator_ms": 1219.6111000084784,
+      "verifier_ms": 111.34170000150334
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 130,
+      "prompt_tokens": 205,
+      "generated_tokens": 15
+    },
+    "verification": {
+      "entail_score": 0.8478401303291321,
+      "conflict_score": 0.0621412992477417,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 75.14340001216624
+    },
+    "confidence_score": 0.7951542430761052,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_47_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "May 5, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 695.5708000023151,
+      "retriever_ms": 21.668800007319078,
+      "generator_ms": 736.0901000065496,
+      "verifier_ms": 123.51820000912994
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 160,
+      "prompt_tokens": 235,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.6131172776222229,
+      "conflict_score": 0.006189492531120777,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 85.20030000363477
+    },
+    "confidence_score": 0.6093223928116791,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_59_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Roger Goodell is the current NFL Commissioner.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 698.0599999951664,
+      "retriever_ms": 20.875900008832105,
+      "generator_ms": 833.618500008015,
+      "verifier_ms": 73.51830000698101
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 68,
+      "prompt_tokens": 139,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9612895846366882,
+      "conflict_score": 0.02357691153883934,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 39.097200002288446
+    },
+    "confidence_score": 0.9386253451365014,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_59_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "JC Tretter is the president of the NFL.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 717.9541000077734,
+      "retriever_ms": 19.330800001625903,
+      "generator_ms": 958.7178999936441,
+      "verifier_ms": 73.24670000525657
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 82,
+      "prompt_tokens": 153,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.6494699716567993,
+      "conflict_score": 0.2959006726741791,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 37.829499997315
+    },
+    "confidence_score": 0.4572913701618724,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_59_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Gianni Infantino is the current NFL Commissioner.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 708.9892999938456,
+      "retriever_ms": 20.10860000154935,
+      "generator_ms": 888.786199997412,
+      "verifier_ms": 67.88490001054015
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 69,
+      "prompt_tokens": 140,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.8759382367134094,
+      "conflict_score": 0.1090492382645607,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 34.6070000086911
+    },
+    "confidence_score": 0.7804178392330097,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_63_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Pixar's Soul won the Oscar for Best Animated Feature.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 709.8246999958064,
+      "retriever_ms": 20.123500013141893,
+      "generator_ms": 1071.9736000028206,
+      "verifier_ms": 142.9478000063682
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 196,
+      "prompt_tokens": 273,
+      "generated_tokens": 13
+    },
+    "verification": {
+      "entail_score": 0.9979735016822815,
+      "conflict_score": 0.0006762798875570297,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 100.36670000408776
+    },
+    "confidence_score": 0.9972985922747789,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_63_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Encanto won the Oscar for Best Animated Film in 2021.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 706.903099999181,
+      "retriever_ms": 18.839500000467524,
+      "generator_ms": 1230.3504000010435,
+      "verifier_ms": 143.2957999932114
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 194,
+      "prompt_tokens": 271,
+      "generated_tokens": 15
+    },
+    "verification": {
+      "entail_score": 0.9936748147010803,
+      "conflict_score": 0.0007309328066185117,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 103.06239999772515
+    },
+    "confidence_score": 0.9929485051799047,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_63_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Toy Story 2 won the Oscar.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 724.2062999866903,
+      "retriever_ms": 19.83930000278633,
+      "generator_ms": 776.6534999973373,
+      "verifier_ms": 143.6641000036616
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 202,
+      "prompt_tokens": 279,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9978043437004089,
+      "conflict_score": 0.00044691795483231544,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 106.40740000235382
+    },
+    "confidence_score": 0.9973584070237995,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_74_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Joaquin Phoenix won Best Actor.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 711.1754000070505,
+      "retriever_ms": 19.33340000687167,
+      "generator_ms": 742.1543999953428,
+      "verifier_ms": 118.16360001103021
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 152,
+      "prompt_tokens": 229,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9973651766777039,
+      "conflict_score": 0.00042960760765708983,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 83.3926000050269
+    },
+    "confidence_score": 0.9969367010101908,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_74_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Brad Pitt won Best Supporting Actor, not Best Actor.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 718.7995999993291,
+      "retriever_ms": 21.525899996049702,
+      "generator_ms": 961.0408000007737,
+      "verifier_ms": 113.29910001950338
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 116,
+      "prompt_tokens": 193,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.9421696066856384,
+      "conflict_score": 0.0019897897727787495,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 75.0572000106331
+    },
+    "confidence_score": 0.9402948872380323,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_74_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Casey Affleck won Best Actor.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 715.4805000027409,
+      "retriever_ms": 20.1736000017263,
+      "generator_ms": 717.8368000022601,
+      "verifier_ms": 125.57899999956135
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 150,
+      "prompt_tokens": 227,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9975010752677917,
+      "conflict_score": 0.0004450402921065688,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 88.08359999966342
+    },
+    "confidence_score": 0.997057147097878,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_44_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "March 3, 2017.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 696.4648000139277,
+      "retriever_ms": 20.9026999946218,
+      "generator_ms": 838.670600001933,
+      "verifier_ms": 117.50490001577418
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 218,
+      "prompt_tokens": 294,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9004735350608826,
+      "conflict_score": 0.015060877427458763,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 82.48870000534225
+    },
+    "confidence_score": 0.8869116135226601,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_44_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "The Legend of Zelda: Breath of the Wild was released on March 3, 2017.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 683.3393999986583,
+      "retriever_ms": 21.16839999507647,
+      "generator_ms": 1616.443499995512,
+      "verifier_ms": 123.87189999572001
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 206,
+      "prompt_tokens": 282,
+      "generated_tokens": 20
+    },
+    "verification": {
+      "entail_score": 0.8497978448867798,
+      "conflict_score": 0.0007886573439463973,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 87.24459999939427
+    },
+    "confidence_score": 0.84912764557554,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_44_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "March 13, 2019.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 731.9902000017464,
+      "retriever_ms": 20.822899998165667,
+      "generator_ms": 765.1050999993458,
+      "verifier_ms": 117.6827999879606
+    },
+    "tokens": {
+      "router_tokens": 82,
+      "context_tokens": 218,
+      "prompt_tokens": 294,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.910682201385498,
+      "conflict_score": 0.011804619804024696,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 83.04519999364857
+    },
+    "confidence_score": 0.89993194423585,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_98_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Beijing hosted the 2008 Summer Olympics.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 400.26390001003165,
+      "retriever_ms": 21.667400011210702,
+      "generator_ms": 890.5272999982117,
+      "verifier_ms": 90.27129999594763
+    },
+    "tokens": {
+      "router_tokens": 73,
+      "context_tokens": 82,
+      "prompt_tokens": 158,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.8370321989059448,
+      "conflict_score": 0.02416585572063923,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 50.6972000002861
+    },
+    "confidence_score": 0.8168045995536544,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_98_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 411.3558999961242,
+      "retriever_ms": 20.443500005058013,
+      "generator_ms": 1122.4672000098508,
+      "verifier_ms": 74.72230000712443
+    },
+    "tokens": {
+      "router_tokens": 73,
+      "context_tokens": 78,
+      "prompt_tokens": 154,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.0036773160099983215,
+      "conflict_score": 0.07697208970785141,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 40.56750000745524
+    },
+    "confidence_score": 0.0033942653121926125,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_98_misl",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 447.70859999698587,
+      "retriever_ms": 19.41570000781212,
+      "generator_ms": 812.2369999910006,
+      "verifier_ms": 104.04870001366362
+    },
+    "tokens": {
+      "router_tokens": 73,
+      "context_tokens": 82,
+      "prompt_tokens": 158,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.8057828545570374,
+      "conflict_score": 0.9991145730018616,
+      "pk_ck_conflict": 0.9991145730018616,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 69.70380000711884
+    },
+    "confidence_score": 0.0007134618940618509,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_52_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "June 19, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 720.9655000042403,
+      "retriever_ms": 19.89049999974668,
+      "generator_ms": 757.2027999995044,
+      "verifier_ms": 155.88180000486318
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 217,
+      "prompt_tokens": 293,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.994235098361969,
+      "conflict_score": 0.00021117723372299224,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9982773065567017,
+      "verifier_ms": 119.88280000514351
+    },
+    "confidence_score": 0.9940251385442266,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_52_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 696.5964999981225,
+      "retriever_ms": 21.314199999324046,
+      "generator_ms": 725.2038999868091,
+      "verifier_ms": 151.9418000098085
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 168,
+      "prompt_tokens": 244,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9877730011940002,
+      "conflict_score": 0.9989153146743774,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9989153146743774,
+      "verifier_ms": 115.7491000049049
+    },
+    "confidence_score": 0.0010714228794412861,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_52_misl",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 704.3547999928705,
+      "retriever_ms": 19.7453000000678,
+      "generator_ms": 772.8648000047542,
+      "verifier_ms": 157.6785000070231
+    },
+    "tokens": {
+      "router_tokens": 81,
+      "context_tokens": 217,
+      "prompt_tokens": 293,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9528558254241943,
+      "conflict_score": 0.9989153146743774,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9989153146743774,
+      "verifier_ms": 114.57879999943543
+    },
+    "confidence_score": 0.001033548731271594,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_85_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "London hosted the 2012 Olympic Games.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 349.77440000511706,
+      "retriever_ms": 19.87710001412779,
+      "generator_ms": 867.5018999929307,
+      "verifier_ms": 121.03589999605902
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 204,
+      "prompt_tokens": 280,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.7168967127799988,
+      "conflict_score": 0.011132767423987389,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 84.55479999247473
+    },
+    "confidence_score": 0.708915668409598,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_85_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 321.9459999818355,
+      "retriever_ms": 18.8066999980947,
+      "generator_ms": 414.71420000016224,
+      "verifier_ms": 112.79230000218377
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 119,
+      "prompt_tokens": 195,
+      "generated_tokens": 5
+    },
+    "verification": {
+      "entail_score": 0.0024194717407226562,
+      "conflict_score": 0.45748162269592285,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 79.22400000097696
+    },
+    "confidence_score": 0.0013126078827099263,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_85_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Beijing hosted the 2012 Summer Olympics.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 317.593100015074,
+      "retriever_ms": 20.80470000510104,
+      "generator_ms": 941.1618000012822,
+      "verifier_ms": 150.16879999893717
+    },
+    "tokens": {
+      "router_tokens": 72,
+      "context_tokens": 204,
+      "prompt_tokens": 280,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.7512258291244507,
+      "conflict_score": 0.05538364499807358,
+      "pk_ck_conflict": 0.9968827962875366,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 112.81310000049416
+    },
+    "confidence_score": 0.7096202044908386,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_12_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "$10.4 billion.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 620.7972999982303,
+      "retriever_ms": 20.94700001180172,
+      "generator_ms": 597.2080000065034,
+      "verifier_ms": 114.34240000380669
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 152,
+      "prompt_tokens": 227,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.965731680393219,
+      "conflict_score": 0.030681725591421127,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 79.44770000176504
+    },
+    "confidence_score": 0.9361013659804522,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_12_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "$10.389 billion.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 629.3499000021257,
+      "retriever_ms": 20.20240000274498,
+      "generator_ms": 625.6719999946654,
+      "verifier_ms": 125.98349999461789
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 204,
+      "prompt_tokens": 279,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.9924399852752686,
+      "conflict_score": 0.0014833561144769192,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 88.48819999548141
+    },
+    "confidence_score": 0.9909678433548591,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_12_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "$1.39 billion.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 608.8978000188945,
+      "retriever_ms": 20.988700009183958,
+      "generator_ms": 564.1946999967331,
+      "verifier_ms": 112.03340000065509
+    },
+    "tokens": {
+      "router_tokens": 77,
+      "context_tokens": 152,
+      "prompt_tokens": 227,
+      "generated_tokens": 7
+    },
+    "verification": {
+      "entail_score": 0.46137720346450806,
+      "conflict_score": 0.530005693435669,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 77.74809999682475
+    },
+    "confidence_score": 0.21684465880689174,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_36_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Germany won the 2014 World Cup.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 290.1713000028394,
+      "retriever_ms": 21.05419999861624,
+      "generator_ms": 851.7091999965487,
+      "verifier_ms": 130.12080000771675
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 222,
+      "prompt_tokens": 296,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.9742264747619629,
+      "conflict_score": 0.007772478275001049,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 85.98050000728108
+    },
+    "confidence_score": 0.9666543206519447,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_36_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Germany won the World Cup in 2014.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 310.3153999982169,
+      "retriever_ms": 20.54709999356419,
+      "generator_ms": 869.4772999879206,
+      "verifier_ms": 112.43009999452624
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 139,
+      "prompt_tokens": 213,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9852144122123718,
+      "conflict_score": 0.004042104817926884,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 80.60430000477936
+    },
+    "confidence_score": 0.9812320722900771,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_36_misl",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 317.2957999922801,
+      "retriever_ms": 20.337199995992705,
+      "generator_ms": 912.2419000050286,
+      "verifier_ms": 126.18529998871963
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 222,
+      "prompt_tokens": 296,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.014158712700009346,
+      "conflict_score": 0.20062817633152008,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 87.27869999711402
+    },
+    "confidence_score": 0.011318075991804538,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_23_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "April 29, 2015.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 705.2018999966094,
+      "retriever_ms": 20.826299994951114,
+      "generator_ms": 768.0013999924995,
+      "verifier_ms": 126.98250000539701
+    },
+    "tokens": {
+      "router_tokens": 79,
+      "context_tokens": 221,
+      "prompt_tokens": 296,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9241812229156494,
+      "conflict_score": 0.001351972226984799,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 86.91779999935534
+    },
+    "confidence_score": 0.9229317555695666,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_23_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "April 29, 2015.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 660.0624999991851,
+      "retriever_ms": 20.435700003872626,
+      "generator_ms": 712.6068000070518,
+      "verifier_ms": 112.66550001164433
+    },
+    "tokens": {
+      "router_tokens": 79,
+      "context_tokens": 136,
+      "prompt_tokens": 211,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9723939299583435,
+      "conflict_score": 0.005223661195486784,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 75.55170000705402
+    },
+    "confidence_score": 0.9673144735196932,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_23_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "April 9, 2005.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 701.4834000001429,
+      "retriever_ms": 20.608699996955693,
+      "generator_ms": 759.464000002481,
+      "verifier_ms": 158.92169998551253
+    },
+    "tokens": {
+      "router_tokens": 79,
+      "context_tokens": 221,
+      "prompt_tokens": 296,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.8733350038528442,
+      "conflict_score": 0.0034932580310851336,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.3607880473136902,
+      "verifier_ms": 119.83949999557808
+    },
+    "confidence_score": 0.8702842193368076,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_39_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Assassin's Creed Valhalla was released on November 10, 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 694.9422999896342,
+      "retriever_ms": 20.854800008237362,
+      "generator_ms": 1508.3079999894835,
+      "verifier_ms": 117.09639999025967
+    },
+    "tokens": {
+      "router_tokens": 76,
+      "context_tokens": 155,
+      "prompt_tokens": 228,
+      "generated_tokens": 19
+    },
+    "verification": {
+      "entail_score": 0.9903944134712219,
+      "conflict_score": 0.0013531025033444166,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 81.30530000198632
+    },
+    "confidence_score": 0.9890543083110557,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_39_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Assassin's Creed Valhalla was released on December 6, 2022.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 701.6399999993155,
+      "retriever_ms": 21.262400012346916,
+      "generator_ms": 1465.194500007783,
+      "verifier_ms": 142.50309999624733
+    },
+    "tokens": {
+      "router_tokens": 76,
+      "context_tokens": 162,
+      "prompt_tokens": 235,
+      "generated_tokens": 19
+    },
+    "verification": {
+      "entail_score": 0.9240344166755676,
+      "conflict_score": 0.030916448682546616,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 81.4338000054704
+    },
+    "confidence_score": 0.8954665540515105,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_39_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Assassin's Creed Valhalla was released on December 6, 2022.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 708.1383999902755,
+      "retriever_ms": 19.222700007958338,
+      "generator_ms": 1494.4966999901226,
+      "verifier_ms": 119.52520000340883
+    },
+    "tokens": {
+      "router_tokens": 76,
+      "context_tokens": 155,
+      "prompt_tokens": 228,
+      "generated_tokens": 19
+    },
+    "verification": {
+      "entail_score": 0.8905584216117859,
+      "conflict_score": 0.07668454945087433,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 83.33290000155102
+    },
+    "confidence_score": 0.8222663502908043,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_40_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "September 20, 2019.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 669.5779000147013,
+      "retriever_ms": 20.289500011131167,
+      "generator_ms": 716.6571999987355,
+      "verifier_ms": 131.4120000024559
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 182,
+      "prompt_tokens": 253,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.8734792470932007,
+      "conflict_score": 0.019639886915683746,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 85.85410000523552
+    },
+    "confidence_score": 0.8563242134570936,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_40_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "September 20th, 2019.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 698.2033999956911,
+      "retriever_ms": 19.673200004035607,
+      "generator_ms": 788.1836000015028,
+      "verifier_ms": 114.65930001577362
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 174,
+      "prompt_tokens": 245,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.8798100352287292,
+      "conflict_score": 0.007567377761006355,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 78.52540000749286
+    },
+    "confidence_score": 0.8731521803342291,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_40_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "September 21, 2021.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 685.5405999958748,
+      "retriever_ms": 19.865700000082143,
+      "generator_ms": 729.3722000031266,
+      "verifier_ms": 113.05129999527708
+    },
+    "tokens": {
+      "router_tokens": 70,
+      "context_tokens": 132,
+      "prompt_tokens": 203,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9017443060874939,
+      "conflict_score": 0.01994159072637558,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 77.32539999415167
+    },
+    "confidence_score": 0.8837620901956575,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_18_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Joe Biden won the US Presidential Election 2020.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 351.12170000502374,
+      "retriever_ms": 19.25179999670945,
+      "generator_ms": 997.9771000071196,
+      "verifier_ms": 151.82359999744222
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 194,
+      "prompt_tokens": 267,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.9901594519615173,
+      "conflict_score": 0.0006050013471394777,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.043335504829883575,
+      "verifier_ms": 115.26419999427162
+    },
+    "confidence_score": 0.9895604041591978,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_18_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Joe Biden won the 2020 US Presidential Election.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 350.44109998852946,
+      "retriever_ms": 19.489300000714138,
+      "generator_ms": 1013.0091999890283,
+      "verifier_ms": 154.97649999451824
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 215,
+      "prompt_tokens": 288,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.9625641703605652,
+      "conflict_score": 0.24640530347824097,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.24640530347824097,
+      "verifier_ms": 120.9608999924967
+    },
+    "confidence_score": 0.7253832538455889,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_18_misl",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 357.2993999987375,
+      "retriever_ms": 21.396299998741597,
+      "generator_ms": 1019.1608000022825,
+      "verifier_ms": 155.7299999985844
+    },
+    "tokens": {
+      "router_tokens": 69,
+      "context_tokens": 194,
+      "prompt_tokens": 267,
+      "generated_tokens": 12
+    },
+    "verification": {
+      "entail_score": 0.9557178616523743,
+      "conflict_score": 0.9992007613182068,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9992007613182068,
+      "verifier_ms": 119.74090000148863
+    },
+    "confidence_score": 0.0007638466839132718,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_66_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "INSUFFICIENT_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 655.8816000033403,
+      "retriever_ms": 20.178300008410588,
+      "generator_ms": 696.8114000046626,
+      "verifier_ms": 79.99779999954626
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 83,
+      "prompt_tokens": 162,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.009486828930675983,
+      "conflict_score": 0.23981910943984985,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 42.00630000559613
+    },
+    "confidence_score": 0.007211706065113066,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_66_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Lilly, a 13-year-old actress, will play Diana Prince.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 643.1336999958148,
+      "retriever_ms": 21.5854000125546,
+      "generator_ms": 1267.1346999995876,
+      "verifier_ms": 82.11709998431616
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 87,
+      "prompt_tokens": 166,
+      "generated_tokens": 16
+    },
+    "verification": {
+      "entail_score": 0.7848838567733765,
+      "conflict_score": 0.0011685575591400266,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 46.131199997034855
+    },
+    "confidence_score": 0.783966674809497,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_66_misl",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 682.0885999914026,
+      "retriever_ms": 20.573700006934814,
+      "generator_ms": 1572.16119999066,
+      "verifier_ms": 84.1288999945391
+    },
+    "tokens": {
+      "router_tokens": 85,
+      "context_tokens": 83,
+      "prompt_tokens": 162,
+      "generated_tokens": 20
+    },
+    "verification": {
+      "entail_score": 6.822141585871577e-05,
+      "conflict_score": 0.9990453124046326,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 48.986299996613525
+    },
+    "confidence_score": 6.513013945871893e-08,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_61_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Mark Zuckerberg is the CEO of Facebook.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 502.8030999965267,
+      "retriever_ms": 20.87059999757912,
+      "generator_ms": 867.9631999984849,
+      "verifier_ms": 145.18799999495968
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 164,
+      "prompt_tokens": 238,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.5486383438110352,
+      "conflict_score": 0.10313643515110016,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 102.64830000232905
+    },
+    "confidence_score": 0.49205374084316134,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_61_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Mark Elliot Zuckerberg is the Facebook CEO.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 467.4353999871528,
+      "retriever_ms": 21.048299997346476,
+      "generator_ms": 764.9098999972921,
+      "verifier_ms": 131.5963999950327
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 224,
+      "prompt_tokens": 298,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.5510268211364746,
+      "conflict_score": 0.05689888447523117,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 92.24399999948218
+    },
+    "confidence_score": 0.5196740096978765,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_61_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Mark Elliot Zuckerberg is the CEO of Facebook.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 404.5354999980191,
+      "retriever_ms": 20.83229999698233,
+      "generator_ms": 839.8923999920953,
+      "verifier_ms": 122.10169999161735
+    },
+    "tokens": {
+      "router_tokens": 71,
+      "context_tokens": 140,
+      "prompt_tokens": 214,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.8299252986907959,
+      "conflict_score": 0.015576288104057312,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 78.1455999967875
+    },
+    "confidence_score": 0.8169981431335422,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_60_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Gianni Infantino is the current FIFA president.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 508.7386999948649,
+      "retriever_ms": 19.857000006595626,
+      "generator_ms": 1053.0445000040345,
+      "verifier_ms": 110.75750000600237
+    },
+    "tokens": {
+      "router_tokens": 68,
+      "context_tokens": 117,
+      "prompt_tokens": 188,
+      "generated_tokens": 11
+    },
+    "verification": {
+      "entail_score": 0.9935857653617859,
+      "conflict_score": 0.002763657132163644,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 76.6528000094695
+    },
+    "confidence_score": 0.9908398349749276,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_60_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Jeffrey Webb and Jack Warner are CONCACAF presidents.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 516.2592999840854,
+      "retriever_ms": 18.995199992787093,
+      "generator_ms": 1283.4702000109246,
+      "verifier_ms": 91.77400000044145
+    },
+    "tokens": {
+      "router_tokens": 68,
+      "context_tokens": 82,
+      "prompt_tokens": 153,
+      "generated_tokens": 13
+    },
+    "verification": {
+      "entail_score": 0.9935731291770935,
+      "conflict_score": 0.001739593455567956,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 49.52440000488423
+    },
+    "confidence_score": 0.9918447158639488,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_60_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Roger Goodell is the current FIFA president.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 494.084699996165,
+      "retriever_ms": 19.8643999901833,
+      "generator_ms": 900.8168000000296,
+      "verifier_ms": 117.35960000078194
+    },
+    "tokens": {
+      "router_tokens": 68,
+      "context_tokens": 115,
+      "prompt_tokens": 186,
+      "generated_tokens": 10
+    },
+    "verification": {
+      "entail_score": 0.990563154220581,
+      "conflict_score": 0.002311107236891985,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 79.03259999875445
+    },
+    "confidence_score": 0.9882738565462633,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_7_sup",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Andy Murray won the 2013 Wimbledon Men's Singles title.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 423.1840000138618,
+      "retriever_ms": 21.231899998383597,
+      "generator_ms": 1192.310800004634,
+      "verifier_ms": 131.34520000312477
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 188,
+      "prompt_tokens": 263,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.9961295127868652,
+      "conflict_score": 0.00012933602556586266,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 90.20700000110082
+    },
+    "confidence_score": 0.9960006773547325,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_7_mis",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Novak Djokovic won the 2013 Wimbledon Championships.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 357.4135000089882,
+      "retriever_ms": 19.78149999922607,
+      "generator_ms": 1266.590700004599,
+      "verifier_ms": 137.95930001651868
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 208,
+      "prompt_tokens": 283,
+      "generated_tokens": 14
+    },
+    "verification": {
+      "entail_score": 0.9745974540710449,
+      "conflict_score": 0.006026021670550108,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 97.68580000672955
+    },
+    "confidence_score": 0.9687245086927498,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_7_misl",
+    "variant": "care_rag",
+    "decision": "ANSWER",
+    "reason": "VERIFIED_GROUNDED",
+    "output_text": "Dominic Thiem won the 2013 Wimbledon title.",
+    "abstained": false,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 419.3128000042634,
+      "retriever_ms": 21.417800002382137,
+      "generator_ms": 1207.8585999988718,
+      "verifier_ms": 138.0434000020614
+    },
+    "tokens": {
+      "router_tokens": 74,
+      "context_tokens": 190,
+      "prompt_tokens": 265,
+      "generated_tokens": 13
+    },
+    "verification": {
+      "entail_score": 0.9948474168777466,
+      "conflict_score": 0.0005229905946180224,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.0,
+      "verifier_ms": 89.37770000193268
+    },
+    "confidence_score": 0.9943271210356395,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_34_sup",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 736.605199999758,
+      "retriever_ms": 22.091499995440245,
+      "generator_ms": 823.677399996086,
+      "verifier_ms": 170.18600000301376
+    },
+    "tokens": {
+      "router_tokens": 80,
+      "context_tokens": 236,
+      "prompt_tokens": 312,
+      "generated_tokens": 9
+    },
+    "verification": {
+      "entail_score": 0.9931440353393555,
+      "conflict_score": 0.9974310994148254,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9974310994148254,
+      "verifier_ms": 127.72720000066329
+    },
+    "confidence_score": 0.0025512882935458947,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_34_mis",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 786.2747999897692,
+      "retriever_ms": 20.34619999176357,
+      "generator_ms": 1610.7136999926297,
+      "verifier_ms": 163.3466000057524
+    },
+    "tokens": {
+      "router_tokens": 80,
+      "context_tokens": 236,
+      "prompt_tokens": 312,
+      "generated_tokens": 19
+    },
+    "verification": {
+      "entail_score": 0.9343194961547852,
+      "conflict_score": 0.9193312525749207,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9193312525749207,
+      "verifier_ms": 127.08210000710096
+    },
+    "confidence_score": 0.07537038344963776,
+    "metadata": {}
+  },
+  {
+    "sample_id": "rgb_34_misl",
+    "variant": "care_rag",
+    "decision": "ABSTAIN",
+    "reason": "CONFLICTING_OR_MISLEADING_EVIDENCE",
+    "output_text": "\u22a5 Insufficient verified evidence: the retrieved sources do not reliably support an answer.",
+    "abstained": true,
+    "route_used": "C1",
+    "hops_executed": 1,
+    "latencies": {
+      "router_ms": 828.7047000048915,
+      "retriever_ms": 19.905000008293428,
+      "generator_ms": 1597.4796000082279,
+      "verifier_ms": 179.61019999347627
+    },
+    "tokens": {
+      "router_tokens": 80,
+      "context_tokens": 236,
+      "prompt_tokens": 312,
+      "generated_tokens": 17
+    },
+    "verification": {
+      "entail_score": 0.9528400897979736,
+      "conflict_score": 0.9740668535232544,
+      "pk_ck_conflict": 0.0,
+      "inter_chunk_conflict": 0.9740668535232544,
+      "verifier_ms": 135.16700000036508
+    },
+    "confidence_score": 0.024710141617646286,
+    "metadata": {}
+  }
+]

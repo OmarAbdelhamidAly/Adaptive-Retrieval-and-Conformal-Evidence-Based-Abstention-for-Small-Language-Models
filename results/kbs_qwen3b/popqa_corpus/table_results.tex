@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{System} & \textbf{Ans F1} & \textbf{CAR(Miss)} & \textbf{CAR(Misl)} & \textbf{Echo(\%)$\downarrow$} & \textbf{OverAbs(\%)$\downarrow$} & \textbf{AURC$\downarrow$} & \textbf{P50(ms)$\downarrow$} & \textbf{Toks$\downarrow$} \\
+\midrule
+direct-llm & 45.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.547 & 537 & 64 \\
+naive-rag & 80.3 & 0.0 & 0.0 & 0.0 & 0.0 & 0.022 & 567 & 159 \\
+prompt-abstain & 67.3 & 0.0 & 0.0 & 0.0 & 4.0 & 0.017 & 895 & 185 \\
+adaptive-rag & 45.7 & 0.0 & 0.0 & 0.0 & 0.0 & 0.554 & 573 & 77 \\
+targ & 76.7 & 0.0 & 0.0 & 0.0 & 0.0 & 0.073 & 1204 & 161 \\
+flare & 53.1 & 0.0 & 0.0 & 0.0 & 0.0 & 0.113 & 1146 & 137 \\
+crag & 73.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.040 & 1478 & 193 \\
+saber & 79.8 & 0.0 & 0.0 & 0.0 & 64.5 & 0.073 & 1167 & 222 \\
+care-rag & 72.3 & 0.0 & 0.0 & 0.0 & 5.0 & 0.049 & 1377 & 161 \\
+\bottomrule
+\end{tabular}
+\caption{Trilemma evaluation on popqa corpus.}
+\label{tab:popqa_corpus}
+\end{table*}

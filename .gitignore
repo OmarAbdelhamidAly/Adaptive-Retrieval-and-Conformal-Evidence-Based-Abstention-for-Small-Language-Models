@@ -27,3 +27,23 @@ Thumbs.db
 Desktop.ini
 *.tmp
 *.bak
+
+# Local caches, licenses, and private/course files
+.licenses/
+.model_cache/
+email1.pdf
+email2.pdf
+README_IMPROVEMENTS.md
+README_KBS_SPRINT_PLAN.md
+graph_network_models_report/
+
+# LaTeX build intermediates & superseded IPM drafts
+paper/*.log
+paper/*.blg
+paper/*.aux
+paper/elsevier/*.log
+paper/elsevier/*.blg
+paper/elsevier/*.aux
+paper/Adaptive_RAG_Evidence_Based_Abstention_Survey.pdf
+paper/elsevier/IPM_Cover_Letter.txt
+paper/elsevier/ipm_*
