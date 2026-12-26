@@ -40,12 +40,12 @@ Small quantized language models (3B–7B parameters) running on consumer 8 GB VR
 │   ├── kbs_qwen3b/                     # Qwen2.5-3B-4bit evaluations across 7 benchmarks + 2 multi-hop ablations
 │   ├── kbs_llama3b/                    # Llama-3.2-3B-4bit evaluations (RGB, ConfiQA/ConflictQA, HotpotQA-Open)
 │   ├── kbs_qwen7b/                     # Qwen2.5-7B-4bit evaluations (RGB, ConfiQA/ConflictQA, HotpotQA-Open)
-│   ├── kbs_master_stats.json           # Aggregated cross-backbone metrics, CIs, McNemar & bootstrap tests
-│   └── kbs_pilot_* / *_benchmark/      # Disjoint pilot calibration artifacts and earlier baseline suites
+│   └── kbs_master_stats.json           # Aggregated cross-backbone metrics, CIs, McNemar & bootstrap tests
 ├── tests/
 │   └── unit/                           # Unit tests for domain rules, use cases, NLI adapter, and facade
 ├── care_rag_experiments.ipynb          # Interactive experiment runner and figure reproduction notebook
-└── pytest.ini                          # Pytest configuration
+├── pytest.ini                          # Pytest configuration
+└── requirements.txt                    # Python package dependencies
 ```
 
 ---
@@ -56,7 +56,7 @@ Experiments span **26,500 pipeline evaluations** (plus **1,040 calibration runs*
 
 * **Single-Hop & Negative Rejection:** `PopQA-Corpus`, `RGB`, `SQuAD 2.0`, `ConfiQA/ConflictQA`
 * **Multi-Hop & Evidence Distraction:** `HotpotQA-Open`, `HotpotQA-GRAB`, `GRAB-q50`
-* **Per-Suite Outputs (`results/kbs_*/<suite>/`):** Raw per-sample `outcomes.json`, per-variant checkpoints, summary CSV/JSON (`summaries.csv`, `summaries.json`), LaTeX tables (`table_results.tex`), and diagnostic plots.
+* **Per-Suite Outputs (`results/kbs_*/<suite>/`):** Raw per-sample `outcomes.json`, summary CSV/JSON (`summaries.csv`, `summaries.json`), LaTeX tables (`table_results.tex`), and diagnostic plots.
 
 ### Manuscript Files
 
@@ -66,7 +66,13 @@ Experiments span **26,500 pipeline evaluations** (plus **1,040 calibration runs*
 
 ---
 
-## Running Unit Tests
+## Installation & Running Unit Tests
+
+Install dependencies into your Python environment:
+
+```bash
+pip install -r requirements.txt
+```
 
 Core domain and application tests run purely on CPU without loading GPU weights:
 

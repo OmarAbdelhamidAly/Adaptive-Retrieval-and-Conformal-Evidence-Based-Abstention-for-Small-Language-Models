@@ -11,8 +11,18 @@ __pycache__/
 # Local dataset cache (large HuggingFace / GitHub downloads)
 .data_cache/
 
-# Intermediate per-variant benchmark checkpoints (keeps repo clean while long runs execute)
+# Intermediate per-variant benchmark checkpoints & scratch artifacts
 results/*/checkpoints/
+results/*/*/checkpoints/
+results/kbs_pilot_*/
+results/kbs_pilot_*
+results/popqa_benchmark/
+results/rgb_benchmark/
+results/grab_benchmark/
+results/grab_ablation/
+results/thresholds_grab_cal200.json
+results/thresholds_rgb_cal60.json
+*.C
 
 # Virtual environments & secrets
 .venv/
@@ -39,7 +49,7 @@ README_IMPROVEMENTS.md
 README_KBS_SPRINT_PLAN.md
 graph_network_models_report/
 
-# LaTeX build intermediates & superseded drafts / private correspondence
+# LaTeX build intermediates, unused legacy figures, & superseded drafts / correspondence
 paper/*.log
 paper/*.blg
 paper/*.aux
@@ -47,7 +57,13 @@ paper/SURVEY_PAPER.md
 paper/elsevier/*.log
 paper/elsevier/*.blg
 paper/elsevier/*.aux
+paper/elsevier/Highlights.docx
 paper/elsevier/KBS_Cover_Letter.*
 paper/Adaptive_RAG_Evidence_Based_Abstention_Survey.pdf
 paper/elsevier/IPM_Cover_Letter.txt
 paper/elsevier/ipm_*
+paper/figures/grab_*.png
+paper/figures/popqa_*.png
+paper/figures/rgb_*.png
+paper/figures/latency_decomposition.png
+paper/figures/taxonomy_trilemma.png
